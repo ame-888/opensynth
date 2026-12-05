@@ -266,7 +266,7 @@ export function SearchProvider({ items, children }: SearchProviderProps) {
               <div className="px-2.5 py-1.5 font-mono-meta text-[11px] uppercase tracking-wider text-[var(--ink-muted)]">
                 {query.trim()
                   ? `${results.length} ${results.length === 1 ? "result" : "results"} for "${query.trim()}"`
-                  : "Recent entries"}
+                  : "Browse entries"}
               </div>
 
               {results.length === 0 ? (
@@ -275,7 +275,7 @@ export function SearchProvider({ items, children }: SearchProviderProps) {
                     No matching entries found
                   </p>
                   <p className="mt-1 text-sm text-[var(--ink-muted)]">
-                    Try searching by topic keyword, category name, or tag.
+                    Try searching by topic, domain, quality grade, notability tier, or tag.
                   </p>
                 </div>
               ) : (
@@ -308,11 +308,17 @@ export function SearchProvider({ items, children }: SearchProviderProps) {
                               {result.item.summary}
                             </p>
                             <div className="mt-1.5 flex flex-wrap items-center gap-2 font-mono-meta text-[10px] text-[var(--ink-muted)]">
+                              <span className="text-[var(--quality-fg)]">{result.item.quality}</span>
+                              <span aria-hidden="true">·</span>
+                              <span className="text-[var(--notability-fg)]">
+                                {result.item.notability}
+                              </span>
+                              <span aria-hidden="true">·</span>
                               <span className="inline-flex items-center gap-1">
                                 <BookMarked className="h-3 w-3" aria-hidden="true" />
                                 {result.item.sourceCount} sources
                               </span>
-                              {result.item.tags.slice(0, 3).map((tag) => (
+                              {result.item.tags.slice(0, 2).map((tag) => (
                                 <span key={tag}>#{tag}</span>
                               ))}
                             </div>

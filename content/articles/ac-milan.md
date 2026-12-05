@@ -4,6 +4,8 @@ slug: "ac-milan"
 summary: "An Italian professional football club based in Milan, founded in 1899 by Herbert Kilpin, holding an Italian-record seven UEFA Champions League titles and 19 Serie A championships."
 category: "Everyday Life & Games"
 subcategory: "Sports & Recreation"
+quality: "Monograph"
+notability: "Landmark"
 tags:
   - "Association Football"
   - "Italian Football"
@@ -11,7 +13,6 @@ tags:
   - "UEFA Champions League"
   - "Sports Clubs"
 lastUpdated: "2026-12-05"
-verificationStatus: "AI-Drafted"
 featured: false
 infobox:
   subtitle: "Professional Football Club"
@@ -61,21 +62,21 @@ AC Milan is Italy's most successful club in European competition, having won sev
 
 ## History
 
-### Founding and Early Italian Titles
+### Foundation
 
 Herbert Kilpin, a Nottingham native who moved to Italy for textile work in 1891, settled in Milan in 1898 and co-founded Milan Cricket and Foot-ball Club with Alfred Edwards on December 16, 1899.[1][2][3] Kilpin famously chose the club's red-and-black colors to symbolize "fire" and opponents' "fear," establishing the enduring *Rossoneri* ("red and blacks") and "Devils" identity.[1][3] Serving as player, promoter, and coach, Kilpin led Milan to its first Italian championship on May 5, 1901—beating Genoa 3–0—and added two more national titles in 1906 and 1907.[1][2][3]
 
-### First European Triumphs Under Nereo Rocco
+### The Rocco era
 
 Under president Andrea Rizzoli and head coach Nereo Rocco, AC Milan became the first Italian club to win the European Cup in 1962–63, lifting the trophy at Wembley Stadium under captain Cesare Maldini.[1][4] Rocco guided the club to a second European Cup in 1968–69, with Gianni Rivera captaining the side to victory at the Santiago Bernabéu Stadium in Madrid.[4]
 
-### The Sacchi, Capello, and Ancelotti Eras
+### Golden era
 
 Under Silvio Berlusconi's presidency beginning in the late 1980s, AC Milan entered the most decorated period in its history.[1] Head coach Arrigo Sacchi introduced an influential high-pressing zonal tactical system anchored by Dutch trio Marco van Basten, Ruud Gullit, and Frank Rijkaard alongside Italian defenders Franco Baresi and Paolo Maldini.[1][4] Sacchi's Milan won consecutive European Cups in 1988–89 (at Camp Nou) and 1989–90 (in Vienna), plus two European Super Cups and two Intercontinental Cups; Milan players swept the top three places in the Ballon d'Or in both 1988 and 1989.[1][4]
 
 Fabio Capello succeeded Sacchi, winning four Serie A titles in five seasons and guiding Milan to three consecutive Champions League finals, including a fifth European triumph in 1993–94 in Athens captained by Mauro Tassotti.[1][4] In the 2000s, Carlo Ancelotti led Milan—captained by Paolo Maldini—to two further Champions League titles: in 2002–03 at Old Trafford (home of [[Manchester United F.C.]]) and on May 23, 2007 in Athens, where two goals from Filippo Inzaghi secured a 2–1 win over Liverpool.[4]
 
-### Recent Developments
+### Recent years
 
 After an eleven-year wait for the Italian league championship, AC Milan clinched its 19th Serie A *Scudetto* under Stefano Pioli on May 22, 2022 with a 3–0 away win over Sassuolo.[6] Following Pioli's departure in 2024 and brief spells under Paulo Fonseca and Sérgio Conceição—the latter winning the club's eighth Supercoppa Italiana in Riyadh against cross-city rivals Inter in January 2025—AC Milan reappointed Massimiliano Allegri as head coach ahead of the 2025–26 season.[1]
 
@@ -85,12 +86,4 @@ After an eleven-year wait for the Italian league championship, AC Milan clinched
 
 ## Honours
 
-AC Milan's major domestic and European honours include:[1][4][6]
-
-| Competition | Titles | Notable Seasons / Notes |
-| --- | --- | --- |
-| **UEFA Champions League / European Cup** | 7 | Italian record: 1962–63, 1968–69, 1988–89, 1989–90, 1993–94, 2002–03, 2006–07.[4] |
-| **Serie A** | 19 | First in 1901; latest in 2021–22.[1][6] |
-| **Supercoppa Italiana** | 8 | Eighth title won in Riyadh in January 2025 against Inter.[1] |
-
-Milan's seven European Cup triumphs were achieved across four head coaches (Rocco, Sacchi, Capello, Ancelotti) and five captains (Cesare Maldini, Rivera, Baresi, Tassotti, and Paolo Maldini), spanning six different European host stadiums.[4]
+AC Milan's trophy cabinet is led by an Italian-record seven European Cup / UEFA Champions League titles—won in 1962–63, 1968–69, 1988–89, 1989–90, 1993–94, 2002–03, and 2006–07 across four head coaches (Rocco, Sacchi, Capello, and Ancelotti), five captains (Cesare Maldini, Rivera, Baresi, Tassotti, and Paolo Maldini), and six European host stadiums.[4] Domestically, the club has won 19 Serie A championships—from its first in 1901 to its latest in 2021–22—alongside eight Supercoppa Italiana titles, including its January 2025 victory over Inter in Riyadh.[1][6]

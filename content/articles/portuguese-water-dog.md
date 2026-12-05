@@ -4,6 +4,8 @@ slug: "portuguese-water-dog"
 summary: "A robust, water-loving Portuguese working breed historically employed by Algarve fishermen to herd fish and retrieve gear, rescued from near-extinction in the 1930s and pivotal in canine skeletal and coat genetics research."
 category: "Science & Nature"
 subcategory: "Biology & Genetics"
+quality: "Chronicle"
+notability: "Touchstone"
 tags:
   - "Dog Breeds"
   - "Working Dogs"
@@ -11,7 +13,6 @@ tags:
   - "Water Dogs"
   - "Portugal"
 lastUpdated: "2026-12-05"
-verificationStatus: "AI-Drafted"
 featured: false
 infobox:
   subtitle: "Dog Breed"
@@ -54,7 +55,7 @@ The **Portuguese Water Dog** (Portuguese: ***Cão de Água Português***) is an 
 
 After modern fishing methods reduced the need for maritime working dogs, the Portuguese Water Dog nearly vanished in the early 20th century before a dedicated Portuguese breeding program preserved the population from a small foundation stock. Beyond its revival as an active family companion and water-trial competitor, the breed's well-documented pedigree and morphological diversity made it a foundational model population in early genome-wide studies of skeletal structure, hip dysplasia, and coat genetics in domestic [[Dog|dogs]].
 
-## History and Preservation
+## History
 
 Historical hypotheses trace the ancestors of the Portuguese Water Dog either to ancient coastal Iberian working dogs shaped by Roman, Visigothic, and Moorish influences, or to early herding and water-dog lineages migrating westward across Eurasia and North Africa into the Iberian Peninsula.[3] Whatever its earliest ancestry, the breed became deeply embedded in Portuguese coastal fishing communities—particularly in the southern Algarve region—where the dogs herded fish into nets, retrieved lost tackle and broken rigging from rough surf, and carried messages between boats and shore.[2][3]
 
@@ -62,20 +63,13 @@ As fishing fleets modernized, the breed declined sharply.[3] In the 1930s, Portu
 
 During the 1960s, American enthusiasts Herbert and Deyanne Miller imported Bensaude-descended stock to the United States, producing the first American litter of Portuguese-bred lineage in 1971 and helping establish the Portuguese Water Dog Club of America in 1972.[3] The breed's water-retrieval skills even gained popular attention in 2000 when handlers briefly deployed Portuguese Water Dogs in San Francisco Bay's McCovey Cove to retrieve home-run baseballs hit outside the San Francisco Giants' stadium before crowded boat traffic prompted the program's closure for the dogs' safety.[3]
 
-## Morphology and Breed Standard
+## Appearance
 
-According to FCI Standard No. 37 and the Royal Kennel Club standard, the Portuguese Water Dog is a robust, strongly muscled, almost square dog with a large skull, prominent frontal bones, and a dense waterproof coat lacking an undercoat.[1][2][4]
+According to FCI Standard No. 37 and the Royal Kennel Club standard, the Portuguese Water Dog is a robust, strongly muscled, almost square dog with a large skull, prominent frontal bones, and a profuse, waterproof single-layered coat—either curly or wavy—lacking an undercoat.[1][2][4] Males stand 50–57 cm at the withers (ideally 54 cm) and weigh 19–25 kg, while females measure 43–52 cm (ideally 46 cm) and weigh 16–22 kg.[1]
 
-| Trait | FCI Standard No. 37 Specification |
-| --- | --- |
-| **Height at Withers** | Males: 50–57 cm (ideal 54 cm); Females: 43–52 cm (ideal 46 cm).[1] |
-| **Weight** | Males: 19–25 kg; Females: 16–22 kg.[1] |
-| **Coat Types** | Profuse single-layered coat, either curly or wavy.[1][4] |
-| **Traditional Trim** | Partial "lion clip" leaving hindquarters, muzzle, and lower tail clipped while retaining a full-length plume at the tail tip.[1] |
+Historically, working dogs were often groomed in a partial "lion clip" that trimmed the hindquarters, muzzle, and lower tail while leaving a full-length plume at the tail tip.[1] The cut served a practical maritime purpose, reducing water drag on the hindquarters during swimming while leaving thicker hair around the chest and vital organs for insulation in cold Atlantic waters.[1][3]
 
-The traditional partial clip originated as a practical maritime grooming cut, reducing water drag on the hindquarters during swimming while leaving thicker hair around the chest and vital organs to insulate the dog in cold Atlantic waters.[1][3]
-
-## Role in Canine Genetics Research
+## Genetics research
 
 Because the modern Portuguese Water Dog descends from a tightly recorded founder population yet retains notable variation in stature and body proportions, it became a centerpiece of early canine genomics.[5][6] Researchers at the University of Utah led by K. Gordon Lark and Kevin Chase conducted the first large-scale genetic mapping studies of canine skeletal morphology using densely genotyped Portuguese Water Dog pedigrees, identifying quantitative trait loci regulating bone proportions and stature.[5] The same pedigreed population was also used to investigate the genetic architecture of canine hip dysplasia via radiographic Norberg-angle measurements of joint laxity.[6]
 

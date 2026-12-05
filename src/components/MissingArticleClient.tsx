@@ -34,9 +34,7 @@ export function MissingArticleClient() {
         {topic}
       </h1>
 
-      <p className="mt-2 text-xs text-[var(--ink-muted)]">
-        From {SITE_CONFIG.title}, the solo AI-accelerated encyclopedia
-      </p>
+      <p className="mt-2 text-xs text-[var(--ink-muted)]">From {SITE_CONFIG.title}</p>
 
       <div className="mt-6 border border-[var(--border-strong)] bg-[var(--bg-subtle)] p-5 text-[15px] leading-relaxed text-[var(--ink)]">
         <p className="font-semibold">

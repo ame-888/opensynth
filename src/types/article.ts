@@ -34,9 +34,14 @@ export interface ArticleSummary {
   categorySlug: string;
   subcategory?: string;
   subcategorySlug?: string;
+  quality: string;
+  qualitySlug: string;
+  qualityRank: number;
+  notability: string;
+  notabilitySlug: string;
+  notabilityRank: number;
   tags: string[];
   lastUpdated: string;
-  verificationStatus: string;
   featured: boolean;
   sourceCount: number;
   infoboxImage?: string;
@@ -70,6 +75,16 @@ export interface CategoryInfo {
   isCanonical: boolean;
 }
 
+export interface TierGroup {
+  name: string;
+  slug: string;
+  rank: number;
+  tagline: string;
+  description: string;
+  count: number;
+  articles: ArticleSummary[];
+}
+
 export interface SearchIndexItem {
   slug: string;
   title: string;
@@ -77,8 +92,11 @@ export interface SearchIndexItem {
   category: string;
   categorySlug: string;
   subcategory?: string;
+  quality: string;
+  qualitySlug: string;
+  notability: string;
+  notabilitySlug: string;
   tags: string[];
   lastUpdated: string;
-  verificationStatus: string;
   sourceCount: number;
 }

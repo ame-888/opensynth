@@ -4,6 +4,8 @@ slug: "sagittarius-constellation"
 summary: "A major southern zodiac constellation outlining the 'Teapot' asterism and marking the direction of the Milky Way's Galactic Center, Sagittarius A*, and dense Messier star-forming nebulae."
 category: "Science & Nature"
 subcategory: "Physics & Astronomy"
+quality: "Chronicle"
+notability: "Landmark"
 tags:
   - "Constellations"
   - "Astronomy"
@@ -11,7 +13,6 @@ tags:
   - "Black Holes"
   - "Deep-Sky Objects"
 lastUpdated: "2026-12-05"
-verificationStatus: "AI-Drafted"
 featured: false
 infobox:
   subtitle: "Constellation"
@@ -66,13 +67,13 @@ references:
 
 Because Earth's line of sight toward Sagittarius points directly into the dense heart of our home galaxy—the exact opposite direction from the outer Galactic plane seen in [[Cassiopeia (constellation)|Cassiopeia]]—the constellation is one of the most astrophysically important regions of the sky. It contains **[[Sagittarius A*]]**, the supermassive black hole at the Galactic Center, alongside a remarkable concentration of star-forming nebulae and star clusters cataloged by Charles Messier.
 
-## Position and the Teapot Asterism
+## The Teapot
 
 Sagittarius dominates the southern sky on Northern Hemisphere summer evenings and climbs directly overhead during Southern Hemisphere winters.[5][7] Rather than tracing a centaur archer, amateur skywatchers commonly identify eight of its brighter stars as the **Teapot**, with a triangular spout on the west, a pointed lid on top, and a handle to the east.[7] Under dark rural skies, dense clouds of the Milky Way appear to rise like steam from the Teapot's spout, stretching northward through Aquila toward [[Cygnus (constellation)|Cygnus]].[5][7]
 
 In this region near the star Alnasl (El Nasl) lies the rich Sagittarius Star Cloud, marking the visual direction of the Milky Way's nucleus roughly 27,000 to 30,000 light-years away, around which the Solar System orbits once every approximately 200 million years.[5]
 
-## The Galactic Center and Sagittarius A*
+## Galactic Center
 
 Hidden behind thick curtains of interstellar dust inside the boundaries of Sagittarius lies the dynamical center of the Milky Way and its central supermassive black hole, **Sagittarius A\*** (Sgr A\*).[2] For decades, astronomers inferred the presence of an unseen, ultra-compact mass from the rapid orbital motions of stars circling the Galactic Center.[2]
 
@@ -80,16 +81,10 @@ On May 12, 2022, the international Event Horizon Telescope (EHT) Collaboration�
 
 > "We were stunned by how well the size of the ring agreed with predictions from Einstein's Theory of General Relativity." — Geoffrey Bower, EHT Project Scientist (May 12, 2022).[2]
 
-## Prominent Nebulae and Deep-Sky Objects
+## Deep-sky objects
 
-Because astronomers looking toward Sagittarius peer across multiple spiral arms toward the Galactic bulge, the constellation holds an extraordinary density of bright emission nebulae and star clusters.[3][4][6]
+Because astronomers looking toward Sagittarius peer across multiple spiral arms toward the Galactic bulge, the constellation holds an extraordinary density of bright emission nebulae and star clusters.[3][4][6] Among the best known is the **Lagoon Nebula** (Messier 8), a star-forming cloud roughly 5,200 light-years away discovered by Giovanni Battista Hodierna in 1654 and illuminated by ultraviolet light from its embedded cluster NGC 6530.[3] Nearby sits the **Trifid Nebula** (Messier 20), roughly 5,000 light-years distant and cataloged by Charles Messier in 1764, shining at apparent magnitude 6.3 and readily visible in small telescopes.[4] Farther north lies the **Omega** or **Swan Nebula** (Messier 17 / NGC 6618), a luminous H II star-forming region 5,000 to 6,000 light-years away named for its resemblance to a swan, horseshoe, or Greek omega.[6]
 
-| Object | Common Name | Distance | Notable Characteristics |
-| --- | --- | --- | --- |
-| **Messier 8 (M8)** | Lagoon Nebula | ~5,200 light-years | Star-forming emission cloud discovered by Giovanni Battista Hodierna in 1654; illuminated by ultraviolet light from embedded cluster NGC 6530.[3] |
-| **Messier 20 (M20)** | Trifid Nebula | ~5,000 light-years | Discovered by Charles Messier in 1764; apparent magnitude 6.3 star-forming nebula visible through small telescopes.[4] |
-| **Messier 17 (M17 / NGC 6618)** | Omega / Swan Nebula | ~5,000–6,000 light-years | Luminous H II star-forming region named for its resemblance to a swan, horseshoe, or Greek omega.[6] |
-
-## Historical Recognition
+## History
 
 Included among Ptolemy's original classical zodiac constellations, Sagittarius traditionally represents a mythological archer (often depicted as a centaur aiming a bow toward neighboring Scorpius).[1] Its official modern boundaries were charted along celestial coordinate lines by Eugène Delporte and adopted by the IAU in 1928–1930.[1] In modern astronomy, Sagittarius bridges classical naked-eye stargazing with frontier relativistic astrophysics through ongoing multi-wavelength studies of the Galactic Center.[2][3]

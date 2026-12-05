@@ -31,7 +31,7 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.siteUrl),
   title: {
-    default: `${SITE_CONFIG.title} — Solo AI-Accelerated Encyclopedia`,
+    default: `${SITE_CONFIG.title} — Encyclopedia`,
     template: `%s — ${SITE_CONFIG.title}`,
   },
   description: SITE_CONFIG.description,

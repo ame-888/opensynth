@@ -4,6 +4,8 @@ slug: "fc-bayern-munich"
 summary: "A German professional football club based in Munich, Bavaria, founded in 1900, holding national records of 35 German championships and 21 DFB-Pokal cups alongside six UEFA Champions League titles."
 category: "Everyday Life & Games"
 subcategory: "Sports & Recreation"
+quality: "Monograph"
+notability: "Landmark"
 tags:
   - "Association Football"
   - "German Football"
@@ -11,7 +13,6 @@ tags:
   - "UEFA Champions League"
   - "Sports Clubs"
 lastUpdated: "2026-12-05"
-verificationStatus: "AI-Drafted"
 featured: false
 infobox:
   subtitle: "Professional Football Club"
@@ -69,25 +70,25 @@ Bayern Munich is the most successful club in German football history, holding na
 
 ## History
 
-### Foundation and Pre-Bundesliga Era
+### Early years
 
 After the German Football Association (DFB) was created in January 1900, members of sports club MTV 1879 Munich voted against joining the new federation.[1] On February 27, 1900, 17 dissatisfied footballers led by Franz John met at Munich's Café Gisela and signed the founding document of FC Bayern Munich.[1] In 1906, financial needs led the club to join Münchner Sport-Club while retaining operational independence, adopting MSC's red-and-white colors that remain Bayern's visual signature.[1]
 
 Bayern won its first German national championship in 1932 by defeating Eintracht Frankfurt 2–0 in Nuremberg, and lifted its first DFB Cup in 1957.[1] When the nationwide Bundesliga launched in 1963, Bayern was initially excluded because the DFB declined to admit two clubs from Munich and cross-town rivals 1860 Munich had won the final Oberliga South.[1] Under coach Zlatko Čajkovski, Bayern earned Bundesliga promotion in 1965 with a young core featuring Franz Beckenbauer, Gerd Müller, and Sepp Maier.[1]
 
-### The 1970s Golden Generation
+### 1970s golden generation
 
 The promoted trio of Beckenbauer, Müller, and Maier propelled Bayern to the summit of European football during the 1970s.[1] After winning three consecutive Bundesliga titles beginning in 1971–72, Bayern captured three straight European Cups from 1974 to 1976.[1] During the same decade, Müller won the Ballon d'Or once and Beckenbauer twice, while all three formed the spine of West Germany's UEFA Euro 1972 and 1974 FIFA World Cup squads.[1]
 
-### Two Trebles and Sustained Domestic Dominance
+### Two trebles
 
 Following a stoppage-time defeat to [[Manchester United F.C.]] in the 1999 Champions League final,[8] Bayern entered an unprecedented stretch of domestic and continental dominance in the 2010s.[1] Under manager Jupp Heynckes in 2012–13, Bayern won its first continental treble—claiming the Bundesliga, DFB Cup, and UEFA Champions League against Borussia Dortmund—which inaugurated a streak of 11 consecutive Bundesliga titles running through 2022–23.[1] Under head coach Hansi Flick in 2019–20, Bayern captured its sixth European Cup and second treble, matching Barcelona as the only European club with two continental trebles.[1]
 
-### The Kompany Era and 2025–26 Double
+### The Kompany era
 
 Under head coach Vincent Kompany in the 2025–26 season, Bayern clinched its 35th German championship (34th Bundesliga title), suffering only a single league defeat all season before parading the *Meisterschale* at Munich's Marienplatz.[3][4] On May 23, 2026, Bayern defeated VfB Stuttgart 3–0 in Berlin behind a second-half hat-trick from striker Harry Kane to lift a record 21st DFB Cup and complete the domestic double while scoring in every competitive match of the campaign.[5][6] Kane topped the Bundesliga scoring chart for a third straight season with 36 league goals and went on to win the 2026 Ballon d'Or in October 2026, while winger Michael Olise was named 2025–26 Bundesliga Player of the Season.[4][7]
 
-## Stadium and Membership
+## Stadium and membership
 
 Bayern moved from Munich's Olympic Stadium to the **Allianz Arena** for the start of the 2005–06 season.[2] Holding up to 75,000 spectators for domestic matches, the venue is recognized for its illuminated exterior composed of 2,784 diamond-shaped cushions that glow red during Bayern home fixtures.[2] The arena hosted the opening match of the 2006 FIFA World Cup, six matches at UEFA Euro 2024, and the UEFA Champions League finals of 2012 and 2025.[2]
 
@@ -95,11 +96,4 @@ Supported by one of the largest membership bases in global sports—exceeding 38
 
 ## Honours
 
-As of the 2025–26 season, FC Bayern Munich's primary football honours include:[1][3][5]
-
-| Competition | Titles | Notes |
-| --- | --- | --- |
-| **German Championship / Bundesliga** | 35 (34 Bundesliga) | All-time German record; includes 11 straight (2012–13 to 2022–23) and 2025–26.[1][3] |
-| **DFB-Pokal (DFB Cup)** | 21 | All-time German record; latest won in May 2026 against VfB Stuttgart.[5][6] |
-| **UEFA Champions League / European Cup** | 6 | Includes three consecutive titles (1974–1976) and trebles in 2012–13 and 2019–20.[1] |
-| **Continental Trebles** | 2 | Achieved in 2012–13 (Jupp Heynckes) and 2019–20 (Hansi Flick).[1] |
+Through the 2025–26 season, FC Bayern Munich holds German national records with 35 top-flight championships (34 in the Bundesliga, including 11 consecutive titles from 2012–13 through 2022–23 and the 2025–26 crown) and 21 DFB-Pokal cups, latest won in May 2026 against VfB Stuttgart.[1][3][5][6] On the European stage, Bayern has won six European Cup / UEFA Champions League titles—anchored by three straight triumphs from 1974 to 1976 and continental treble campaigns under Jupp Heynckes in 2012–13 and Hansi Flick in 2019–20.[1]

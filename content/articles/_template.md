@@ -2,7 +2,7 @@
 # Copy this file into /content/articles/<your-slug>.md (without a leading underscore).
 # Any file whose name starts with "_" is ignored during builds.
 # Follow /guidelines before publishing, and run `npm run check:content` and `npm run check:citations` to verify.
-# Remember: the solo editor decides what is notable—any topic may be included.
+# Remember: write for human readers in smooth prose, keep headings concise, and avoid unnecessary tables or bullet lists.
 # Cap new red links (wikilinks to unwritten articles) at 3 per article.
 
 title: "Article Title"
@@ -20,12 +20,18 @@ summary: "A neutral one- or two-sentence overview displayed in search results an
 # - Everyday Life & Games: Sports & Recreation, Tabletop & Puzzles, Food & Drink, Architecture & Transport
 category: "Science & Nature"
 subcategory: "Biology & Genetics"
+
+# Classification (defined in src/config/classification.ts):
+# - quality (5 grades, highest to lowest): Opus | Monograph | Chronicle | Primer | Sketch
+# - notability (6 tiers, broadest to narrowest): Cornerstone | Landmark | Touchstone | Cult Classic | Deep Cut | Curio
+quality: "Chronicle"
+notability: "Touchstone"
+
 tags:
   - "Primary Topic"
   - "Subtopic"
   - "Cross-Cutting Theme"
-lastUpdated: "2026-12-04" # YYYY-MM-DD
-verificationStatus: "AI-Drafted" # Use "AI-Drafted" for AI-written drafts; never set "Human-Verified" without human review (e.g. "AI-Drafted · Editor-Reviewed" or "AI-Drafted · Human-Verified")
+lastUpdated: "2026-12-05" # YYYY-MM-DD
 featured: false
 
 # Flexible Infobox:
@@ -56,21 +62,14 @@ references:
 
 **Article Title** is a concise, neutral opening definition introducing the subject and linking significant concepts via `[[Related Topic]]` on first mention. Per the Editorial Guidelines, this lead section may remain free of inline citations as long as every claim stated here is repeated and cited in the body sections below.
 
-## Background and Overview
+## History
 
-Write in plain, neutral third-person prose. Link key concepts using `[[Concept]]` or `[[Concept|display text]]` on first meaningful mention only (existing articles render as blue links; unwritten entries render as classic Wikipedia red links that turn blue automatically once created). Support every factual claim, date, figure, or attribution in the body with an inline numbered citation immediately after punctuation.[1]
+Write for human readers in plain, flowing third-person prose rather than bullet lists or attribute tables. Link key concepts using `[[Concept]]` or `[[Concept|display text]]` on first meaningful mention only, and back every factual claim, date, figure, or attribution in the body with an inline numbered citation immediately after punctuation.[1]
 
-### Key Details
+### Key developments
 
-Use `##` for major sections and `###` for subsections so the sticky Contents rail generates cleanly.[1][2]
+Use concise `##` section headings and `###` subsection headings (typically one to three words in sentence case) so readers can scan the table of contents effortlessly.[1][2]
 
-> "Reserve blockquotes for brief, notable primary quotations with explicit attribution." — Author or Institution, Year.[1]
+## Legacy
 
-| Attribute | Description | Notes |
-| --- | --- | --- |
-| Item one | Clear factual detail | Backed by cited source.[1] |
-| Item two | Clear factual detail | Backed by cited source.[2] |
-
-## Impact and Legacy
-
-Summarize verifiable influence, reception, or ongoing developments neutrally.[2]
+Summarize verifiable influence, reception, or ongoing developments neutrally in connected paragraphs.[2]

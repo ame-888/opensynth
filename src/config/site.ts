@@ -12,11 +12,11 @@ export const SITE_CONFIG = {
 
   /** Short subtitle displayed beneath the brand mark and on the homepage. */
   tagline:
-    "A solo-authored, read-only, proudly AI-accelerated encyclopedia built for clarity, verifiable sources, and zero bureaucracy.",
+    "A solo-authored encyclopedia organized by domain, editorial craft, and cultural reach.",
 
   /** Meta description for search engines and social previews. */
   description:
-    "A fast, static-first personal encyclopedia pairing AI-accelerated synthesis with human verification and numbered primary sources.",
+    "A fast, static-first personal encyclopedia built for human readability, verifiable primary sources, and clear organization.",
 
   /** Solo editor / publisher handle. */
   author: "ame-888",

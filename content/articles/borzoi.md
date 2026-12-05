@@ -4,6 +4,8 @@ slug: "borzoi"
 summary: "A tall, silky-coated Russian sighthound formerly known as the Russian Wolfhound, developed by imperial estates to course wolves and game across the open steppe and rescued after the 1917 Russian Revolution via Western bloodlines."
 category: "Science & Nature"
 subcategory: "Biology & Genetics"
+quality: "Chronicle"
+notability: "Touchstone"
 tags:
   - "Dog Breeds"
   - "Sighthounds"
@@ -11,7 +13,6 @@ tags:
   - "Hunting Dogs"
   - "Russia"
 lastUpdated: "2026-12-05"
-verificationStatus: "AI-Drafted"
 featured: false
 infobox:
   subtitle: "Dog Breed"
@@ -54,7 +55,7 @@ The **Borzoi** (Russian: *Russkaya Psovaya Borzaya*; historically known in Engli
 
 Prized for centuries by Russian aristocracy to course hare, fox, boar, and wolves in coordinated estate hunts, the breed suffered catastrophic population losses following the 1861 emancipation of the serfs and the 1917 Russian Revolution. Preserved largely through earlier exports to Western Europe and the United States—most famously from Grand Duke Nicholas's Perchino kennels—the Borzoi became an icon of Art Deco design and was later reintroduced to Russia from overseas lines, remaining a distinctive [[Dog|dog]] breed in both conformation and lure-coursing sports.
 
-## History and Imperial Wolf Hunting
+## History
 
 The Borzoi emerged in Russia from crosses between swift Middle Eastern sighthounds and thick-coated native Russian dogs capable of withstanding severe steppe winters.[4] By the era of Ivan the Terrible and across the 17th through 19th centuries, Russian noble estates maintained massive Borzoi kennels numbering in the hundreds, staging multi-day hunts across the plains.[3][4]
 
@@ -62,19 +63,13 @@ In traditional wolf coursing, packs of scent hounds flushed a wolf from wooded s
 
 Two political upheavals nearly erased the breed inside Russia.[3] First, the 1861 emancipation of the serfs dismantled the feudal estate economy that sustained large aristocratic kennels.[3] Later, during the 1917 revolution, Borzoi remaining on noble estates were widely dispersed or killed, bringing the breed close to extinction in its homeland.[3] Survival rested on hounds previously exported to Britain and the United States—notably American fancier Joseph Thomas's early 1900s acquisitions from Perchino and Woronzova kennels—whose descendants later supplied breeding stock back to Russia to re-establish the breed.[3] In Western Europe and North America, the Borzoi's sinuous silhouette also made it a favorite subject of Art Deco painters and sculptors.[3]
 
-## Morphology and Breed Standard
+## Appearance
 
-Under FCI Standard No. 193 and the Royal Kennel Club's Hound Group standard, the Borzoi is a tall, lean, dignified coursing hound built for explosive sprint acceleration.[1][2]
+Under FCI Standard No. 193 and the Royal Kennel Club's Hound Group standard, the Borzoi is a tall, lean coursing hound built for explosive sprint acceleration, with desirable heights at the withers of 75–85 cm for males and 68–78 cm for females.[1][2] Its long, narrow head shows an imperceptible stop and a slightly convex Roman-nose profile, complemented by dark, obliquely set almond-shaped eyes and small, fine ears folded closely back along the neck.[1][2]
 
-| Trait | FCI Standard No. 193 / RKC Specifications |
-| --- | --- |
-| **Desirable Height at Withers** | Males: 75–85 cm; Females: 68–78 cm.[1] |
-| **Head** | Long, lean, and narrow, with imperceptible stop and a slightly convex Roman-nose profile.[2] |
-| **Eyes and Ears** | Dark, obliquely set almond-shaped eyes; small, fine ears folded closely back along the neck.[1][2] |
-| **Coat** | Silky, wavy or lightly curled hair with generous feathering along chest, hindquarters, and low-set tail.[1] |
-| **Coat Colors** | Wide range from white to black (solid, pied, sable, brindle, fawn, or grey); dilute brown, blue, and lilac with non-black nose are disqualifying.[1] |
+The silky coat is wavy or lightly curled, forming generous feathering along the chest, hindquarters, and low-set tail.[1] Acceptable coat colors span solid, pied, sable, brindle, fawn, and grey from pure white to black, while dilute brown, blue, and lilac coats paired with a non-black nose are disqualifying under the FCI standard.[1]
 
-## Temperament and Veterinary Genetics
+## Temperament and health
 
 Away from the field, the Borzoi is typically quiet, sensitive, dignified, and somewhat aloof, exhibiting low barking tendencies and an independent temperament rather than high obedience drive.[2][5] However, centuries of selection for visual coursing preserve an intense prey-pursuit instinct when small moving animals appear, requiring fenced areas or leashed exercise.[3][5]
 

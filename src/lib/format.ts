@@ -39,16 +39,3 @@ export function getHostname(url: string): string {
     return url;
   }
 }
-
-export type StatusTone = "verified" | "reviewed" | "draft";
-
-export function getVerificationTone(status: string): StatusTone {
-  const normalized = status.toLowerCase();
-  if (normalized.includes("verified") || normalized.includes("checked")) {
-    return "verified";
-  }
-  if (normalized.includes("review") || normalized.includes("edited")) {
-    return "reviewed";
-  }
-  return "draft";
-}

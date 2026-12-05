@@ -16,7 +16,7 @@ export function Header() {
   const isAboutActive = pathname === "/about";
 
   const navLinks = [
-    { id: "nav-categories-link", href: "/categories", label: "Categories", active: isBrowseActive },
+    { id: "nav-categories-link", href: "/categories", label: "Directory", active: isBrowseActive },
     { id: "nav-guidelines-link", href: "/guidelines", label: "Guidelines", active: isGuidelinesActive },
     { id: "nav-about-link", href: "/about", label: "About", active: isAboutActive },
   ];

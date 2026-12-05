@@ -4,6 +4,8 @@ slug: "dachshund"
 summary: "A short-legged, elongated German hunting dog originally bred to pursue badgers underground, recognized in three coat varieties and three sizes and widely studied in canine genetics for FGF4-mediated chondrodystrophy."
 category: "Science & Nature"
 subcategory: "Biology & Genetics"
+quality: "Chronicle"
+notability: "Landmark"
 tags:
   - "Dog Breeds"
   - "Canine Genetics"
@@ -11,7 +13,6 @@ tags:
   - "Veterinary Medicine"
   - "Germany"
 lastUpdated: "2026-12-05"
-verificationStatus: "AI-Drafted"
 featured: false
 infobox:
   subtitle: "Dog Breed"
@@ -57,7 +58,7 @@ The **Dachshund** (German for "badger dog," also known in German as the **Teckel
 
 Recognized in three coat varieties—smooth-haired, long-haired, and wire-haired—and in up to three size classes depending on the registry, the Dachshund is also a central subject in veterinary genetics. Its signature low-slung conformation is driven by two expressed *FGF4* retrogenes that produce disproportionate limb shortening and [[Chondrodystrophy|chondrodystrophy]], conferring both specialized burrowing anatomy and a well-documented predisposition to intervertebral disc disease.
 
-## History and Functional Development
+## History
 
 Historical European accounts from the 15th through 17th centuries depict low-slung scent hounds hunting badgers, and by the 18th century German foresters were systematically selecting dogs specialized for subterranean quarry.[2] Entering a dark den to face a sharp-clawed, thick-skinned badger required extreme anatomical and behavioral specialization: short curved forelegs and compact feet for digging soil backward, a prominent breastbone ("prow") and extended ribcage ("keel") to protect vital organs and maximize lung capacity underground, and large jaws paired with fierce independence.[2]
 
@@ -65,18 +66,13 @@ The smooth-haired variety is considered the oldest form, likely drawing on scent
 
 In the early 20th century, anti-German sentiment during World War I led some English-speaking owners to refer to Dachshunds temporarily as "liberty hounds," though the breed recovered rapidly in popularity and has remained a fixture among the most widely registered companion breeds.[2]
 
-## Varieties and Conformation
+## Appearance and varieties
 
-The FCI classifies the Dachshund under Standard No. 148 in Group 4, recognizing three coat types crossed with three size categories (Standard, Miniature, and Rabbit), whereas the American Kennel Club officially registers two sizes (Standard and Miniature).[1][2]
+The FCI classifies the Dachshund under Standard No. 148 in Group 4, recognizing three coat types across three size categories (Standard, Miniature, and Rabbit), whereas the American Kennel Club registers Standard and Miniature classes.[1][2] All three varieties share a well-muscled, elongated build whose height at the withers is roughly half its body length, maintaining ground clearance of at least one-quarter (under the Royal Kennel Club standard) to one-third (under FCI rules) of height.[1][3]
 
-| Attribute | Breed Standard Details |
-| --- | --- |
-| **Coat Varieties** | Smooth-haired (short, dense, glossy); Long-haired (sleek with ear and tail feathering); Wire-haired (dense wiry topcoat with undercoat and beard).[1][2] |
-| **Coat Patterns** | Solid colors, bicolors, dapple (merle), and brindle under FCI rules.[1] |
-| **Proportion** | Moderately long, well-muscled body; height at withers approximately half the body length, with ground clearance of at least one-quarter (RKC) to one-third (FCI) of height.[1][3] |
-| **Temperament** | Bold, persevering, keen-nosed, and independent; described in the RKC standard as "courageous to the point of rashness."[2][3] |
+Coats range from short, dense, and glossy in smooth-haired dogs to sleek with ear and tail feathering in long-haired dogs, or a dense, wiry topcoat with an undercoat and beard in wire-haired dogs, appearing in solid colors, bicolors, dapple (merle), and brindle.[1][2] In temperament, breed standards describe the Dachshund as bold, persevering, keen-nosed, and independent—summed up by the Royal Kennel Club as "courageous to the point of rashness."[2][3]
 
-## Genetics and Spinal Health
+## Genetics and health
 
 The Dachshund's disproportionate dwarfism is caused by two separate retrotransposed copies (retrogenes) of the fibroblast growth factor 4 (*FGF4*) gene inserted into canine chromosomes 18 (*FGF4L1*, causing chondrodysplasia / marked limb shortening) and 12 (*FGF4L2*, causing chondrodystrophy).[4][5] A genetic survey of 697 Dachshunds reported allele frequencies of 0.98 for *FGF4L1* and 0.95 for *FGF4L2*, meaning roughly 96% carried two copies of *FGF4L1* and 90% carried two copies of *FGF4L2*.[5]
 

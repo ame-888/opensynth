@@ -2,6 +2,14 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import {
+  DEFAULT_NOTABILITY_TIER,
+  DEFAULT_QUALITY_TIER,
+  NOTABILITY_TIERS,
+  QUALITY_TIERS,
+  findNotabilityTier,
+  findQualityTier,
+} from "@/config/classification";
+import {
   ENCYCLOPEDIA_TAXONOMY,
   findTaxonomyCategoryByName,
 } from "@/config/taxonomy";
@@ -16,6 +24,7 @@ import type {
   InfoboxRow,
   SearchIndexItem,
   SubcategoryGroup,
+  TierGroup,
 } from "@/types/article";
 
 const ARTICLES_DIR = path.join(process.cwd(), "content", "articles");
@@ -171,12 +180,14 @@ function readArticleFile(filename: string): ParsedFile {
       : undefined;
   const subcategorySlug = subcategory ? slugify(subcategory) : undefined;
 
+  const rawQuality = typeof data.quality === "string" ? data.quality.trim() : undefined;
+  const matchedQuality = findQualityTier(rawQuality) ?? DEFAULT_QUALITY_TIER;
+
+  const rawNotability = typeof data.notability === "string" ? data.notability.trim() : undefined;
+  const matchedNotability = findNotabilityTier(rawNotability) ?? DEFAULT_NOTABILITY_TIER;
+
   const tags = normalizeStringArray(data.tags);
   const lastUpdated = normalizeDateField(data.lastUpdated);
-  const verificationStatus =
-    typeof data.verificationStatus === "string" && data.verificationStatus.trim()
-      ? data.verificationStatus.trim()
-      : "AI-Drafted · Human-Verified";
   const featured = Boolean(data.featured);
 
   const infobox = parseInfobox(data.infobox, title);
@@ -190,9 +201,14 @@ function readArticleFile(filename: string): ParsedFile {
     categorySlug,
     subcategory,
     subcategorySlug,
+    quality: matchedQuality.name,
+    qualitySlug: matchedQuality.slug,
+    qualityRank: matchedQuality.rank,
+    notability: matchedNotability.name,
+    notabilitySlug: matchedNotability.slug,
+    notabilityRank: matchedNotability.rank,
     tags,
     lastUpdated,
-    verificationStatus,
     featured,
     sourceCount: references.length,
     infoboxImage: infobox.image,
@@ -211,8 +227,12 @@ function getAllParsedFiles(): ParsedFile[] {
   return getArticleFilenames()
     .map(readArticleFile)
     .sort((a, b) => {
-      const dateCompare = b.summary.lastUpdated.localeCompare(a.summary.lastUpdated);
-      if (dateCompare !== 0) return dateCompare;
+      if (b.summary.qualityRank !== a.summary.qualityRank) {
+        return b.summary.qualityRank - a.summary.qualityRank;
+      }
+      if (b.summary.notabilityRank !== a.summary.notabilityRank) {
+        return b.summary.notabilityRank - a.summary.notabilityRank;
+      }
       return a.summary.title.localeCompare(b.summary.title);
     });
 }
@@ -360,7 +380,10 @@ export function getRelatedArticles(
 
   scored.sort((a, b) => {
     if (b.score !== a.score) return b.score - a.score;
-    return b.article.lastUpdated.localeCompare(a.article.lastUpdated);
+    if (b.article.qualityRank !== a.article.qualityRank) {
+      return b.article.qualityRank - a.article.qualityRank;
+    }
+    return a.article.title.localeCompare(b.article.title);
   });
 
   const matched = scored.filter((item) => item.score > 0);
@@ -377,6 +400,60 @@ export function getRelatedArticles(
   };
 }
 
+export function getArticlesByQuality(): TierGroup[] {
+  const articles = getAllArticles();
+  const bySlug = new Map<string, ArticleSummary[]>();
+
+  for (const article of articles) {
+    const list = bySlug.get(article.qualitySlug) ?? [];
+    list.push(article);
+    bySlug.set(article.qualitySlug, list);
+  }
+
+  return QUALITY_TIERS.map((tier) => {
+    const tierArticles = (bySlug.get(tier.slug) ?? []).sort((a, b) => {
+      if (b.notabilityRank !== a.notabilityRank) return b.notabilityRank - a.notabilityRank;
+      return a.title.localeCompare(b.title);
+    });
+    return {
+      name: tier.name,
+      slug: tier.slug,
+      rank: tier.rank,
+      tagline: tier.tagline,
+      description: tier.description,
+      count: tierArticles.length,
+      articles: tierArticles,
+    };
+  });
+}
+
+export function getArticlesByNotability(): TierGroup[] {
+  const articles = getAllArticles();
+  const bySlug = new Map<string, ArticleSummary[]>();
+
+  for (const article of articles) {
+    const list = bySlug.get(article.notabilitySlug) ?? [];
+    list.push(article);
+    bySlug.set(article.notabilitySlug, list);
+  }
+
+  return NOTABILITY_TIERS.map((tier) => {
+    const tierArticles = (bySlug.get(tier.slug) ?? []).sort((a, b) => {
+      if (b.qualityRank !== a.qualityRank) return b.qualityRank - a.qualityRank;
+      return a.title.localeCompare(b.title);
+    });
+    return {
+      name: tier.name,
+      slug: tier.slug,
+      rank: tier.rank,
+      tagline: tier.tagline,
+      description: tier.description,
+      count: tierArticles.length,
+      articles: tierArticles,
+    };
+  });
+}
+
 export function getSearchIndex(): SearchIndexItem[] {
   return getAllArticles().map((article) => ({
     slug: article.slug,
@@ -385,9 +462,12 @@ export function getSearchIndex(): SearchIndexItem[] {
     category: article.category,
     categorySlug: article.categorySlug,
     subcategory: article.subcategory,
+    quality: article.quality,
+    qualitySlug: article.qualitySlug,
+    notability: article.notability,
+    notabilitySlug: article.notabilitySlug,
     tags: article.tags,
     lastUpdated: article.lastUpdated,
-    verificationStatus: article.verificationStatus,
     sourceCount: article.sourceCount,
   }));
 }
@@ -397,12 +477,17 @@ export function getEncyclopediaStats() {
   const activeCategories = getAllCategories({ includeEmpty: false });
   const totalTaxonomyCategories = getAllCategories({ includeEmpty: true });
   const totalSources = articles.reduce((sum, article) => sum + article.sourceCount, 0);
-  const latestUpdate = articles[0]?.lastUpdated ?? "";
+  const latestUpdate = articles.reduce(
+    (latest, article) => (article.lastUpdated > latest ? article.lastUpdated : latest),
+    ""
+  );
 
   return {
     articleCount: articles.length,
     activeCategoryCount: activeCategories.length,
     categoryCount: totalTaxonomyCategories.length,
+    qualityTierCount: QUALITY_TIERS.length,
+    notabilityTierCount: NOTABILITY_TIERS.length,
     totalSources,
     latestUpdate,
   };

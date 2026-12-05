@@ -12,9 +12,9 @@ export function Footer({ articleCount, categoryCount }: FooterProps) {
       <div className="mx-auto max-w-[1280px] px-4 py-6 text-xs text-[var(--ink-secondary)] sm:px-6 lg:px-8">
         <p>
           <strong className="font-semibold text-[var(--ink)]">{SITE_CONFIG.title}</strong> is a
-          solo-authored, read-only, AI-accelerated encyclopedia edited by @{SITE_CONFIG.author}.{" "}
+          solo-authored, read-only encyclopedia edited by @{SITE_CONFIG.author}.{" "}
           Currently indexing {articleCount} {articleCount === 1 ? "article" : "articles"} across{" "}
-          {categoryCount} categories.
+          {categoryCount} domains.
         </p>
 
         <nav aria-label="Footer navigation" className="mt-2.5 flex flex-wrap gap-x-5 gap-y-1.5">
@@ -22,7 +22,7 @@ export function Footer({ articleCount, categoryCount }: FooterProps) {
             Main page
           </Link>
           <Link href="/categories" className="text-[var(--link)] hover:underline">
-            Categories &amp; A–Z index
+            Directory &amp; indexes
           </Link>
           <Link href="/guidelines" className="text-[var(--link)] hover:underline">
             Editorial Guidelines

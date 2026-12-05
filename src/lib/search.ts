@@ -3,12 +3,14 @@ import type { SearchIndexItem } from "@/types/article";
 export interface SearchResult {
   item: SearchIndexItem;
   score: number;
-  matchedFields: Array<"title" | "category" | "subcategory" | "tags" | "summary">;
+  matchedFields: Array<
+    "title" | "category" | "subcategory" | "quality" | "notability" | "tags" | "summary"
+  >;
 }
 
 /**
  * Fast, zero-dependency weighted client-side search across
- * article titles, categories, subcategories, tags, and summaries.
+ * article titles, categories, subcategories, quality/notability tiers, tags, and summaries.
  */
 export function searchArticles(items: SearchIndexItem[], rawQuery: string): SearchResult[] {
   const query = rawQuery.trim().toLowerCase();
@@ -21,12 +23,16 @@ export function searchArticles(items: SearchIndexItem[], rawQuery: string): Sear
     const titleLower = item.title.toLowerCase();
     const categoryLower = item.category.toLowerCase();
     const subcategoryLower = (item.subcategory ?? "").toLowerCase();
+    const qualityLower = item.quality.toLowerCase();
+    const notabilityLower = item.notability.toLowerCase();
     const summaryLower = item.summary.toLowerCase();
     const tagsLower = item.tags.map((t) => t.toLowerCase());
 
     let score = 0;
     let allTokensMatched = true;
-    const fields = new Set<"title" | "category" | "subcategory" | "tags" | "summary">();
+    const fields = new Set<
+      "title" | "category" | "subcategory" | "quality" | "notability" | "tags" | "summary"
+    >();
 
     // Full phrase bonus
     if (titleLower === query) {
@@ -56,6 +62,22 @@ export function searchArticles(items: SearchIndexItem[], rawQuery: string): Sear
       fields.add("subcategory");
     }
 
+    if (qualityLower === query) {
+      score += 44;
+      fields.add("quality");
+    } else if (qualityLower.includes(query)) {
+      score += 24;
+      fields.add("quality");
+    }
+
+    if (notabilityLower === query) {
+      score += 44;
+      fields.add("notability");
+    } else if (notabilityLower.includes(query)) {
+      score += 24;
+      fields.add("notability");
+    }
+
     if (tagsLower.some((tag) => tag === query)) {
       score += 42;
       fields.add("tags");
@@ -83,6 +105,14 @@ export function searchArticles(items: SearchIndexItem[], rawQuery: string): Sear
       if (subcategoryLower && subcategoryLower.includes(token)) {
         tokenScore += 16;
         fields.add("subcategory");
+      }
+      if (qualityLower.includes(token)) {
+        tokenScore += 18;
+        fields.add("quality");
+      }
+      if (notabilityLower.includes(token)) {
+        tokenScore += 18;
+        fields.add("notability");
       }
       if (tagsLower.some((tag) => tag.includes(token))) {
         tokenScore += 16;

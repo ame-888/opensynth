@@ -7,9 +7,7 @@ export default function NotFound() {
       <h1 className="font-editorial border-b border-[var(--border-strong)] pb-1.5 text-3xl font-normal text-[var(--ink)]">
         Page not found (404)
       </h1>
-      <p className="mt-2 text-xs text-[var(--ink-muted)]">
-        From {SITE_CONFIG.title}, the solo AI-accelerated encyclopedia
-      </p>
+      <p className="mt-2 text-xs text-[var(--ink-muted)]">From {SITE_CONFIG.title}</p>
 
       <div className="mt-6 border border-[var(--border-strong)] bg-[var(--bg-subtle)] p-5 text-sm leading-relaxed text-[var(--ink)]">
         <p className="font-semibold">
@@ -20,9 +18,9 @@ export default function NotFound() {
           <Link href="/" className="text-[var(--link)] hover:underline">
             Main page
           </Link>
-          , or browse{" "}
+          , or browse the{" "}
           <Link href="/categories" className="text-[var(--link)] hover:underline">
-            Categories &amp; A–Z index
+            Directory &amp; indexes
           </Link>
           .
         </p>

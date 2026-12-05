@@ -4,6 +4,8 @@ slug: "christopher-larkin"
 summary: "Christopher Larkin is an Australian composer and sound designer known for his classical-influenced scores for video games, film, and television, including Hollow Knight and Hollow Knight: Silksong."
 category: "People & Biographies"
 subcategory: "Artists & Creators"
+quality: "Monograph"
+notability: "Cult Classic"
 tags:
   - "composers"
   - "video-game-music"
@@ -11,7 +13,6 @@ tags:
   - "australian-artists"
   - "hollow-knight"
 lastUpdated: "2026-12-05"
-verificationStatus: "AI-Drafted"
 featured: false
 infobox:
   subtitle: "Australian composer and sound designer"
@@ -94,30 +95,19 @@ references:
 
 Earlier in his career, Larkin composed for Australian animated series, short films, and documentary features while writing interactive music and sound effects for indie puzzle and arcade games such as *Expand*, *Pac-Man 256*, *Outfolded*, and *TOHU*. His scores have earned awards and nominations from the APRA/AGSC Screen Music Awards, the South Australian Screen Awards, and The Game Awards.
 
-## Early life and education
+## Early life
 
 Larkin first began composing music for his own homemade computer games around age 13 using Game Maker on Windows 95.[1] At the same time, his father—a music teacher—introduced him to piano improvisation, encouraging him to treat the instrument as a tool for creating original music alongside desktop audio software.[1][2]
 
 In Year 12, Larkin transferred to Brighton High School to pursue Specialist Music before enrolling directly at the Elder Conservatorium of Music at the University of Adelaide.[2] Studying music composition and music technology under tutors John Polglase, Charles Bodman Rae, and Graeme Koehne, he balanced training in classical and contemporary classical repertoire with ongoing interests in electronic music, progressive rock, and video game soundtracks.[1][2] While at the conservatorium, he connected with student filmmakers from Flinders University Screen and Media, writing short film scores that led to commercial commissions across film, advertising, television, and games.[1][2]
 
-## Film, television, and early game projects
+## Early career
 
 Larkin built an early portfolio across South Australian film and animation.[2][3] He won Best Composition at the South Australian Screen Awards (SASA) for the short film *Toot Toot* (2011), *Motorbike* (2014)—animated by Ari Gibson and Jason Pamment at Mechanical Apple—and the web mini-series *Wastelander Panda* (2015), alongside SASA and Adelaide Advertising and Design Club (AADC) honors for sound design on *Paperclip Apocalypse* (2014) and *Babycorn Peppercorn Unicorn* (2016).[3][4] With co-composers Mike Darren and Luke Jurevicius, he also won Best Music for Children's Television at the 2016 APRA/AGSC Screen Music Awards for *The New Adventures of Figaro Pho*.[3][5] For the feature documentary *Barbecue*, Larkin wrote an orchestral score performed by the Budapest Scoring orchestra with orchestrations by Nathan Cummins.[6]
 
 In video games, Larkin collaborated with developer Chris Johnson over four years on the circular labyrinth game *Expand* (2015), building dynamic piano, string, and synthesizer arrangements that evolve according to player location and receiving three Australian Game Developer Award nominations.[3][7] That same year, he contributed ending music for *Hacknet* and joined sound designer Tim Whitt to create retro-inspired audio for *Pac-Man 256* (developed by Hipster Whale and 3 Sprockets for Bandai Namco), synthesizing sounds on Roland System-1, Zebra, and Massive instruments.[3][8] He subsequently created procedurally shifting ambient audio for 3 Sprockets' puzzle game *Outfolded* (2016), worked on *Digby Forever* (2017) and *Wrestledunk Sports*, and composed the orchestral-tinged soundtrack to Fireart Games' adventure title *TOHU* (2021).[1][3][9][10]
 
-| Year | Work | Medium | Role and Notable Recognition |
-| --- | --- | --- | --- |
-| 2014 | *Motorbike* | Animated short film | Composer; Best Music, South Australian Screen Awards[3][4] |
-| 2015 | *Expand* | Video game | Composer and co-creator; 3 AGDA nominations[3][7] |
-| 2015 | *Pac-Man 256* | Video game | Sound designer (with Tim Whitt)[3][8] |
-| 2016 | *The New Adventures of Figaro Pho* | Television series | Co-composer; Best Music for Children's TV, APRA Screen Music Awards[3][5] |
-| 2016 | *Outfolded* | Video game | Composer and sound designer[3][9] |
-| 2017 | *Hollow Knight* | Video game | Composer and sound designer[1][11] |
-| 2021 | *TOHU* | Video game | Composer[10] |
-| 2025 | *Hollow Knight: Silksong* | Video game | Composer; Best Score and Music nominee, The Game Awards 2025[14][15] |
-
-## *Hollow Knight* and *Hollow Knight: Silksong*
+## *Hollow Knight*
 
 Having previously collaborated with Team Cherry co-director Ari Gibson, Larkin learned about *Hollow Knight* during its Kickstarter campaign and submitted an unsolicited demo while other composers were pitching.[1] Both based in Adelaide, Larkin and Team Cherry shaped a brief calling for `"dark elegance using minimal instrumentation"` that remained `"classical and melancholic"` to evoke the memory of a fallen subterranean kingdom.[1][11]
 
@@ -125,7 +115,7 @@ Drawing inspiration from Studio Ghibli composer Joe Hisaishi—particularly pian
 
 Larkin returned to score Team Cherry's sequel *Hollow Knight: Silksong*, releasing its 53-track digital soundtrack in September 2025.[14] At The Game Awards 2025, Larkin was nominated for Best Score and Music for *Silksong*, while the game won Best Action/Adventure.[15]
 
-## Musical approach and recognition
+## Style and honors
 
 Larkin emphasizes maintaining a classically trained compositional foundation while leveraging modern synthesis, sampling, and digital audio processing to craft mood-driven soundscapes closely aligned with visual direction.[2] Speaking as a keynote presenter at APRA AMCOS's High Score conference in Melbourne in 2023, he advocated working within deliberate tool constraints to encourage speed and timbral invention:[16]
 

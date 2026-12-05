@@ -4,6 +4,8 @@ slug: "fc-barcelona"
 summary: "A Catalan professional football club founded in 1899 by Joan Gamper, holding 29 La Liga titles, a national record 32 Copa del Rey trophies, five UEFA Champions League crowns, and two continental trebles."
 category: "Everyday Life & Games"
 subcategory: "Sports & Recreation"
+quality: "Monograph"
+notability: "Cornerstone"
 tags:
   - "Association Football"
   - "Spanish Football"
@@ -11,7 +13,6 @@ tags:
   - "UEFA Champions League"
   - "Sports Clubs"
 lastUpdated: "2026-12-05"
-verificationStatus: "AI-Drafted"
 featured: false
 infobox:
   subtitle: "Professional Football Club"
@@ -71,21 +72,21 @@ Barcelona is one of the most successful clubs in world football, having won 29 S
 
 ## History
 
-### Foundation and Early Years
+### Foundation
 
 In October 1899, Swiss sportsman Hans (Joan) Gamper placed an advertisement in the Barcelona magazine *Los Deportes* seeking players to establish a football team.[1] On November 29, 1899, Gamper and eleven other founders—Walter Wild, Otto Kunzle, John and William Parsons, Otto Maier, Lluís d'Ossó, Bartomeu Terradas, Pere Cabot, Carles Pujol, Josep Llobet, and Enric Ducay—met at the Solé Gymnasium and founded Futbol Club Barcelona.[1] Gamper subsequently served as club president five separate times between 1908 and 1925 and shaped the club's intercultural, multi-sport identity and ties to Catalonia.[1][2]
 
-### European Breakthrough, the Sextuple, and Two Trebles
+### European dominance
 
 Although Barcelona established domestic prominence across the 20th century, its greatest sustained period of international dominance arrived in the late 2000s and 2010s.[3][6] In the 2008–09 season under manager Pep Guardiola, Barcelona defeated [[FC Bayern Munich]] and Chelsea in the knockout rounds before beating [[Manchester United F.C.]] on May 27, 2009 to win the UEFA Champions League, completing a continental treble alongside La Liga and the Copa del Rey.[6] By adding the Spanish Super Cup, UEFA Super Cup, and FIFA Club World Cup later that year, Barcelona became the first team in football history to capture all six available trophies in a single calendar year—the sextuple.[6]
 
 Two seasons later, in 2010–11, Barcelona won La Liga and eliminated [[Real Madrid CF]] in the Champions League semifinals before again defeating Manchester United in the final.[6] In 2014–15, under head coach Luis Enrique in his debut season, the club overcame Bayern Munich in the semifinals, clinched La Liga, beat Athletic Club in the Copa del Rey final at Camp Nou, and defeated Juventus in Berlin to become the first club in European football history to win two continental trebles.[6][7]
 
-### 2020s Resurgence
+### 2020s resurgence
 
 In the mid-2020s, Barcelona returned to domestic supremacy in Spain, winning the domestic treble of La Liga, Copa del Rey, and Supercopa de España in 2024–25 and retaining the league championship in May 2026 to reach 29 La Liga titles overall.[3][4] Alongside its men's first team, FC Barcelona operates leading women's football, basketball, handball, futsal, and roller hockey sections.[1][3]
 
-## Stadium and Identity
+## Stadium and identity
 
 FC Barcelona's home ground is **Camp Nou** (commercially titled **Spotify Camp Nou**), where the first team played its inaugural match on September 24, 1957.[1][6] Beyond its stadium, the club is closely associated with its youth academy system (*La Masia*) and its member-owned governance model, in which club members (*socis*) elect the club president rather than shares being owned by private investors.[1]
 
@@ -93,12 +94,4 @@ Barcelona's principal sporting rival is Real Madrid CF. The clubs first met in 1
 
 ## Honours
 
-As of the conclusion of the 2025–26 season, FC Barcelona's major men's football honours include:[3][4][5]
-
-| Competition | Titles | Notes |
-| --- | --- | --- |
-| **La Liga** | 29 | Back-to-back titles in 2024–25 and 2025–26.[3][4] |
-| **Copa del Rey** | 32 | All-time Spanish national record.[3][5] |
-| **UEFA Champions League / European Cup** | 5 | Including treble-winning triumphs in 2008–09 and 2014–15.[3][6][7] |
-| **European Trebles** | 2 | First European club to achieve two trebles (2008–09, 2014–15).[7] |
-| **Calendar-Year Sextuple** | 1 | First club in football history (2009).[6] |
+Through the conclusion of the 2025–26 season, FC Barcelona's men's first team has won 29 La Liga championships—including back-to-back titles in 2024–25 and 2025–26—and a Spanish-record 32 Copa del Rey trophies.[3][4][5] In Europe, the club holds five European Cup / UEFA Champions League crowns, highlighted by its historic 2009 calendar-year sextuple and continental trebles in 2008–09 and 2014–15.[3][6][7]

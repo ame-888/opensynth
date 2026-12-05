@@ -4,8 +4,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArticleBody } from "@/components/ArticleBody";
 import { ArticleInfobox } from "@/components/ArticleInfobox";
+import { ClassificationTag } from "@/components/ClassificationTag";
 import { FeedbackButton } from "@/components/FeedbackButton";
-import { StatusBadge } from "@/components/StatusBadge";
 import { TableOfContents } from "@/components/TableOfContents";
 import { SITE_CONFIG } from "@/config/site";
 import {
@@ -65,16 +65,28 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
           {article.title}
         </h1>
 
-        {/* "From OpenSynth..." subline + transparent AI provenance metadata bar (no reading time) */}
+        {/* Clean subline + classification & domain metadata bar */}
         <div
           id="article-metadata-bar"
           className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 text-xs text-[var(--ink-secondary)]"
         >
-          <span>From {SITE_CONFIG.title}, the solo AI-accelerated encyclopedia</span>
+          <span>From {SITE_CONFIG.title}</span>
 
           <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1.5">
-            <StatusBadge status={article.verificationStatus} />
-            <span className="text-[var(--ink-muted)]">Updated {formatDate(article.lastUpdated)}</span>
+            <ClassificationTag
+              axis="quality"
+              name={article.quality}
+              slug={article.qualitySlug}
+              showAxis
+              linked
+            />
+            <ClassificationTag
+              axis="notability"
+              name={article.notability}
+              slug={article.notabilitySlug}
+              showAxis
+              linked
+            />
             <span className="text-[var(--border-strong)]" aria-hidden="true">·</span>
             <Link
               href={`/category/${article.categorySlug}`}
@@ -87,6 +99,8 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
             <a href="#references" className="text-[var(--link)] hover:underline">
               {article.sourceCount} {article.sourceCount === 1 ? "source" : "sources"}
             </a>
+            <span className="text-[var(--border-strong)]" aria-hidden="true">·</span>
+            <span className="text-[var(--ink-muted)]">Updated {formatDate(article.lastUpdated)}</span>
           </div>
         </div>
       </header>
@@ -230,30 +244,54 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
               </section>
             )}
 
-            {/* Classic Wikipedia Bottom Categories Box */}
-            <div className="mt-9 border border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3.5 py-2 text-xs leading-relaxed text-[var(--ink-secondary)]">
-              <Link href="/categories" className="font-semibold text-[var(--link)] hover:underline">
-                Categories
-              </Link>
-              :{" "}
-              <Link
-                href={`/category/${article.categorySlug}`}
-                className="text-[var(--link)] hover:underline"
-              >
-                {article.category}
-              </Link>
-              {article.subcategory && (
-                <>
-                  <span className="mx-1.5 text-[var(--border-strong)]">|</span>
-                  <span>{article.subcategory}</span>
-                </>
-              )}
-              {article.tags.map((tag) => (
-                <span key={tag}>
-                  <span className="mx-1.5 text-[var(--border-strong)]">|</span>
-                  <span>{tag}</span>
-                </span>
-              ))}
+            {/* Classic Wikipedia Bottom Categories & Classification Box */}
+            <div className="mt-9 space-y-1.5 border border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3.5 py-2.5 text-xs leading-relaxed text-[var(--ink-secondary)]">
+              <div>
+                <Link href="/categories" className="font-semibold text-[var(--link)] hover:underline">
+                  Categories
+                </Link>
+                :{" "}
+                <Link
+                  href={`/category/${article.categorySlug}`}
+                  className="text-[var(--link)] hover:underline"
+                >
+                  {article.category}
+                </Link>
+                {article.subcategory && (
+                  <>
+                    <span className="mx-1.5 text-[var(--border-strong)]">|</span>
+                    <span>{article.subcategory}</span>
+                  </>
+                )}
+                {article.tags.map((tag) => (
+                  <span key={tag}>
+                    <span className="mx-1.5 text-[var(--border-strong)]">|</span>
+                    <span>{tag}</span>
+                  </span>
+                ))}
+              </div>
+              <div>
+                <Link
+                  href="/guidelines#classification"
+                  className="font-semibold text-[var(--link)] hover:underline"
+                >
+                  Classification
+                </Link>
+                :{" "}
+                <Link
+                  href={`/categories?view=quality&tier=${article.qualitySlug}`}
+                  className="text-[var(--link)] hover:underline"
+                >
+                  Quality: {article.quality}
+                </Link>
+                <span className="mx-1.5 text-[var(--border-strong)]">|</span>
+                <Link
+                  href={`/categories?view=notability&tier=${article.notabilitySlug}`}
+                  className="text-[var(--link)] hover:underline"
+                >
+                  Notability: {article.notability}
+                </Link>
+              </div>
             </div>
 
             {/* Reader Feedback Box */}

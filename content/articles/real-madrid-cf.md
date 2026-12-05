@@ -4,6 +4,8 @@ slug: "real-madrid-cf"
 summary: "A Spanish professional football club based in Madrid that holds the all-time records for both La Liga championships (36) and European Cup / UEFA Champions League titles (15)."
 category: "Everyday Life & Games"
 subcategory: "Sports & Recreation"
+quality: "Monograph"
+notability: "Cornerstone"
 tags:
   - "Association Football"
   - "Spanish Football"
@@ -11,7 +13,6 @@ tags:
   - "UEFA Champions League"
   - "Sports Clubs"
 lastUpdated: "2026-12-05"
-verificationStatus: "AI-Drafted"
 featured: false
 infobox:
   subtitle: "Professional Football Club"
@@ -62,15 +63,15 @@ Real Madrid is the most decorated club in European continental competition, hold
 
 ## History
 
-### Foundation and Early Decades
+### Early years
 
 Real Madrid was formally established on March 6, 1902, when the first Board of Directors of Madrid Foot Ball Club was elected.[1] The club quickly became a central force in the organization of early Spanish football, meeting Barcelona for the first time in 1902 during the *Copa de la Coronación*, an early national tournament that laid the groundwork for Spanish cup competition.[6]
 
-### The Bernabéu Era and European Dominance
+### The Bernabéu era
 
 A transformative period began when former player Santiago Bernabéu became club president in 1943 and initiated the construction of a monumental new stadium to replace the club's older Chamartín ground.[3] Under Bernabéu's leadership and featuring a celebrated squad including Alfredo Di Stéfano, Francisco Gento, Ferenc Puskás, Raymond Kopa, and José Santamaría, Real Madrid won the first five editions of the European Cup consecutively from 1956 to 1960.[1] A sixth European Cup followed in 1966 with a generation led by Amancio Amaro and José Martínez Pirri.[1]
 
-### Modern Era and 21st-Century Titles
+### Modern era
 
 In the 21st century, Real Madrid extended its continental record through an exceptionally successful cycle beginning in the mid-2010s.[1][2] Between 2014 and 2024, the club won six UEFA Champions League titles in ten years, including *La Decimocuarta* against Liverpool in Paris in 2022 and *La Decimoquinta*—its 15th European Cup—on June 1, 2024 at Wembley Stadium against Borussia Dortmund, with goals from Dani Carvajal and Vinícius Júnior under manager Carlo Ancelotti.[2] In August 2024, Real Madrid also defeated Atalanta in Warsaw with goals from Federico Valverde and Kylian Mbappé to claim a record sixth UEFA Super Cup.[2]
 
@@ -80,22 +81,11 @@ The club plays at the **Santiago Bernabéu Stadium** in Madrid's Chamartín dist
 
 Over its history, the stadium has hosted four European Cup finals—including Real Madrid's 2–0 victory over Fiorentina in 1957 and [[AC Milan]]'s 4–1 win over Ajax in 1969—as well as the 1964 European Nations' Cup final, the 1982 FIFA World Cup final, 36 Spanish Cup finals, and the second leg of the 2018 Copa Libertadores final.[4] In the 2020s, the club executed a major architectural redevelopment of the venue under president Florentino Pérez to modernize its exterior, roof, and year-round event infrastructure.[5]
 
-## Honours and Records
+## Honours
 
-Real Madrid's football trophy cabinet includes national and continental records recognized across European and world football.[1][2]
+Real Madrid holds Spain's all-time league record with 36 La Liga championships—most recently in 2023–24—alongside 20 Copa del Rey titles (last won in 2023 against Osasuna at La Cartuja) and 13 Spanish Super Cups (including its 2024 win over Barcelona).[1][2] In continental competition, the club's 15 European Cup / UEFA Champions League crowns and six UEFA Super Cups are both all-time records, supplemented by back-to-back UEFA Cup triumphs in 1985 and 1986.[1][2][4] Named FIFA's Best Club of the 20th Century, Real Madrid also holds nine world club championships across the Intercontinental Cup and FIFA Club World Cup formats.[1]
 
-| Competition | Titles | Notable Milestones |
-| --- | --- | --- |
-| **La Liga** | 36 | All-time Spanish record; latest won in 2023–24.[1][2] |
-| **UEFA Champions League / European Cup** | 15 | All-time record; first five consecutive (1956–1960) and latest in 2024.[1][2] |
-| **Copa del Rey** | 20 | Latest won in 2023 against Osasuna at La Cartuja.[1][2] |
-| **UEFA Super Cup** | 6 | All-time record; latest won in August 2024 against Atalanta.[1][2] |
-| **UEFA Cup** | 2 | Back-to-back titles in 1985 and 1986.[1][4] |
-| **Spanish Super Cup** | 13 | Latest won in 2024 against Barcelona.[1][2] |
-
-FIFA named Real Madrid the Best Club of the 20th Century, and the club also counts nine world club titles across the Intercontinental Cup and FIFA Club World Cup formats.[1]
-
-## Rivalry and Global Footprint
+## Rivalry and reach
 
 Real Madrid's foremost sporting rivalry is ***El Clásico*** against FC Barcelona, a fixture dating back to 1902 that pairs Spain's two most successful clubs and carries long-standing cultural and regional significance.[6]
 

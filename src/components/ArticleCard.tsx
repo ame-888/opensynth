@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { StatusBadge } from "@/components/StatusBadge";
-import { formatDate } from "@/lib/format";
+import { ClassificationTag } from "@/components/ClassificationTag";
 import type { ArticleSummary } from "@/types/article";
 
 interface ArticleCardProps {
@@ -39,10 +38,22 @@ export function ArticleCard({ article, compact = false }: ArticleCardProps) {
       </p>
 
       <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border)] pt-2.5 text-xs text-[var(--ink-muted)]">
-        <StatusBadge status={article.verificationStatus} />
+        <div className="flex flex-wrap items-center gap-1.5">
+          <ClassificationTag
+            axis="quality"
+            name={article.quality}
+            slug={article.qualitySlug}
+            linked
+          />
+          <ClassificationTag
+            axis="notability"
+            name={article.notability}
+            slug={article.notabilitySlug}
+            linked
+          />
+        </div>
         <span>
-          Updated {formatDate(article.lastUpdated)} · {article.sourceCount}{" "}
-          {article.sourceCount === 1 ? "source" : "sources"}
+          {article.sourceCount} {article.sourceCount === 1 ? "source" : "sources"}
         </span>
       </div>
     </article>

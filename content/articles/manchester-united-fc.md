@@ -4,6 +4,8 @@ slug: "manchester-united-fc"
 summary: "An English professional football club based in Old Trafford, Greater Manchester, founded in 1878, holding 20 English top-flight league titles—including a record 13 Premier League crowns—and three European Cups."
 category: "Everyday Life & Games"
 subcategory: "Sports & Recreation"
+quality: "Monograph"
+notability: "Cornerstone"
 tags:
   - "Association Football"
   - "English Football"
@@ -11,7 +13,6 @@ tags:
   - "UEFA Champions League"
   - "Sports Clubs"
 lastUpdated: "2026-12-05"
-verificationStatus: "AI-Drafted"
 featured: false
 infobox:
   subtitle: "Professional Football Club"
@@ -61,21 +62,21 @@ Across its history, Manchester United has won 20 English top-flight league title
 
 ## History
 
-### Railway Origins and Early Titles
+### Early years
 
 Manchester United began in 1878 as Newton Heath L&YR Football Club, formed by employees of the Lancashire and Yorkshire Railway.[1] The team entered England's First Division for the 1892–93 season before adopting the name Manchester United Football Club in 1902.[1] The club captured its first English league championship in 1908 and relocated to its permanent home at Old Trafford in 1910.[1]
 
-### Sir Matt Busby, the Munich Air Disaster, and 1968
+### The Busby era
 
 Following the Second World War, manager Sir Matt Busby built a celebrated youth-driven squad known as the "Busby Babes," winning the FA Cup in 1948 and establishing United among England's leading sides during the 1950s.[1] In February 1958, the Munich air disaster killed eight first-team players, prompting an outpouring of international support and a decade-long rebuilding effort.[1] Busby reconstructed the team around George Best, Bobby Charlton, and Denis Law—later immortalized outside Old Trafford as the club's "Holy Trinity"—and led Manchester United to victory over Benfica in the 1968 European Cup final, making United the first English club to lift the trophy.[1][2][3]
 
-### The Sir Alex Ferguson Era (1986–2013)
+### The Ferguson era
 
 Appointed manager in 1986, Sir Alex Ferguson ended a 26-year wait for an English league title by winning the inaugural 1992–93 Premier League season.[1][4] Over the next two decades, Ferguson transformed Manchester United into the defining force of English football, winning a record 13 Premier League championships, 11 Premier League Manager of the Season awards, and 528 victories from 810 Premier League matches before retiring at the end of the 2012–13 campaign—United's 20th top-flight league title overall.[1][4][5]
 
 The centerpiece of Ferguson's tenure was the 1998–99 season, when United became the first English club to complete the continental Treble of Premier League, FA Cup, and UEFA Champions League, overturning a deficit against [[FC Bayern Munich]] with stoppage-time goals in the final in Barcelona.[3] Ferguson added a second Champions League title in 2008 by defeating Chelsea on penalties, and twice reached subsequent finals against [[FC Barcelona]].[3]
 
-### Post-Ferguson Period
+### Recent years
 
 Following Ferguson's retirement in 2013, Manchester United experienced sustained managerial turnover—including tenures by David Moyes, Louis van Gaal, José Mourinho, and Erik ten Hag—while continuing to contest major cup competitions.[1][3][6] Under Mourinho, United won the 2016–17 UEFA Europa League, adding to its six major European trophies.[3] In May 2024, goals from teenagers Alejandro Garnacho and Kobbie Mainoo secured a 2–1 FA Cup final triumph over local rivals Manchester City, bringing the club's FA Cup total to 13.[1][6] United also reached the 2020–21 and 2024–25 Europa League finals.[3]
 
@@ -85,12 +86,4 @@ Following Ferguson's retirement in 2013, Manchester United experienced sustained
 
 ## Honours
 
-Manchester United ranks among the most decorated clubs in English and European football:[1][3][5][6]
-
-| Competition | Titles | Notes |
-| --- | --- | --- |
-| **English Top-Flight League** | 20 | Includes a record 13 Premier League titles (1992–93 to 2012–13).[1][4][5] |
-| **FA Cup** | 13 | Latest won in 2024 against Manchester City.[1][6] |
-| **UEFA Champions League / European Cup** | 3 | Won in 1968 (first English club), 1999 (Treble), and 2008.[1][3] |
-| **UEFA Europa League** | 1 | Won in 2016–17 under José Mourinho.[3] |
-| **FIFA Club World Cup** | 1 | Part of the club's international trophy record.[1] |
+Manchester United's trophy record spans 20 English top-flight league championships—including a competition-record 13 Premier League titles between 1992–93 and 2012–13—and 13 FA Cups, most recently won against Manchester City in 2024.[1][4][5][6] In international play, the club has lifted three European Cup / UEFA Champions League trophies (1968, 1999, and 2008), one UEFA Europa League title (2016–17), and one FIFA Club World Cup.[1][3]

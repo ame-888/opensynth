@@ -54,6 +54,23 @@ const CANONICAL_TAXONOMY = new Map([
   ],
 ]);
 
+const CANONICAL_QUALITY_TIERS = new Set([
+  "Opus",
+  "Monograph",
+  "Chronicle",
+  "Primer",
+  "Sketch",
+]);
+
+const CANONICAL_NOTABILITY_TIERS = new Set([
+  "Cornerstone",
+  "Landmark",
+  "Touchstone",
+  "Cult Classic",
+  "Deep Cut",
+  "Curio",
+]);
+
 const files = collectArticleFiles(ARTICLES_DIR);
 
 let errorCount = 0;
@@ -80,7 +97,7 @@ for (const { relPath: file, fullPath } of files) {
   }
 
   // 1. Required frontmatter fields
-  for (const field of ["title", "summary", "category", "subcategory", "lastUpdated", "verificationStatus"]) {
+  for (const field of ["title", "summary", "category", "subcategory", "quality", "notability", "lastUpdated"]) {
     if (data[field] === undefined || data[field] === null || String(data[field]).trim() === "") {
       errors.push(`Missing required frontmatter field "${field}".`);
     }
@@ -104,7 +121,7 @@ for (const { relPath: file, fullPath } of files) {
     }
   }
 
-  // 3. Canonical taxonomy validation (1 domain, 1 subcategory from src/config/taxonomy.ts, 3–6 tags)
+  // 3. Canonical taxonomy & classification validation
   if (data.category) {
     const validSubs = CANONICAL_TAXONOMY.get(data.category);
     if (!validSubs) {
@@ -116,6 +133,18 @@ for (const { relPath: file, fullPath } of files) {
         `Subcategory "${data.subcategory}" is not listed under "${data.category}" (${validSubs.join(", ")}).`
       );
     }
+  }
+
+  if (data.quality && !CANONICAL_QUALITY_TIERS.has(String(data.quality).trim())) {
+    errors.push(
+      `Quality "${data.quality}" is not a canonical grade (${Array.from(CANONICAL_QUALITY_TIERS).join(", ")}).`
+    );
+  }
+
+  if (data.notability && !CANONICAL_NOTABILITY_TIERS.has(String(data.notability).trim())) {
+    errors.push(
+      `Notability "${data.notability}" is not a canonical tier (${Array.from(CANONICAL_NOTABILITY_TIERS).join(", ")}).`
+    );
   }
 
   const tags = normalizeStringArray(data.tags);
@@ -184,26 +213,33 @@ for (const { relPath: file, fullPath } of files) {
     errors.push("Article body contains no inline citations.");
   }
 
-  // 6. Heading hierarchy check (clean ## / ### hierarchy; no # H1 in body)
+  // 6. Heading hierarchy & conciseness check (clean ## / ### hierarchy; no # H1 in body)
   const strippedContent = stripCodeAndComments(content);
-  const headingMatches = [...strippedContent.matchAll(/^(#{1,6})\s+.+$/gm)];
+  const headingMatches = [...strippedContent.matchAll(/^(#{1,6})\s+(.+)$/gm)];
   let previousLevel = 1;
-  let hasHeadingIssue = false;
+  let reportedHierarchyIssue = false;
   for (const match of headingMatches) {
     const level = match[1].length;
-    if (level === 1) {
-      warnings.push("Avoid `#` (H1) headings in article Markdown; the page renders the title as H1 automatically.");
-      hasHeadingIssue = true;
-      break;
-    }
-    if (level > previousLevel + 1) {
-      warnings.push(`Skipped heading level detected (jumped from H${previousLevel} to H${level}). Use clean ##/### hierarchy.`);
-      hasHeadingIssue = true;
-      break;
+    const rawHeading = match[2].trim();
+    if (!reportedHierarchyIssue) {
+      if (level === 1) {
+        warnings.push("Avoid `#` (H1) headings in article Markdown; the page renders the title as H1 automatically.");
+        reportedHierarchyIssue = true;
+      } else if (level > previousLevel + 1) {
+        warnings.push(`Skipped heading level detected (jumped from H${previousLevel} to H${level}). Use clean ##/### hierarchy.`);
+        reportedHierarchyIssue = true;
+      }
     }
     previousLevel = level;
+
+    const cleanHeading = rawHeading.replace(/[*_`]/g, "").trim();
+    const wordCount = cleanHeading.split(/\s+/).filter(Boolean).length;
+    if (wordCount > 5 || cleanHeading.length > 42) {
+      warnings.push(
+        `Heading "${cleanHeading}" is verbose (${wordCount} words, ${cleanHeading.length} chars); keep section titles concise.`
+      );
+    }
   }
-  void hasHeadingIssue;
 
   // 7. Internal [[Wikilink]] count & duplicate overlinking (MOS:OVERLINK)
   const wikilinks = extractWikilinks(strippedContent).map((link) => link.targetSlug);
@@ -235,7 +271,7 @@ for (const { relPath: file, fullPath } of files) {
 
   if (errors.length === 0 && warnings.length === 0) {
     console.log(
-      `✓ ${file} — ${references.length} sources, ${bodyMatches.length} body citations, ${wikilinks.length} wikilinks, taxonomy valid`
+      `✓ ${file} — ${data.quality} · ${data.notability} · ${references.length} sources, ${bodyMatches.length} body citations, ${wikilinks.length} wikilinks`
     );
   } else {
     console.log(`• ${file}`);

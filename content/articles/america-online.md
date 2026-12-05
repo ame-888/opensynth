@@ -4,6 +4,8 @@ slug: "america-online"
 summary: "America Online (AOL) is an American web portal, email service, and pioneering former dial-up internet service provider that introduced millions of households to consumer online services in the 1990s."
 category: "Technology & Computing"
 subcategory: "Internet & Web"
+quality: "Opus"
+notability: "Landmark"
 tags:
   - "internet-history"
   - "isps"
@@ -11,7 +13,6 @@ tags:
   - "instant-messaging"
   - "digital-media"
 lastUpdated: "2026-12-05"
-verificationStatus: "AI-Drafted"
 featured: false
 infobox:
   subtitle: "American web portal, email service, and former dial-up provider"
@@ -98,13 +99,13 @@ references:
 
 Widely recognized for mass-mailed trial discs, Elwood Edwards's *"You've got mail"* audio greeting, AOL Instant Messenger (`AIM`), and the 1993 Usenet expansion associated with [[Eternal September]], the company grew past 21 million subscribers by early 2000. Following a turbulent 2001 merger with Time Warner and a 2009 spinoff, AOL passed through Verizon Communications (2015), Apollo Global Management (2021), and Milan-based Bending Spoons (2026), shortly after retiring its legacy dial-up service on September 30, 2025.
 
-## Origins and early growth (1983–1995)
+## Origins
 
 America Online traces its corporate lineage to Control Video Corporation (CVC), founded in 1983 by William von Meister to distribute GameLine downloads over phone lines to Atari 2600 consoles.[1] After CVC collapsed, marketing hire Steve Case and colleagues organized Quantum Computer Services in May 1985 and launched the Q-Link online service for Commodore 64 and 128 machines in November of that year.[1][2][8] Over the next several years, Quantum expanded across computer platforms, introducing the name America Online in October 1989 for Macintosh and Apple II systems, launching an MS-DOS client in February 1991, and renaming the entire company America Online, Inc. in October 1991.[2]
 
 In 1989, Case sought a friendly spoken voice for software alerts; customer service employee Karen Edwards recommended her husband, broadcaster Elwood Edwards, who recorded *"Welcome"*, *"You've got mail"*, *"File's done"*, and *"Goodbye"* on cassette in his living room for $200.[4][5] America Online completed an initial public offering on the Nasdaq Stock Market on March 19, 1992, at $11.50 per share, raising $66 million to expand its network against larger rivals CompuServe and Prodigy.[2][3] With the arrival of its Windows client in January 1993 and the opening of commercial access to Usenet later that year—an influx veterans came to call *"the September that never ended"*—membership reached one million in August 1994 and five million by February 1996.[2][6][7]
 
-## Mass adoption, acquisitions, and AIM (1996–1999)
+## Expansion
 
 Rather than targeting technical specialists, AOL marketed internet connectivity to everyday consumers through ubiquitous free trial floppy disks and CD-ROMs distributed by mail and magazines—at its height accounting for up to half of all CD-ROMs manufactured in the United States.[2][8]
 
@@ -114,25 +115,15 @@ In late 1996, AOL shifted from metered plans ($9.95 per month for five hours) to
 
 Flush with rising subscriber counts and dot-com equity, AOL moved to consolidate the sector and integrate Web publishing.[1][2] It announced plans to acquire CompuServe's online services in September 1997, agreed to purchase ICQ developer Mirabilis in June 1998, and acquired web browser pioneer Netscape Communications in a $4.2 billion deal announced in November 1998.[1][2] By December 1999, AOL membership passed 20 million, climbing above 21 million core subscribers (plus 2 million on CompuServe) by February 2000.[2][10]
 
-## Time Warner merger and corporate transitions (2000–2021)
+## Time Warner and after
 
 At the crest of the dot-com boom in January 2000, America Online announced a stock-based merger with traditional media conglomerate Time Warner, valued around $163 billion–$164 billion for AOL alone at peak valuation and granting AOL shareholders 55 percent of the combined AOL Time Warner enterprise.[1][11][15] Closed in January 2001 with Time Warner's Gerald Levin as CEO and Steve Case as chairman, the combination was billed as a convergence of broadband cable pipes, news, film, and internet audiences.[1][3][11]
-
-| Year | Ownership / Milestone | Context and Valuation |
-| --- | --- | --- |
-| 1985 | Quantum Computer Services founded | Successor to 1983 Control Video Corporation[1][2] |
-| 1991 | Renamed America Online, Inc. | Publicly listed on Nasdaq in March 1992[2][3] |
-| 2001 | AOL Time Warner merger closes | Combined new and traditional media; peak ~$164B valuation[11][15] |
-| 2009 | Spun off from Time Warner | Independent public media company after 2002 write-down[1][12] |
-| 2015 | Acquired by Verizon Communications | $4.4 billion all-cash deal; 2.1 million dial-up subscribers[13][15] |
-| 2021 | Sold to Apollo Global Management | $5 billion sale of Verizon Media (renamed Yahoo)[14][15] |
-| 2026 | Acquired by Bending Spoons | Email and portal business (~30M monthly users) sold by Yahoo[16][17] |
 
 As the dot-com bubble burst and consumers migrated to high-speed broadband, AOL's advertising revenue and dial-up base eroded.[1][12] In April 2002, AOL Time Warner reported a $54.2 billion first-quarter loss—the largest in corporate history—driven by a massive asset write-down.[1] Case stepped down as chairman in January 2003, and the parent company dropped "AOL" from its corporate name later that year before spinning AOL back off into an independent public firm in December 2009.[1][3][12]
 
 As a standalone media and advertising business, AOL acquired *The Huffington Post* for $315 million in February 2011.[1] In May 2015, Verizon Communications agreed to buy AOL for $4.4 billion in cash, later combining it with Yahoo under a short-lived division called Oath (renamed Verizon Media), before selling the entire unit in May 2021 to Apollo Global Management for $5 billion in cash, preferred interests, and a retained 10 percent stake.[13][14]
 
-## Dial-up sunset and recent ownership (2025–2026)
+## Recent history
 
 Under Yahoo's ownership within Apollo, AOL retained only `"in the low thousands"` of dial-up customers by 2021—down from 2.1 million at the 2015 Verizon acquisition—reflecting a national shift toward broadband in which U.S. Census data estimated 163,401 households still relied solely on dial-up in 2023.[15] On September 30, 2025, AOL formally discontinued its legacy dial-up internet service and companion dialer software.[15]
 
