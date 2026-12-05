@@ -32,6 +32,8 @@ export interface ArticleSummary {
   summary: string;
   category: string;
   categorySlug: string;
+  subcategory?: string;
+  subcategorySlug?: string;
   tags: string[];
   lastUpdated: string;
   verificationStatus: string;
@@ -51,12 +53,23 @@ export interface Article extends ArticleSummary {
   citedReferenceIndices: number[];
 }
 
-export interface CategoryInfo {
+export interface SubcategoryGroup {
   name: string;
   slug: string;
   count: number;
   articles: ArticleSummary[];
+}
+
+export interface CategoryInfo {
+  name: string;
+  slug: string;
+  description: string;
+  count: number;
+  articles: ArticleSummary[];
+  subcategories: SubcategoryGroup[];
+  plannedSubcategories: string[];
   tags: string[];
+  isCanonical: boolean;
 }
 
 export interface SearchIndexItem {
@@ -65,6 +78,7 @@ export interface SearchIndexItem {
   summary: string;
   category: string;
   categorySlug: string;
+  subcategory?: string;
   tags: string[];
   lastUpdated: string;
   verificationStatus: string;

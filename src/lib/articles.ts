@@ -1,6 +1,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
+import {
+  ENCYCLOPEDIA_TAXONOMY,
+  findTaxonomyCategoryByName,
+} from "@/config/taxonomy";
 import { slugify } from "@/lib/format";
 import { renderArticleMarkdown } from "@/lib/markdown";
 import type {
@@ -11,10 +15,19 @@ import type {
   CategoryInfo,
   InfoboxRow,
   SearchIndexItem,
+  SubcategoryGroup,
 } from "@/types/article";
 
 const ARTICLES_DIR = path.join(process.cwd(), "content", "articles");
-const RESERVED_INFOBOX_KEYS = new Set(["title", "subtitle", "image", "imageAlt", "caption", "fields", "facts"]);
+const RESERVED_INFOBOX_KEYS = new Set([
+  "title",
+  "subtitle",
+  "image",
+  "imageAlt",
+  "caption",
+  "fields",
+  "facts",
+]);
 
 interface RawReference {
   title?: unknown;
@@ -44,7 +57,6 @@ function parseInfobox(raw: unknown, fallbackTitle: string): ArticleInfobox {
   const obj = raw as Record<string, unknown>;
   const rows: InfoboxRow[] = [];
 
-  // Support explicit `fields` / `facts` array or record if provided
   const explicitFields = obj.fields ?? obj.facts;
   if (Array.isArray(explicitFields)) {
     for (const entry of explicitFields) {
@@ -66,7 +78,6 @@ function parseInfobox(raw: unknown, fallbackTitle: string): ArticleInfobox {
     }
   }
 
-  // Also parse arbitrary top-level key-value pairs inside `infobox:` in declaration order
   for (const [key, value] of Object.entries(obj)) {
     if (RESERVED_INFOBOX_KEYS.has(key)) continue;
     const values = normalizeStringArray(value);
@@ -159,9 +170,19 @@ function readArticleFile(filename: string): ParsedFile {
     typeof data.slug === "string" && data.slug.trim() ? slugify(data.slug) : slugify(fallbackSlug);
   const title = typeof data.title === "string" && data.title.trim() ? data.title.trim() : fallbackSlug;
   const summaryText = typeof data.summary === "string" ? data.summary.trim() : "";
-  const category =
+
+  const rawCategory =
     typeof data.category === "string" && data.category.trim() ? data.category.trim() : "General";
-  const categorySlug = slugify(category);
+  const matchedTaxonomy = findTaxonomyCategoryByName(rawCategory);
+  const category = matchedTaxonomy ? matchedTaxonomy.name : rawCategory;
+  const categorySlug = matchedTaxonomy ? matchedTaxonomy.slug : slugify(rawCategory);
+
+  const subcategory =
+    typeof data.subcategory === "string" && data.subcategory.trim()
+      ? data.subcategory.trim()
+      : undefined;
+  const subcategorySlug = subcategory ? slugify(subcategory) : undefined;
+
   const tags = normalizeStringArray(data.tags);
   const lastUpdated = normalizeDateField(data.lastUpdated);
   const verificationStatus =
@@ -180,6 +201,8 @@ function readArticleFile(filename: string): ParsedFile {
     summary: summaryText,
     category,
     categorySlug,
+    subcategory,
+    subcategorySlug,
     tags,
     lastUpdated,
     verificationStatus,
@@ -234,40 +257,102 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
   };
 }
 
-export function getAllCategories(): CategoryInfo[] {
-  const articles = getAllArticles();
-  const map = new Map<string, CategoryInfo>();
+function buildSubcategoryGroups(
+  articles: ArticleSummary[],
+  plannedSubcategories: readonly string[]
+): SubcategoryGroup[] {
+  const groups = new Map<string, SubcategoryGroup>();
 
   for (const article of articles) {
-    const existing = map.get(article.categorySlug);
+    const subName = article.subcategory || "General";
+    const subSlug = slugify(subName);
+    const existing = groups.get(subSlug);
     if (existing) {
       existing.count += 1;
       existing.articles.push(article);
-      for (const tag of article.tags) {
-        if (!existing.tags.includes(tag)) {
-          existing.tags.push(tag);
-        }
-      }
     } else {
-      map.set(article.categorySlug, {
-        name: article.category,
-        slug: article.categorySlug,
+      groups.set(subSlug, {
+        name: subName,
+        slug: subSlug,
         count: 1,
         articles: [article],
-        tags: [...article.tags],
       });
     }
   }
 
-  return Array.from(map.values()).sort((a, b) => a.name.localeCompare(b.name));
+  const orderMap = new Map(plannedSubcategories.map((name, idx) => [slugify(name), idx]));
+
+  return Array.from(groups.values()).sort((a, b) => {
+    const orderA = orderMap.get(a.slug) ?? 999;
+    const orderB = orderMap.get(b.slug) ?? 999;
+    if (orderA !== orderB) return orderA - orderB;
+    return a.name.localeCompare(b.name);
+  });
+}
+
+export function getAllCategories(options?: { includeEmpty?: boolean }): CategoryInfo[] {
+  const includeEmpty = options?.includeEmpty ?? false;
+  const articles = getAllArticles();
+  const bySlug = new Map<string, ArticleSummary[]>();
+
+  for (const article of articles) {
+    const list = bySlug.get(article.categorySlug) ?? [];
+    list.push(article);
+    bySlug.set(article.categorySlug, list);
+  }
+
+  const results: CategoryInfo[] = [];
+
+  // 1. Canonical taxonomy categories in editorial order
+  for (const canonical of ENCYCLOPEDIA_TAXONOMY) {
+    const catArticles = bySlug.get(canonical.slug) ?? [];
+    if (!includeEmpty && catArticles.length === 0) continue;
+
+    const tags = Array.from(new Set(catArticles.flatMap((a) => a.tags)));
+    results.push({
+      name: canonical.name,
+      slug: canonical.slug,
+      description: canonical.description,
+      count: catArticles.length,
+      articles: catArticles,
+      subcategories: buildSubcategoryGroups(catArticles, canonical.subcategories),
+      plannedSubcategories: [...canonical.subcategories],
+      tags,
+      isCanonical: true,
+    });
+    bySlug.delete(canonical.slug);
+  }
+
+  // 2. Any custom non-canonical categories present in article frontmatter
+  const extraEntries = Array.from(bySlug.entries()).sort(([, listA], [, listB]) =>
+    (listA[0]?.category ?? "").localeCompare(listB[0]?.category ?? "")
+  );
+
+  for (const [slug, catArticles] of extraEntries) {
+    const name = catArticles[0]?.category ?? slug;
+    const tags = Array.from(new Set(catArticles.flatMap((a) => a.tags)));
+    results.push({
+      name,
+      slug,
+      description: `Encyclopedia entries filed under ${name}.`,
+      count: catArticles.length,
+      articles: catArticles,
+      subcategories: buildSubcategoryGroups(catArticles, []),
+      plannedSubcategories: [],
+      tags,
+      isCanonical: false,
+    });
+  }
+
+  return results;
 }
 
 export function getCategoryBySlug(categorySlug: string): CategoryInfo | null {
-  return getAllCategories().find((cat) => cat.slug === categorySlug) ?? null;
+  return getAllCategories({ includeEmpty: true }).find((cat) => cat.slug === categorySlug) ?? null;
 }
 
 export function getRelatedArticles(
-  current: Pick<ArticleSummary, "slug" | "categorySlug" | "tags">,
+  current: Pick<ArticleSummary, "slug" | "categorySlug" | "subcategorySlug" | "tags">,
   limit = 3
 ): { articles: ArticleSummary[]; isDirectMatch: boolean } {
   const others = getAllArticles().filter((article) => article.slug !== current.slug);
@@ -275,6 +360,9 @@ export function getRelatedArticles(
 
   const scored = others.map((article) => {
     let score = 0;
+    if (current.subcategorySlug && article.subcategorySlug === current.subcategorySlug) {
+      score += 4;
+    }
     if (article.categorySlug === current.categorySlug) {
       score += 3;
     }
@@ -312,6 +400,7 @@ export function getSearchIndex(): SearchIndexItem[] {
     summary: article.summary,
     category: article.category,
     categorySlug: article.categorySlug,
+    subcategory: article.subcategory,
     tags: article.tags,
     lastUpdated: article.lastUpdated,
     verificationStatus: article.verificationStatus,
@@ -322,13 +411,15 @@ export function getSearchIndex(): SearchIndexItem[] {
 
 export function getEncyclopediaStats() {
   const articles = getAllArticles();
-  const categories = getAllCategories();
+  const activeCategories = getAllCategories({ includeEmpty: false });
+  const totalTaxonomyCategories = getAllCategories({ includeEmpty: true });
   const totalSources = articles.reduce((sum, article) => sum + article.sourceCount, 0);
   const latestUpdate = articles[0]?.lastUpdated ?? "";
 
   return {
     articleCount: articles.length,
-    categoryCount: categories.length,
+    activeCategoryCount: activeCategories.length,
+    categoryCount: totalTaxonomyCategories.length,
     totalSources,
     latestUpdate,
   };

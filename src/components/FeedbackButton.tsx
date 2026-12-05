@@ -25,7 +25,7 @@ function buildGithubIssueUrl(params: {
     `- **Last Updated:** ${params.lastUpdated}`,
     ``,
     `### Issue / Suggested Correction`,
-    `<!-- Describe the factual inaccuracy, outdated detail, broken citation, or typo below. -->`,
+    `<!-- Describe the factual inaccuracy, uncited claim, broken reference, or typo below. -->`,
     ``,
     `### Supporting Source (optional)`,
     `<!-- Link to a primary or authoritative source confirming the correction. -->`,
@@ -118,16 +118,10 @@ export function FeedbackButton({
 
   return (
     <>
-      <div className="flex flex-col gap-4 rounded-xl border border-[var(--border)] bg-[var(--bg-subtle)]/65 p-5 sm:flex-row sm:items-center sm:justify-between">
-        <div className="space-y-1">
-          <h3 className="font-editorial text-lg font-semibold text-[var(--ink)]">
-            Spot an inaccuracy or outdated source?
-          </h3>
-          <p className="text-sm text-[var(--ink-secondary)]">
-            {SITE_CONFIG.title} is solo-edited and read-only, so reader corrections go straight to
-            the editor—no account hoops or wiki edit wars.
-          </p>
-        </div>
+      <div className="flex flex-col gap-3 rounded-lg border border-[var(--border)] px-4 py-3.5 sm:flex-row sm:items-center sm:justify-between">
+        <p className="text-sm text-[var(--ink-secondary)]">
+          Notice an error, uncited claim, or broken link?
+        </p>
 
         {useFormEndpoint ? (
           <button
@@ -137,9 +131,9 @@ export function FeedbackButton({
               setStatus("idle");
               setModalOpen(true);
             }}
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-elevated)] px-4 py-2.5 text-sm font-medium text-[var(--ink)] shadow-[var(--shadow-sm)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)] cursor-pointer"
+            className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-md border border-[var(--border-strong)] bg-[var(--bg-elevated)] px-3.5 py-1.5 text-sm font-medium text-[var(--ink)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)] cursor-pointer"
           >
-            <Flag className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
+            <Flag className="h-3.5 w-3.5 text-[var(--accent)]" aria-hidden="true" />
             <span>Report an Error / Suggest a Fix</span>
           </button>
         ) : (
@@ -147,16 +141,15 @@ export function FeedbackButton({
             id="report-error-button"
             type="button"
             onClick={handleGithubClick}
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-elevated)] px-4 py-2.5 text-sm font-medium text-[var(--ink)] shadow-[var(--shadow-sm)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)] cursor-pointer"
+            className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-md border border-[var(--border-strong)] bg-[var(--bg-elevated)] px-3.5 py-1.5 text-sm font-medium text-[var(--ink)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)] cursor-pointer"
           >
-            <Flag className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
+            <Flag className="h-3.5 w-3.5 text-[var(--accent)]" aria-hidden="true" />
             <span>Report an Error / Suggest a Fix</span>
-            <ExternalLink className="h-3.5 w-3.5 text-[var(--ink-muted)]" aria-hidden="true" />
+            <ExternalLink className="h-3 w-3 text-[var(--ink-muted)]" aria-hidden="true" />
           </button>
         )}
       </div>
 
-      {/* Optional Formspree / Web3Forms modal when configured */}
       {useFormEndpoint && modalOpen && (
         <div
           role="dialog"
@@ -167,7 +160,7 @@ export function FeedbackButton({
           }}
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 px-4 backdrop-blur-[2px]"
         >
-          <div className="w-full max-w-lg rounded-xl border border-[var(--border-strong)] bg-[var(--bg-elevated)] p-6 shadow-[var(--shadow-lg)]">
+          <div className="w-full max-w-lg rounded-lg border border-[var(--border-strong)] bg-[var(--bg-elevated)] p-6 shadow-[var(--shadow-lg)]">
             <div className="flex items-start justify-between gap-4">
               <div>
                 <h3
@@ -184,14 +177,14 @@ export function FeedbackButton({
                 type="button"
                 onClick={() => setModalOpen(false)}
                 aria-label="Close feedback modal"
-                className="rounded-lg p-1.5 text-[var(--ink-muted)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink)] cursor-pointer"
+                className="rounded p-1 text-[var(--ink-muted)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink)] cursor-pointer"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
 
             {status === "sent" ? (
-              <div className="mt-5 rounded-lg border border-[var(--status-verified-border)] bg-[var(--status-verified-bg)] p-4 text-sm text-[var(--status-verified-fg)]">
+              <div className="mt-5 rounded-md border border-[var(--status-verified-border)] bg-[var(--status-verified-bg)] p-4 text-sm text-[var(--status-verified-fg)]">
                 <div className="flex items-center gap-2 font-medium">
                   <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
                   <span>Thank you—your report has been sent to the editor.</span>
@@ -210,12 +203,13 @@ export function FeedbackButton({
                     id="feedback-type"
                     value={issueType}
                     onChange={(e) => setIssueType(e.target.value)}
-                    className="w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-sm text-[var(--ink)] focus:border-[var(--accent)] focus:outline-none"
+                    className="w-full rounded-md border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-sm text-[var(--ink)] focus:border-[var(--accent)] focus:outline-none"
                   >
                     <option value="Factual error">Factual error</option>
+                    <option value="Uncited or weakly cited claim">Uncited or weakly cited claim</option>
                     <option value="Outdated information">Outdated information</option>
-                    <option value="Broken or missing citation">Broken or missing citation</option>
-                    <option value="Typo or clarity improvement">Typo or clarity improvement</option>
+                    <option value="Broken citation link">Broken citation link</option>
+                    <option value="Style, neutrality, or typo">Style, neutrality, or typo</option>
                   </select>
                 </div>
 
@@ -232,8 +226,8 @@ export function FeedbackButton({
                     rows={4}
                     value={details}
                     onChange={(e) => setDetails(e.target.value)}
-                    placeholder="Quote the sentence or section and describe the accurate correction..."
-                    className="w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-sm text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:border-[var(--accent)] focus:outline-none"
+                    placeholder="Quote the passage and explain the correction..."
+                    className="w-full rounded-md border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-sm text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:border-[var(--accent)] focus:outline-none"
                   />
                 </div>
 
@@ -250,7 +244,7 @@ export function FeedbackButton({
                     value={sourceUrl}
                     onChange={(e) => setSourceUrl(e.target.value)}
                     placeholder="https://..."
-                    className="w-full rounded-lg border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-sm text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:border-[var(--accent)] focus:outline-none"
+                    className="w-full rounded-md border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-sm text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:border-[var(--accent)] focus:outline-none"
                   />
                 </div>
 
@@ -272,14 +266,14 @@ export function FeedbackButton({
                   <button
                     type="button"
                     onClick={() => setModalOpen(false)}
-                    className="rounded-lg border border-[var(--border)] px-3.5 py-2 text-sm text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)] cursor-pointer"
+                    className="rounded-md border border-[var(--border)] px-3.5 py-1.5 text-sm text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)] cursor-pointer"
                   >
                     Cancel
                   </button>
                   <button
                     type="submit"
                     disabled={status === "submitting"}
-                    className="inline-flex items-center gap-2 rounded-lg bg-[var(--accent)] px-4 py-2 text-sm font-medium text-[#faf9f6] transition-colors hover:bg-[var(--accent-hover)] disabled:opacity-60 cursor-pointer"
+                    className="inline-flex items-center gap-1.5 rounded-md bg-[var(--accent)] px-4 py-1.5 text-sm font-medium text-[#faf9f6] transition-colors hover:bg-[var(--accent-hover)] disabled:opacity-60 cursor-pointer"
                   >
                     <Send className="h-3.5 w-3.5" aria-hidden="true" />
                     <span>{status === "submitting" ? "Sending..." : "Submit Report"}</span>

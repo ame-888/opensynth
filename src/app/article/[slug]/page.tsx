@@ -1,14 +1,5 @@
 import type { Metadata } from "next";
-import {
-  ArrowUp,
-  BookMarked,
-  Calendar,
-  ChevronRight,
-  Clock,
-  ExternalLink,
-  FolderOpen,
-  Tag,
-} from "lucide-react";
+import { ArrowUp, ChevronRight, ExternalLink } from "lucide-react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArticleBody } from "@/components/ArticleBody";
@@ -68,11 +59,11 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
   const hasInfobox = Boolean(article.infobox.image || article.infobox.rows.length > 0);
 
   return (
-    <main className="mx-auto max-w-[1320px] px-4 pt-8 pb-8 sm:px-6 lg:px-8">
-      {/* Breadcrumb */}
+    <main className="mx-auto max-w-[1280px] px-4 pt-7 pb-8 sm:px-6 lg:px-8">
+      {/* Clean Taxonomy Breadcrumb */}
       <nav
         aria-label="Breadcrumb"
-        className="mb-5 flex flex-wrap items-center gap-1.5 text-xs text-[var(--ink-muted)]"
+        className="mb-4 flex flex-wrap items-center gap-1.5 text-xs text-[var(--ink-muted)]"
       >
         <Link href="/" className="hover:text-[var(--accent)] transition-colors">
           Home
@@ -84,80 +75,74 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
         >
           {article.category}
         </Link>
-        <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
-        <span className="font-medium text-[var(--ink-secondary)]">{article.title}</span>
+        {article.subcategory && (
+          <>
+            <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
+            <span>{article.subcategory}</span>
+          </>
+        )}
       </nav>
 
-      {/* Article Title & Transparent AI Metadata Bar */}
-      <header className="border-b border-[var(--border)] pb-6">
-        <h1 className="font-editorial text-3xl font-semibold leading-[1.12] tracking-[-0.02em] text-[var(--ink)] sm:text-4xl lg:text-[2.75rem]">
+      {/* Title & Clean Flat Metadata Strip */}
+      <header>
+        <h1 className="font-editorial text-3xl font-semibold leading-[1.12] tracking-[-0.02em] text-[var(--ink)] sm:text-4xl lg:text-[2.65rem]">
           {article.title}
         </h1>
 
-        {article.summary && (
-          <p className="mt-3 max-w-3xl text-base leading-relaxed text-[var(--ink-secondary)] sm:text-lg">
-            {article.summary}
-          </p>
-        )}
-
-        {/* Prominent Editorial Metadata Bar */}
         <div
           id="article-metadata-bar"
-          className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2.5 rounded-xl border border-[var(--border)] bg-[var(--bg-subtle)]/75 px-4 py-3 text-xs text-[var(--ink-secondary)]"
+          className="mt-4 flex flex-wrap items-center gap-x-3.5 gap-y-2 border-y border-[var(--border)] py-2.5 text-xs text-[var(--ink-secondary)]"
         >
           <StatusBadge status={article.verificationStatus} />
 
-          <span className="hidden h-4 w-px bg-[var(--border-strong)] sm:inline-block" aria-hidden="true" />
+          <span className="font-mono-meta">Updated {formatDate(article.lastUpdated)}</span>
 
-          <span className="inline-flex items-center gap-1.5 font-mono-meta">
-            <Calendar className="h-3.5 w-3.5 text-[var(--ink-muted)]" aria-hidden="true" />
-            <span>Updated {formatDate(article.lastUpdated)}</span>
-          </span>
+          <span className="text-[var(--border-strong)]" aria-hidden="true">·</span>
 
           <Link
             href={`/category/${article.categorySlug}`}
-            className="inline-flex items-center gap-1.5 font-mono-meta text-[var(--accent)] hover:text-[var(--accent-hover)] transition-colors"
+            className="font-mono-meta text-[var(--accent)] hover:text-[var(--accent-hover)] transition-colors"
           >
-            <FolderOpen className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>{article.category}</span>
+            {article.category}
+            {article.subcategory ? ` / ${article.subcategory}` : ""}
           </Link>
+
+          <span className="text-[var(--border-strong)]" aria-hidden="true">·</span>
 
           <a
             href="#references"
-            className="inline-flex items-center gap-1.5 font-mono-meta hover:text-[var(--accent)] transition-colors"
+            className="font-mono-meta hover:text-[var(--accent)] transition-colors"
           >
-            <BookMarked className="h-3.5 w-3.5 text-[var(--ink-muted)]" aria-hidden="true" />
-            <span>
-              {article.sourceCount} {article.sourceCount === 1 ? "source" : "sources"}
-            </span>
+            {article.sourceCount} {article.sourceCount === 1 ? "source" : "sources"}
           </a>
 
-          <span className="inline-flex items-center gap-1.5 font-mono-meta text-[var(--ink-muted)]">
-            <Clock className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>{article.readingTimeMinutes} min read</span>
+          <span className="text-[var(--border-strong)]" aria-hidden="true">·</span>
+
+          <span className="font-mono-meta text-[var(--ink-muted)]">
+            {article.readingTimeMinutes} min read
           </span>
         </div>
       </header>
 
-      {/* Main 3-Column Encyclopedia Grid: Sticky ToC (left) | Prose (center) | Infobox (right) */}
+      {/* Main 3-Column Encyclopedia Grid */}
       <div
         className={`mt-8 grid grid-cols-1 gap-8 ${
           hasInfobox
-            ? "lg:grid-cols-[minmax(0,1fr)_310px] xl:grid-cols-[215px_minmax(0,1fr)_310px]"
-            : "xl:grid-cols-[215px_minmax(0,1fr)]"
+            ? "lg:grid-cols-[minmax(0,1fr)_300px] xl:grid-cols-[205px_minmax(0,1fr)_300px]"
+            : "xl:grid-cols-[205px_minmax(0,1fr)]"
         }`}
       >
-        {/* Left: Sticky Desktop Table of Contents */}
+        {/* Left: Sticky Desktop ToC */}
         <TableOfContents
           items={article.toc}
           hasReferences={article.references.length > 0}
           variant="sidebar"
         />
 
-        {/* Right on desktop / Stacked cleanly on top for mobile: Infobox */}
+        {/* Right (Desktop) / Top (Mobile): Infobox */}
         {hasInfobox && (
           <div className="order-1 lg:order-2 xl:order-3">
-            <div className="lg:sticky lg:top-24">
+            <div className="lg:sticky lg:top-20">
               <ArticleInfobox infobox={article.infobox} fallbackTitle={article.title} />
             </div>
           </div>
@@ -171,35 +156,17 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
             variant="mobile"
           />
 
-          <article className="max-w-[70ch]">
+          <article className="max-w-[68ch]">
             <ArticleBody html={article.html} references={article.references} />
 
-            {/* Tags */}
-            {article.tags.length > 0 && (
-              <div className="mt-10 flex flex-wrap items-center gap-2 border-t border-[var(--border)] pt-6">
-                <span className="inline-flex items-center gap-1 font-mono-meta text-xs uppercase tracking-wider text-[var(--ink-muted)] mr-1">
-                  <Tag className="h-3.5 w-3.5" aria-hidden="true" />
-                  Tags
-                </span>
-                {article.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="rounded-full border border-[var(--border)] bg-[var(--bg-subtle)] px-3 py-1 font-mono-meta text-xs text-[var(--ink-secondary)]"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </div>
-            )}
-
-            {/* Numbered References Section */}
+            {/* Clean Unboxed Numbered References */}
             {article.references.length > 0 && (
               <section
                 id="references"
                 aria-labelledby="references-heading"
-                className="mt-12 scroll-mt-24 border-t border-[var(--border)] pt-8"
+                className="mt-12 scroll-mt-24 border-t border-[var(--border)] pt-7"
               >
-                <div className="mb-5 flex items-baseline justify-between gap-4">
+                <div className="mb-4 flex items-baseline justify-between gap-4">
                   <h2
                     id="references-heading"
                     className="font-editorial text-2xl font-semibold tracking-tight text-[var(--ink)]"
@@ -208,51 +175,43 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                   </h2>
                   <span className="font-mono-meta text-xs text-[var(--ink-muted)]">
                     {article.references.length}{" "}
-                    {article.references.length === 1 ? "cited source" : "cited sources"}
+                    {article.references.length === 1 ? "source" : "sources"}
                   </span>
                 </div>
 
-                <ol className="space-y-2.5">
+                <ol className="space-y-2 text-sm">
                   {article.references.map((ref) => {
                     const isCitedInBody = citedSet.has(ref.index);
                     return (
                       <li
                         key={ref.index}
                         id={`ref-${ref.index}`}
-                        className="reference-item flex items-start gap-3 rounded-lg border border-[var(--border)] bg-[var(--bg-elevated)] px-4 py-3 text-sm"
+                        className="reference-item flex items-baseline gap-2.5 rounded px-2.5 py-1.5 border border-transparent"
                       >
-                        <span className="mt-0.5 shrink-0 font-mono-meta text-xs font-semibold text-[var(--accent)]">
+                        <span className="shrink-0 font-mono-meta text-xs font-medium text-[var(--accent)]">
                           [{ref.index}]
                         </span>
 
-                        <div className="min-w-0 flex-1">
+                        <div className="min-w-0 flex-1 leading-relaxed">
                           {ref.url ? (
                             <a
                               href={ref.url}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-baseline gap-1.5 font-medium text-[var(--ink)] hover:text-[var(--accent)] transition-colors"
+                              className="inline-flex items-baseline gap-1 font-medium text-[var(--ink)] hover:text-[var(--accent)] transition-colors"
                             >
                               <span>{ref.title}</span>
                               <ExternalLink
-                                className="h-3.5 w-3.5 shrink-0 translate-y-0.5 text-[var(--ink-muted)]"
+                                className="h-3 w-3 shrink-0 translate-y-0.5 text-[var(--ink-muted)]"
                                 aria-hidden="true"
                               />
                             </a>
                           ) : (
                             <span className="font-medium text-[var(--ink)]">{ref.title}</span>
                           )}
-
-                          <div className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 font-mono-meta text-xs text-[var(--ink-muted)]">
-                            {(ref.publisher || ref.url) && (
-                              <span>{ref.publisher || getHostname(ref.url)}</span>
-                            )}
-                            {ref.date && (
-                              <>
-                                <span>·</span>
-                                <span>{formatDate(ref.date)}</span>
-                              </>
-                            )}
+                          <div className="mt-0.5 font-mono-meta text-xs text-[var(--ink-muted)]">
+                            {ref.publisher || (ref.url ? getHostname(ref.url) : "")}
+                            {ref.date ? ` · ${formatDate(ref.date)}` : ""}
                           </div>
                         </div>
 
@@ -261,7 +220,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                             href={`#cite-${ref.index}`}
                             title={`Jump back to citation [${ref.index}]`}
                             aria-label={`Jump back to citation ${ref.index} in article`}
-                            className="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded border border-[var(--border)] text-[var(--ink-muted)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
+                            className="shrink-0 rounded p-0.5 text-[var(--ink-muted)] hover:text-[var(--accent)] transition-colors"
                           >
                             <ArrowUp className="h-3.5 w-3.5" aria-hidden="true" />
                           </a>
@@ -273,8 +232,31 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
               </section>
             )}
 
-            {/* Reader Feedback (No Public Editing) */}
-            <section aria-label="Article feedback" className="mt-12">
+            {/* Filing & Tags Footer Line */}
+            {article.tags.length > 0 && (
+              <div className="mt-8 flex flex-wrap items-center gap-2 border-t border-[var(--border)] pt-5 font-mono-meta text-xs text-[var(--ink-muted)]">
+                <span>Filed under:</span>
+                <Link
+                  href={`/category/${article.categorySlug}`}
+                  className="text-[var(--accent)] hover:underline"
+                >
+                  {article.category}
+                </Link>
+                {article.subcategory && <span>/ {article.subcategory}</span>}
+                <span>·</span>
+                {article.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="rounded bg-[var(--bg-subtle)] px-2 py-0.5 text-[var(--ink-secondary)]"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            )}
+
+            {/* Calm Reader Feedback Bar */}
+            <section aria-label="Article feedback" className="mt-8">
               <FeedbackButton
                 articleTitle={article.title}
                 articleSlug={article.slug}
@@ -289,29 +271,24 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
       {relatedArticles.length > 0 && (
         <section
           aria-labelledby="related-articles-heading"
-          className="mt-16 border-t border-[var(--border)] pt-10"
+          className="mt-14 border-t border-[var(--border)] pt-8"
         >
-          <div className="mb-6 flex items-baseline justify-between gap-4">
-            <div>
-              <p className="font-mono-meta text-[11px] uppercase tracking-[0.14em] text-[var(--ink-muted)]">
-                {isDirectMatch ? "Related Reading" : "Continue Exploring"}
-              </p>
-              <h2
-                id="related-articles-heading"
-                className="font-editorial mt-1 text-2xl font-semibold tracking-tight text-[var(--ink)]"
-              >
-                {isDirectMatch ? "Related Articles" : `More from ${SITE_CONFIG.title}`}
-              </h2>
-            </div>
+          <div className="mb-5 flex items-baseline justify-between gap-4">
+            <h2
+              id="related-articles-heading"
+              className="font-editorial text-2xl font-semibold tracking-tight text-[var(--ink)]"
+            >
+              {isDirectMatch ? "Related Articles" : `More from ${SITE_CONFIG.title}`}
+            </h2>
             <Link
               href="/categories"
-              className="text-sm font-medium text-[var(--accent)] hover:text-[var(--accent-hover)] transition-colors"
+              className="text-sm text-[var(--accent)] hover:text-[var(--accent-hover)] transition-colors"
             >
               All entries →
             </Link>
           </div>
 
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {relatedArticles.map((related) => (
               <ArticleCard key={related.slug} article={related} compact />
             ))}

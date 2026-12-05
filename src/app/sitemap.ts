@@ -5,7 +5,7 @@ import { getAllArticles, getAllCategories } from "@/lib/articles";
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_CONFIG.siteUrl.replace(/\/$/, "");
   const articles = getAllArticles();
-  const categories = getAllCategories();
+  const categories = getAllCategories({ includeEmpty: true });
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {
@@ -19,6 +19,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/guidelines`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
     },
     {
       url: `${baseUrl}/about`,

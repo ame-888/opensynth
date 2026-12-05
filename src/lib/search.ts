@@ -3,12 +3,12 @@ import type { SearchIndexItem } from "@/types/article";
 export interface SearchResult {
   item: SearchIndexItem;
   score: number;
-  matchedFields: Array<"title" | "category" | "tags" | "summary">;
+  matchedFields: Array<"title" | "category" | "subcategory" | "tags" | "summary">;
 }
 
 /**
  * Fast, zero-dependency weighted client-side search across
- * article titles, categories, tags, and summaries.
+ * article titles, categories, subcategories, tags, and summaries.
  */
 export function searchArticles(items: SearchIndexItem[], rawQuery: string): SearchResult[] {
   const query = rawQuery.trim().toLowerCase();
@@ -20,12 +20,13 @@ export function searchArticles(items: SearchIndexItem[], rawQuery: string): Sear
   for (const item of items) {
     const titleLower = item.title.toLowerCase();
     const categoryLower = item.category.toLowerCase();
+    const subcategoryLower = (item.subcategory ?? "").toLowerCase();
     const summaryLower = item.summary.toLowerCase();
     const tagsLower = item.tags.map((t) => t.toLowerCase());
 
     let score = 0;
     let allTokensMatched = true;
-    const fields = new Set<"title" | "category" | "tags" | "summary">();
+    const fields = new Set<"title" | "category" | "subcategory" | "tags" | "summary">();
 
     // Full phrase bonus
     if (titleLower === query) {
@@ -47,6 +48,14 @@ export function searchArticles(items: SearchIndexItem[], rawQuery: string): Sear
       fields.add("category");
     }
 
+    if (subcategoryLower && subcategoryLower === query) {
+      score += 45;
+      fields.add("subcategory");
+    } else if (subcategoryLower && subcategoryLower.includes(query)) {
+      score += 28;
+      fields.add("subcategory");
+    }
+
     if (tagsLower.some((tag) => tag === query)) {
       score += 42;
       fields.add("tags");
@@ -60,7 +69,6 @@ export function searchArticles(items: SearchIndexItem[], rawQuery: string): Sear
       fields.add("summary");
     }
 
-    // Per-token evaluation so multi-word queries work cleanly
     for (const token of tokens) {
       let tokenScore = 0;
 
@@ -71,6 +79,10 @@ export function searchArticles(items: SearchIndexItem[], rawQuery: string): Sear
       if (categoryLower.includes(token)) {
         tokenScore += 14;
         fields.add("category");
+      }
+      if (subcategoryLower && subcategoryLower.includes(token)) {
+        tokenScore += 16;
+        fields.add("subcategory");
       }
       if (tagsLower.some((tag) => tag.includes(token))) {
         tokenScore += 16;

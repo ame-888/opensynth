@@ -1,6 +1,6 @@
 # OpenSynth
 
-> A solo-authored, read-only, proudly AI-accelerated online encyclopedia built with Next.js App Router and Tailwind CSS—designed for zero-backend static deployment on Vercel and effortless one-file-at-a-time expansion via Git.
+> A solo-authored, read-only, proudly AI-accelerated online encyclopedia built with Next.js App Router and Tailwind CSS—designed for zero-backend static deployment on Vercel, Wikipedia-inspired editorial discipline, and structured long-term expansion via Git.
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fame-888%2Fopensynth)
 
@@ -8,17 +8,34 @@
 
 ## Key Features
 
-- **Zero Backend, Zero Database:** Every page—homepage, articles, categories, directory, sitemap, and search index—is statically generated at build time from Markdown files in `/content/articles/`.
-- **Single-Constant Rebranding:** Rename the entire encyclopedia from `OpenSynth` to anything you want by editing `SITE_TITLE` in `src/config/site.ts`.
-- **Proudly AI-Accelerated Provenance:** Every article renders a clean metadata bar beneath its title showing verification status (e.g., `AI-Drafted · Human-Verified`), last-updated date, category, source count, and reading time.
-- **Classic Encyclopedia Layout (Light & Dark Mode):**
-  - Auto-generated sticky **Table of Contents** on the left (collapsible drawer on mobile) extracted from `H2` / `H3` headings.
-  - Structured **Infobox** on the right (stacked cleanly on mobile) with optional image, caption, and flexible key-value facts.
-  - **Inline numbered citations** (`[1]`, `[2]`) with interactive hover previews, smooth scrolling, and jump-back links in the References section.
-  - **Related articles** matched automatically by category and tags.
-- **Instant Client-Side Search:** Accessible from the homepage hero, top navbar, or anywhere via `/` and `Ctrl+K` (`⌘K`), searching across titles, summaries, categories, and tags.
-- **Categories & A–Z Directory:** Browse entries by subject (`/categories`, `/category/[name]`) or via an interactive alphabetical index.
-- **Reader Feedback Without Public Editing:** Every article includes a **"Report an Error / Suggest a Fix"** button that opens a pre-filled GitHub Issue (or submits to a configurable Formspree / Web3Forms endpoint).
+- **Zero Backend, Zero Database:** Every route—homepage, articles, category taxonomy, editorial guidelines, sitemap, and search index—prerenders statically at build time from Markdown files in `/content/articles/`.
+- **Single-Constant Rebranding:** Rename the entire encyclopedia by changing `SITE_TITLE` in `src/config/site.ts`.
+- **Wikipedia-Inspired Editorial Guidelines (`/guidelines`):** Clearly documented, top-level standards covering neutral tone, inline body citations, citation-free leads supported by the body, anti-overlinking discipline, infobox accuracy, and transparent AI provenance.
+- **Scalable 2-Level Category System (`src/config/taxonomy.ts`):** Every article files cleanly under one of eight non-overlapping top-level domains plus one focused subcategory and cross-cutting tags, preventing category sprawl as the encyclopedia grows.
+- **Clean, Minimalist Encyclopedia UI (Light & Dark Mode):**
+  - Distraction-free reading layout with sticky desktop / collapsible mobile **Table of Contents** (`H2` / `H3`).
+  - Structured **Infobox** card on the right (stacked cleanly on mobile) with optional image, caption, and flexible key-value rows.
+  - **Inline numbered citations** (`[1]`, `[2]`) with hover previews, smooth jump scrolling, and reference back-links.
+  - **Instant client-side search** accessible from the homepage, top navbar, or anywhere via `/` and `Ctrl+K` (`⌘K`).
+  - **Reader feedback without public editing:** Pre-filled GitHub Issue button (or configurable Formspree/Web3Forms modal) capturing article title and URL.
+- **Automated Editorial Validation (`npm run check:content`):** Checks frontmatter completeness, canonical category/subcategory placement, citation-to-reference integrity, and excessive external linking before you push.
+
+---
+
+## Category Taxonomy
+
+Defined once in `src/config/taxonomy.ts`:
+
+| Domain | Subcategories |
+| --- | --- |
+| **Science & Nature** | Biology & Genetics, Physics & Astronomy, Chemistry, Medicine & Health, Earth & Environment |
+| **Technology & Computing** | Computing & Software, Internet & Web, Artificial Intelligence, Hardware & Electronics, Engineering |
+| **History & Society** | World History, Internet History, Politics & Law, Economics, Social Movements |
+| **Culture & Media** | Video Games, Film & Television, Music, Literature, Visual Arts & Design, Digital Culture |
+| **People & Biographies** | Scientists & Inventors, Artists & Creators, Technologists, Historical Figures |
+| **Philosophy & Ideas** | Philosophy & Ethics, Mathematics & Logic, Linguistics, Psychology |
+| **Geography & Places** | Countries & Regions, Cities & Landmarks, Natural Features |
+| **Everyday Life & Games** | Sports & Recreation, Tabletop & Puzzles, Food & Drink, Architecture & Transport |
 
 ---
 
@@ -28,24 +45,28 @@
 ├── content/
 │   └── articles/
 │       ├── _template.md          # Copy-paste template (ignored by build)
-│       ├── crispr-cas9.md        # Sample: Science & Technology
-│       ├── eternal-september.md  # Sample: Internet History
-│       └── hollow-knight.md      # Sample: Video Games
+│       ├── crispr-cas9.md        # Science & Nature / Biology & Genetics
+│       ├── eternal-september.md  # History & Society / Internet History
+│       └── hollow-knight.md      # Culture & Media / Video Games
 ├── public/
-│   └── images/articles/          # Optional local infobox images
+│   └── images/articles/          # Optional local infobox illustrations
+├── scripts/
+│   └── check-articles.mjs        # Automated taxonomy & citation validator
 └── src/
     ├── app/
-    │   ├── page.tsx              # Homepage (search, stats, categories, grid)
+    │   ├── page.tsx              # Clean minimalist homepage
     │   ├── article/[slug]/       # Static article pages
-    │   ├── categories/           # Categories & A–Z directory
-    │   ├── category/[name]/      # Individual category pages
-    │   ├── about/                # Editorial manifesto
+    │   ├── categories/           # 8-domain Category Tree & A–Z Index
+    │   ├── category/[name]/      # Domain page with subcategory filtering
+    │   ├── guidelines/           # Wikipedia-inspired Editorial Guidelines
+    │   ├── about/                # Editorial manifesto & status legend
     │   ├── search-index.json/    # Static JSON search index
-    │   ├── sitemap.ts            # Auto-generated XML sitemap
-    │   └── robots.ts             # robots.txt
-    ├── components/               # UI components (Header, Search, ToC, Infobox, Feedback)
-    ├── config/site.ts            # Single-source site title, repo, and feedback config
-    └── lib/                      # Markdown parser, content loader, search engine
+    │   └── sitemap.ts            # Auto-generated XML sitemap
+    ├── components/               # Minimal UI components
+    ├── config/
+    │   ├── site.ts               # Single SITE_TITLE constant & feedback settings
+    │   └── taxonomy.ts           # Canonical 8-domain category taxonomy
+    └── lib/                      # Markdown parser, loader, search engine
 ```
 
 ---
@@ -55,109 +76,61 @@
 **Prerequisites:** Node.js 20+ and npm.
 
 ```bash
-# 1. Clone the repository
 git clone https://github.com/ame-888/opensynth.git
 cd opensynth
-
-# 2. Install dependencies
 npm install
-
-# 3. Start the local development server
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-To verify a production static build locally:
+Useful scripts:
 
 ```bash
-npm run build
-npm start
+npm run check:content   # Validate frontmatter, taxonomy, citations, and link hygiene
+npm run lint            # Run ESLint
+npm run build           # Verify full static production build
+npm start               # Serve production build locally
 ```
 
 ---
 
 ## Deploying to Vercel (Zero Config)
 
-This repository is pre-configured for zero-friction automatic deployments on Vercel:
+1. Log in to [vercel.com](https://vercel.com) and choose **Add New → Project**.
+2. Import **`ame-888/opensynth`** from GitHub.
+3. Keep the default Next.js build settings (`npm run build`) and click **Deploy**.
+4. *(Optional)* Set `NEXT_PUBLIC_SITE_URL` in Vercel Environment Variables when connecting a custom domain.
 
-1. Log in to [vercel.com](https://vercel.com) and click **Add New → Project**.
-2. Import **`ame-888/opensynth`** from your connected GitHub account.
-3. Keep all default settings (Vercel automatically detects **Next.js**, runs `npm run build`, and serves every prerendered page from its Edge CDN).
-4. *(Optional)* Add an environment variable `NEXT_PUBLIC_SITE_URL` set to your custom domain (e.g., `https://opensynth.org`) for canonical OpenGraph URLs and `sitemap.xml`.
-5. Click **Deploy**. Every future `git push` to `main` automatically rebuilds and publishes new or updated articles in seconds.
-
----
-
-## Renaming the Encyclopedia
-
-Open `src/config/site.ts` and change the top-level constant:
-
-```ts
-export const SITE_TITLE = "OpenSynth"; // Change to "Omnipedia", "Aklipedia", etc.
-```
-
-This single change updates the navbar, homepage hero, `<title>` tags, OpenGraph metadata, footer, and the About manifesto automatically.
+Every push to `main` automatically rebuilds and publishes static pages globally.
 
 ---
 
 ## Adding a New Article (Step-by-Step)
 
-1. **Copy the template** inside `/content/articles/`:
+1. Copy the template inside `/content/articles/`:
 
    ```bash
-   cp content/articles/_template.md content/articles/my-new-topic.md
+   cp content/articles/_template.md content/articles/my-topic.md
    ```
 
-   *(Files starting with `_` are automatically ignored during builds.)*
-
-2. **Fill in the frontmatter:**
-   - `title`, `slug`, `summary`, `category`, `tags`, `lastUpdated` (`YYYY-MM-DD`), `verificationStatus`
-   - `infobox`: Optional `subtitle`, `image` (local `/images/articles/...` path or remote URL), `imageAlt`, `caption`, plus **any arbitrary key-value pairs** (string or list of strings).
-   - `references`: Ordered list of sources with `title`, `url`, `date`, and optional `publisher`.
-
-3. **Write the body in Markdown:**
-   - Use `##` (H2) and `###` (H3) headings—these automatically build the Table of Contents.
-   - Cite references inline with `[1]`, `[2]`, etc. Matching bracketed numbers are automatically turned into linked superscripts with hover previews and reference jump-backs.
-   - Standard GitHub-Flavored Markdown tables, lists, blockquotes, and code blocks are supported out of the box.
-
-4. **Commit and push:**
+2. Set `category` and `subcategory` from the canonical taxonomy in `src/config/taxonomy.ts`, fill in `infobox` facts, and add numbered `references`.
+3. Write the article following `/guidelines`:
+   - Keep the lead concise and citation-free if every claim is substantiated in the body below.
+   - Support every factual claim in the body with inline references (`[1]`, `[2]`).
+   - Avoid excessive hyperlinks in prose.
+4. Validate and push:
 
    ```bash
-   git add content/articles/my-new-topic.md
-   git commit -m "Add article: My New Topic"
+   npm run check:content
+   git add content/articles/my-topic.md
+   git commit -m "Add article: My Topic"
    git push
    ```
-
-   Vercel will automatically rebuild and publish the new article at `/article/my-new-topic`, update the total article counter, register any new category, and include it in instant client-side search.
 
 ---
 
 ## Configuring the Feedback Button
 
-Every article footer renders a **"Report an Error / Suggest a Fix"** button (`src/components/FeedbackButton.tsx`) that automatically captures the article title, slug, live URL, and last-updated date.
+Every article footer renders a **"Report an Error / Suggest a Fix"** button (`src/components/FeedbackButton.tsx`) that captures the article title, slug, live URL, and last-updated date.
 
-### Option A: Pre-Filled GitHub Issues (Default — Zero Setup)
-
-By default, `src/config/site.ts` sets `feedback.mode = "github-issue"` pointing to `ame-888/opensynth`. Clicking the button opens a pre-populated GitHub Issue in a new tab. No API keys or third-party accounts required.
-
-### Option B: Formspree or Web3Forms Modal
-
-To accept corrections without requiring readers to have a GitHub account:
-
-1. In `src/config/site.ts`, change `feedback.mode` to `"form-endpoint"`:
-
-   ```ts
-   feedback: {
-     mode: "form-endpoint",
-     formEndpoint: process.env.NEXT_PUBLIC_FEEDBACK_FORM_ENDPOINT || "",
-     web3FormsAccessKey: process.env.NEXT_PUBLIC_WEB3FORMS_KEY || "",
-     issueLabels: "article-feedback",
-   }
-   ```
-
-2. Set the environment variable in `.env.local` and in your Vercel Project Settings:
-   - **Formspree:** `NEXT_PUBLIC_FEEDBACK_FORM_ENDPOINT=https://formspree.io/f/your-form-id`
-   - **Web3Forms:** `NEXT_PUBLIC_FEEDBACK_FORM_ENDPOINT=https://api.web3forms.com/submit` and `NEXT_PUBLIC_WEB3FORMS_KEY=your-public-access-key`
-
-When enabled, clicking the button opens a clean inline submission modal right on the article page.
+- **Default (`github-issue`):** Opens a pre-filled GitHub Issue on `ame-888/opensynth` with zero extra setup.
+- **Optional Form Endpoint (`form-endpoint`):** In `src/config/site.ts`, set `feedback.mode` to `"form-endpoint"` and configure `NEXT_PUBLIC_FEEDBACK_FORM_ENDPOINT` (Formspree or Web3Forms, plus `NEXT_PUBLIC_WEB3FORMS_KEY` if using Web3Forms).

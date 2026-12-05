@@ -295,12 +295,13 @@ export function SearchProvider({ items, children }: SearchProviderProps) {
                           }`}
                         >
                           <div className="min-w-0 flex-1">
-                            <div className="flex flex-wrap items-center gap-2">
+                            <div className="flex flex-wrap items-baseline gap-2">
                               <span className="font-editorial text-base font-semibold text-[var(--ink)]">
                                 {result.item.title}
                               </span>
-                              <span className="rounded-md bg-[var(--bg-subtle)] px-1.5 py-0.5 font-mono-meta text-[10px] uppercase tracking-wide text-[var(--accent)]">
+                              <span className="font-mono-meta text-[11px] text-[var(--accent)]">
                                 {result.item.category}
+                                {result.item.subcategory ? ` / ${result.item.subcategory}` : ""}
                               </span>
                             </div>
                             <p className="mt-0.5 line-clamp-2 text-xs leading-relaxed text-[var(--ink-secondary)]">
