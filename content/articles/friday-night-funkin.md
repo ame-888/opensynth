@@ -1,0 +1,45 @@
+---
+title: "Friday Night Funkin'"
+slug: "friday-night-funkin"
+summary: "A rhythm game created for Ludum Dare 47 using HaxeFlixel, with a browser demo and tools for editing charts."
+category: "Culture & Media"
+subcategory: "Video Games"
+quality: "Primer"
+notability: "Cult Classic"
+tags:
+  - "Rhythm Games"
+  - "Game Jams"
+  - "Browser Games"
+  - "Modding"
+lastUpdated: "2026-12-05"
+featured: false
+infobox:
+  subtitle: "Rhythm game"
+references:
+  - title: "Friday Night Funkin' project README"
+    url: "https://github.com/FunkinCrew/Funkin/blob/v0.8.6/README.md"
+    date: "2026-08-12"
+    publisher: "The Funkin' Crew"
+  - title: "v0.8.6"
+    url: "https://github.com/FunkinCrew/Funkin/releases/tag/v0.8.6"
+    date: "2026-08-12"
+    publisher: "The Funkin' Crew"
+  - title: "Friday Night Funkin' play state"
+    url: "https://github.com/FunkinCrew/Funkin/blob/v0.8.6/source/funkin/play/PlayState.hx"
+    date: "2026-08-12"
+    publisher: "The Funkin' Crew"
+---
+
+***Friday Night Funkin'*** is a rhythm game created using HaxeFlixel for Ludum Dare 47. The game presents songs as duels with separate note streams for the player and the opponent.
+
+## Game jam origins
+
+The developers identify Ludum Dare 47 as the event for which they built the game and credit the Newgrounds community as an influence on the project. They link to a playable demo on Newgrounds and downloadable demo builds for Windows, macOS, and [[Linux]]. Their documentation credits both programmers and contributors responsible for the game's art and music.[1]
+
+## Rhythm duels
+
+During a song, the game reads a chart and assigns its notes to the opponent or the player. The player responds to the notes in time with the music. Missing notes affects the score and health, while sustaining a held note can earn additional points as it is played.[3]
+
+## Chart editing
+
+Song charts and their metadata can be edited inside the game. The 0.8.6 notes describe changes to the Chart Editor, including the addition of album and sticker-pack metadata fields and more predictable ordering when the editor exports chart data. The same release addressed the naming of exported vocal tracks. The developers maintain separate documentation for people who want to create modifications.[1][2]

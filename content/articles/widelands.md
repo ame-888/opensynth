@@ -1,0 +1,41 @@
+---
+title: "Widelands"
+slug: "widelands"
+summary: "An open-source strategy game inspired by The Settlers II, built around the connections between settlements, roads, and production."
+category: "Culture & Media"
+subcategory: "Video Games"
+quality: "Primer"
+notability: "Deep Cut"
+tags:
+  - "Real-Time Strategy"
+  - "Settlement Building"
+  - "Resource Management"
+  - "Open Source"
+lastUpdated: "2026-12-05"
+featured: false
+infobox:
+  subtitle: "Settlement-building strategy game"
+references:
+  - title: "Widelands project README"
+    url: "https://github.com/widelands/widelands/blob/v1.3.1/README.md"
+    date: "2026-02-22"
+    publisher: "Widelands Development Team"
+  - title: "Basic control tutorial text"
+    url: "https://github.com/widelands/widelands/blob/v1.3.1/data/campaigns/tutorial01_basic_control.wmf/scripting/texts.lua"
+    date: "2026-02-22"
+    publisher: "Widelands Development Team"
+  - title: "Widelands 1.3.1"
+    url: "https://github.com/widelands/widelands/releases/tag/v1.3.1"
+    date: "2026-02-22"
+    publisher: "Widelands Development Team"
+---
+
+***Widelands*** is an open-source real-time strategy game inspired by *The Settlers II*. The player builds up a settlement and links its buildings with roads to keep supplies moving.
+
+## Settlement economy
+
+The basic tutorial begins at a headquarters that houses workers, soldiers, and supplies. Materials such as logs and granite serve as construction inputs, so the tutorial asks the player to establish a lumberjack's hut close to trees. The site then needs a road connecting its flag to the headquarters. Once connected, the building joins the settlement's network for moving goods.[2]
+
+## Campaigns and multiplayer
+
+Widelands offers single-player campaigns and a multiplayer mode. The team distributes the code under the GNU General Public License, with separate licenses used for some of the assets. The notes for version 1.3.1 explain that the update fixed a multiplayer synchronization problem and that clients running 1.3 and 1.3.1 could not join the same network game.[1][3]
