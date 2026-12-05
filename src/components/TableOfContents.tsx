@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronDown, List } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { TocItem } from "@/types/article";
 
@@ -35,7 +35,7 @@ export function TableOfContents({ items, hasReferences, variant }: TableOfConten
         }
       },
       {
-        rootMargin: "-88px 0px -70% 0px",
+        rootMargin: "-72px 0px -70% 0px",
         threshold: 0,
       }
     );
@@ -51,24 +51,21 @@ export function TableOfContents({ items, hasReferences, variant }: TableOfConten
 
   if (variant === "mobile") {
     return (
-      <div className="mb-6 rounded-xl border border-[var(--border)] bg-[var(--bg-elevated)] shadow-[var(--shadow-sm)] xl:hidden">
+      <div className="mb-5 border border-[var(--border-strong)] bg-[var(--bg-subtle)] xl:hidden">
         <button
           id="mobile-toc-toggle"
           type="button"
           onClick={() => setMobileOpen((prev) => !prev)}
           aria-expanded={mobileOpen}
           aria-controls="mobile-toc-panel"
-          className="flex w-full items-center justify-between px-4 py-3 text-left text-sm font-medium text-[var(--ink)] cursor-pointer"
+          className="flex w-full items-center justify-between px-3.5 py-2 text-left text-sm font-semibold text-[var(--ink)] cursor-pointer"
         >
-          <span className="inline-flex items-center gap-2">
-            <List className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />
-            <span>Table of Contents</span>
-            <span className="font-mono-meta text-xs text-[var(--ink-muted)]">
-              ({items.length})
-            </span>
+          <span>
+            Contents{" "}
+            <span className="font-normal text-xs text-[var(--ink-muted)]">({items.length})</span>
           </span>
           <ChevronDown
-            className={`h-4 w-4 text-[var(--ink-muted)] transition-transform duration-200 ${
+            className={`h-4 w-4 text-[var(--ink-muted)] transition-transform ${
               mobileOpen ? "rotate-180" : ""
             }`}
             aria-hidden="true"
@@ -79,26 +76,26 @@ export function TableOfContents({ items, hasReferences, variant }: TableOfConten
           <nav
             id="mobile-toc-panel"
             aria-label="Table of contents"
-            className="border-t border-[var(--border)] px-4 py-3"
+            className="border-t border-[var(--border)] px-3.5 py-2.5"
           >
-            <ol className="space-y-1.5 text-sm">
+            <ol className="space-y-1 text-sm">
               {items.map((item) => (
                 <li key={item.id} className={item.level === 3 ? "pl-4" : ""}>
                   <a
                     href={`#${item.id}`}
                     onClick={() => setMobileOpen(false)}
-                    className="block py-0.5 text-[var(--ink-secondary)] hover:text-[var(--accent)] transition-colors"
+                    className="block py-0.5 text-[var(--link)] hover:underline"
                   >
                     {item.text}
                   </a>
                 </li>
               ))}
               {hasReferences && (
-                <li className="border-t border-[var(--border)] pt-2 mt-2">
+                <li className="pt-1">
                   <a
                     href="#references"
                     onClick={() => setMobileOpen(false)}
-                    className="block py-0.5 font-medium text-[var(--ink-secondary)] hover:text-[var(--accent)] transition-colors"
+                    className="block py-0.5 text-[var(--link)] hover:underline"
                   >
                     References
                   </a>
@@ -112,31 +109,33 @@ export function TableOfContents({ items, hasReferences, variant }: TableOfConten
   }
 
   return (
-    <aside
-      aria-label="Table of contents"
-      className="hidden xl:block"
-    >
-      <div className="sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto pr-3">
-        <div className="mb-3 flex items-center gap-2 font-mono-meta text-[11px] font-medium uppercase tracking-[0.12em] text-[var(--ink-muted)]">
-          <List className="h-3.5 w-3.5" aria-hidden="true" />
-          <span>Contents</span>
+    <aside aria-label="Contents" className="hidden xl:block">
+      <div className="sticky top-18 max-h-[calc(100vh-5.5rem)] overflow-y-auto pr-3">
+        <div className="mb-2.5 border-b border-[var(--border)] pb-1.5 text-xs font-bold text-[var(--ink)]">
+          Contents
         </div>
 
-        <nav className="border-l border-[var(--border)]">
-          <ol className="space-y-1">
+        <nav>
+          <ol className="space-y-1 text-[13px] leading-snug">
+            <li>
+              <a
+                href="#top"
+                className="block py-0.5 font-semibold text-[var(--ink)] hover:underline"
+              >
+                (Top)
+              </a>
+            </li>
             {items.map((item) => {
               const isActive = activeId === item.id;
               return (
-                <li key={item.id}>
+                <li key={item.id} className={item.level === 3 ? "pl-3.5" : ""}>
                   <a
                     href={`#${item.id}`}
                     onClick={() => setActiveId(item.id)}
-                    className={`-ml-px block border-l-2 py-1 text-[13px] leading-snug transition-colors ${
-                      item.level === 3 ? "pl-6" : "pl-3.5"
-                    } ${
+                    className={`block py-0.5 transition-colors ${
                       isActive
-                        ? "border-[var(--accent)] font-medium text-[var(--accent)]"
-                        : "border-transparent text-[var(--ink-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--ink)]"
+                        ? "font-bold text-[var(--ink)]"
+                        : "text-[var(--link)] hover:underline"
                     }`}
                   >
                     {item.text}
@@ -146,14 +145,14 @@ export function TableOfContents({ items, hasReferences, variant }: TableOfConten
             })}
 
             {hasReferences && (
-              <li className="pt-2 mt-2 border-t border-[var(--border)]/70">
+              <li>
                 <a
                   href="#references"
                   onClick={() => setActiveId("references")}
-                  className={`-ml-px block border-l-2 py-1 pl-3.5 text-[13px] leading-snug transition-colors ${
+                  className={`block py-0.5 transition-colors ${
                     activeId === "references"
-                      ? "border-[var(--accent)] font-medium text-[var(--accent)]"
-                      : "border-transparent text-[var(--ink-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--ink)]"
+                      ? "font-bold text-[var(--ink)]"
+                      : "text-[var(--link)] hover:underline"
                   }`}
                 >
                   References

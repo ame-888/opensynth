@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { ArticleCard } from "@/components/ArticleCard";
 import { HeroSearch } from "@/components/HeroSearch";
+import { StatusBadge } from "@/components/StatusBadge";
 import { SITE_CONFIG } from "@/config/site";
 import {
   getAllArticles,
@@ -8,6 +8,7 @@ import {
   getEncyclopediaStats,
   getSearchIndex,
 } from "@/lib/articles";
+import { formatDate } from "@/lib/format";
 
 export default function HomePage() {
   const articles = getAllArticles();
@@ -15,125 +16,253 @@ export default function HomePage() {
   const stats = getEncyclopediaStats();
   const searchItems = getSearchIndex();
 
+  const featuredArticle = articles.find((a) => a.featured) ?? articles[0];
+
   return (
-    <main className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-      {/* Clean Encyclopedia Masthead & Search */}
-      <section className="mx-auto max-w-2xl py-12 text-center sm:py-16">
-        <h1 className="font-editorial text-4xl font-semibold tracking-[-0.025em] text-[var(--ink)] sm:text-5xl">
-          {SITE_CONFIG.title}
-        </h1>
+    <main className="mx-auto max-w-[1280px] px-4 py-6 sm:px-6 lg:px-8">
+      {/* Classic Wikipedia Main Page Welcome Banner */}
+      <section className="border border-[var(--border-strong)] bg-[var(--bg-subtle)] px-5 py-5">
+        <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+          <div>
+            <h1 className="font-editorial text-2xl font-normal tracking-[-0.01em] text-[var(--ink)] sm:text-3xl">
+              Welcome to <span className="font-semibold">{SITE_CONFIG.title}</span>
+            </h1>
+            <p className="mt-1 text-sm text-[var(--ink-secondary)]">
+              The solo-authored, read-only, AI-accelerated encyclopedia.
+            </p>
+          </div>
 
-        <p className="mt-3 text-base leading-relaxed text-[var(--ink-secondary)]">
-          {SITE_CONFIG.tagline}
-        </p>
-
-        <div className="mt-7">
-          <HeroSearch items={searchItems} />
-        </div>
-
-        <p
-          id="encyclopedia-stats"
-          className="mt-5 font-mono-meta text-xs text-[var(--ink-muted)]"
-        >
-          <strong className="font-semibold text-[var(--ink)]">{stats.articleCount}</strong>{" "}
-          {stats.articleCount === 1 ? "article" : "articles"} ·{" "}
-          <strong className="font-semibold text-[var(--ink)]">{stats.categoryCount}</strong>{" "}
-          categories ·{" "}
-          <strong className="font-semibold text-[var(--ink)]">{stats.totalSources}</strong> cited
-          sources
-        </p>
-      </section>
-
-      {/* Organized Category Navigation */}
-      <section
-        aria-labelledby="categories-heading"
-        className="border-t border-[var(--border)] py-8"
-      >
-        <div className="mb-4 flex items-baseline justify-between gap-4">
-          <h2
-            id="categories-heading"
-            className="font-mono-meta text-xs font-medium uppercase tracking-[0.14em] text-[var(--ink-muted)]"
+          <div
+            id="encyclopedia-stats"
+            className="text-sm text-[var(--ink-secondary)] md:text-right"
           >
-            Categories
-          </h2>
-          <Link
-            href="/categories"
-            className="text-xs font-medium text-[var(--accent)] hover:text-[var(--accent-hover)] transition-colors"
-          >
-            Full taxonomy &amp; A–Z →
-          </Link>
-        </div>
-
-        <div className="flex flex-wrap gap-2">
-          {categories.map((category) => (
-            <Link
-              key={category.slug}
-              href={`/category/${category.slug}`}
-              className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-xs transition-colors ${
-                category.count > 0
-                  ? "border-[var(--border-strong)] bg-[var(--bg-elevated)] font-medium text-[var(--ink)] hover:border-[var(--accent)] hover:text-[var(--accent)]"
-                  : "border-[var(--border)] bg-transparent text-[var(--ink-muted)] hover:border-[var(--border-strong)] hover:text-[var(--ink-secondary)]"
-              }`}
-            >
-              <span>{category.name}</span>
-              <span className="font-mono-meta text-[11px] text-[var(--ink-muted)]">
-                {category.count}
-              </span>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      {/* Featured & Recently Updated Articles */}
-      <section
-        aria-labelledby="recent-articles-heading"
-        className="border-t border-[var(--border)] py-10"
-      >
-        <div className="mb-6 flex items-baseline justify-between gap-4">
-          <h2
-            id="recent-articles-heading"
-            className="font-editorial text-2xl font-semibold tracking-tight text-[var(--ink)]"
-          >
-            Featured &amp; Recently Updated
-          </h2>
-          <Link
-            href="/categories"
-            className="text-sm text-[var(--accent)] hover:text-[var(--accent-hover)] transition-colors"
-          >
-            Browse all →
-          </Link>
-        </div>
-
-        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {articles.map((article) => (
-            <ArticleCard key={article.slug} article={article} />
-          ))}
-        </div>
-      </section>
-
-      {/* Understated Editorial Standards Note */}
-      <section className="border-t border-[var(--border)] py-8">
-        <div className="flex flex-col gap-3 text-sm text-[var(--ink-secondary)] sm:flex-row sm:items-center sm:justify-between">
-          <p>
-            Every article follows Wikipedia-inspired rules for neutrality, verifiable inline
-            citations, clean citation-free leads, and restrained linking.
-          </p>
-          <div className="flex shrink-0 items-center gap-4 text-sm font-medium">
-            <Link
-              href="/guidelines"
-              className="text-[var(--accent)] hover:text-[var(--accent-hover)] transition-colors"
-            >
-              Editorial Guidelines →
-            </Link>
-            <Link
-              href="/about"
-              className="text-[var(--ink-secondary)] hover:text-[var(--ink)] transition-colors"
-            >
-              About
-            </Link>
+            <div>
+              <Link href="/categories" className="font-semibold text-[var(--link)] hover:underline">
+                {stats.articleCount} {stats.articleCount === 1 ? "article" : "articles"}
+              </Link>{" "}
+              across {stats.categoryCount} categories
+            </div>
+            <div className="mt-0.5 text-xs text-[var(--ink-muted)]">
+              {stats.totalSources} cited sources · Edited by @{SITE_CONFIG.author}
+            </div>
           </div>
         </div>
+
+        {/* Clean inline search bar right inside the Main Page header box */}
+        <div className="mt-4 max-w-2xl">
+          <HeroSearch items={searchItems} />
+        </div>
       </section>
+
+      {/* Classic Wikipedia 2-Column Main Page Grid */}
+      <div className="mt-5 grid grid-cols-1 gap-5 lg:grid-cols-[1.35fr_1fr]">
+        {/* Left Column: Featured & Recently Updated Articles */}
+        <div className="space-y-5">
+          {featuredArticle && (
+            <section
+              aria-labelledby="featured-article-heading"
+              className="border border-[var(--portal-blue-border)] bg-[var(--bg)]"
+            >
+              <div className="border-b border-[var(--portal-blue-border)] bg-[var(--portal-blue-bg)] px-4 py-2">
+                <h2
+                  id="featured-article-heading"
+                  className="text-sm font-bold text-[var(--ink)]"
+                >
+                  Featured article
+                </h2>
+              </div>
+
+              <div className="p-4">
+                <div className="flex flex-col gap-4 sm:flex-row">
+                  {featuredArticle.infoboxImage && (
+                    <Link
+                      href={`/article/${featuredArticle.slug}`}
+                      className="block shrink-0 self-start border border-[var(--border)] bg-white p-1.5 sm:w-36"
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={featuredArticle.infoboxImage}
+                        alt={featuredArticle.infoboxImageAlt || featuredArticle.title}
+                        className="mx-auto block max-h-36 w-auto max-w-full object-contain"
+                      />
+                    </Link>
+                  )}
+
+                  <div className="min-w-0 flex-1">
+                    <h3 className="font-editorial text-xl font-semibold leading-snug text-[var(--ink)]">
+                      <Link
+                        href={`/article/${featuredArticle.slug}`}
+                        className="text-[var(--link)] hover:underline"
+                      >
+                        {featuredArticle.title}
+                      </Link>
+                    </h3>
+
+                    <p className="mt-1.5 text-sm leading-relaxed text-[var(--ink)]">
+                      {featuredArticle.summary}
+                    </p>
+
+                    <div className="mt-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 text-xs text-[var(--ink-muted)]">
+                      <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                        <StatusBadge status={featuredArticle.verificationStatus} />
+                        <span>
+                          <Link
+                            href={`/category/${featuredArticle.categorySlug}`}
+                            className="text-[var(--link)] hover:underline"
+                          >
+                            {featuredArticle.category}
+                          </Link>
+                          {featuredArticle.subcategory ? ` / ${featuredArticle.subcategory}` : ""}
+                        </span>
+                        <span>·</span>
+                        <span>{featuredArticle.sourceCount} sources</span>
+                      </div>
+                      <Link
+                        href={`/article/${featuredArticle.slug}`}
+                        className="font-medium text-[var(--link)] hover:underline"
+                      >
+                        Full article →
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          )}
+
+          {/* Recently Updated Entries */}
+          <section
+            aria-labelledby="recent-articles-heading"
+            className="border border-[var(--portal-blue-border)] bg-[var(--bg)]"
+          >
+            <div className="flex items-center justify-between border-b border-[var(--portal-blue-border)] bg-[var(--portal-blue-bg)] px-4 py-2">
+              <h2
+                id="recent-articles-heading"
+                className="text-sm font-bold text-[var(--ink)]"
+              >
+                Recently updated articles
+              </h2>
+              <Link href="/categories" className="text-xs text-[var(--link)] hover:underline">
+                All articles (A–Z)
+              </Link>
+            </div>
+
+            <ul className="divide-y divide-[var(--border)] px-4">
+              {articles.map((article) => (
+                <li key={article.slug} className="py-3.5">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                    <Link
+                      href={`/article/${article.slug}`}
+                      className="font-editorial text-lg font-semibold text-[var(--link)] hover:underline"
+                    >
+                      {article.title}
+                    </Link>
+                    <span className="text-xs text-[var(--ink-muted)]">
+                      Updated {formatDate(article.lastUpdated)} · {article.sourceCount} sources
+                    </span>
+                  </div>
+                  <p className="mt-1 text-sm leading-relaxed text-[var(--ink-secondary)]">
+                    {article.summary}
+                  </p>
+                  <div className="mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-[var(--ink-muted)]">
+                    <StatusBadge status={article.verificationStatus} />
+                    <span>
+                      <Link
+                        href={`/category/${article.categorySlug}`}
+                        className="text-[var(--link)] hover:underline"
+                      >
+                        {article.category}
+                      </Link>
+                      {article.subcategory ? ` / ${article.subcategory}` : ""}
+                    </span>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
+        </div>
+
+        {/* Right Column: Category Portal + Editorial Standards */}
+        <div className="space-y-5">
+          <section
+            aria-labelledby="categories-heading"
+            className="border border-[var(--portal-green-border)] bg-[var(--bg)]"
+          >
+            <div className="flex items-center justify-between border-b border-[var(--portal-green-border)] bg-[var(--portal-green-bg)] px-4 py-2">
+              <h2
+                id="categories-heading"
+                className="text-sm font-bold text-[var(--ink)]"
+              >
+                Browse by category
+              </h2>
+              <Link href="/categories" className="text-xs text-[var(--link)] hover:underline">
+                Full directory
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 divide-y divide-[var(--border)] px-4 sm:grid-cols-2 sm:gap-x-5 sm:divide-y-0 sm:py-2">
+              {categories.map((category) => (
+                <div
+                  key={category.slug}
+                  className="py-2.5 sm:border-b sm:border-[var(--border)] sm:last:border-b-0 sm:[&:nth-last-child(2):nth-child(odd)]:border-b-0"
+                >
+                  <div className="flex items-baseline justify-between gap-2">
+                    <Link
+                      href={`/category/${category.slug}`}
+                      className="text-sm font-semibold text-[var(--link)] hover:underline"
+                    >
+                      {category.name}
+                    </Link>
+                    <span className="font-mono-meta text-xs text-[var(--ink-muted)]">
+                      ({category.count})
+                    </span>
+                  </div>
+                  <p className="mt-0.5 text-xs leading-normal text-[var(--ink-muted)]">
+                    {category.plannedSubcategories.slice(0, 3).join(" · ")}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section
+            aria-labelledby="editorial-rules-heading"
+            className="border border-[var(--border-strong)] bg-[var(--bg-subtle)]"
+          >
+            <div className="border-b border-[var(--border)] bg-[var(--bg-header-tint)] px-4 py-2">
+              <h2
+                id="editorial-rules-heading"
+                className="text-sm font-bold text-[var(--ink)]"
+              >
+                About {SITE_CONFIG.title} &amp; editorial rules
+              </h2>
+            </div>
+
+            <div className="space-y-2.5 p-4 text-sm leading-relaxed text-[var(--ink-secondary)]">
+              <p>
+                {SITE_CONFIG.title} is a solo-edited reference written with transparent AI
+                assistance and verified primary sources. Every body claim carries an inline
+                citation, leads stay uncluttered when backed by the body, and internal{" "}
+                <span className="text-[var(--link)]">blue links</span> and{" "}
+                <span className="text-[var(--redlink)]">red links</span> connect concepts across
+                the encyclopedia.
+              </p>
+              <p>
+                Unlike committee-run wikis, the editor alone decides what is notable—any topic
+                worth documenting may be included.
+              </p>
+              <div className="flex flex-wrap gap-x-4 gap-y-1 pt-1 text-sm">
+                <Link href="/guidelines" className="font-medium text-[var(--link)] hover:underline">
+                  Read Editorial Guidelines
+                </Link>
+                <Link href="/about" className="text-[var(--link)] hover:underline">
+                  About &amp; Manifesto
+                </Link>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
     </main>
   );
 }

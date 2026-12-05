@@ -13,14 +13,14 @@ export default function CategoriesPage() {
   const articles = getAllArticles();
 
   return (
-    <main className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
-      <header className="mb-8 max-w-2xl">
-        <h1 className="font-editorial text-3xl font-semibold tracking-tight text-[var(--ink)] sm:text-4xl">
+    <main className="mx-auto max-w-[1280px] px-4 py-6 sm:px-6 lg:px-8">
+      <header className="mb-6">
+        <h1 className="font-editorial border-b border-[var(--border-strong)] pb-1.5 text-3xl font-normal tracking-[-0.015em] text-[var(--ink)] sm:text-[2.25rem]">
           Categories &amp; Directory
         </h1>
-        <p className="mt-2.5 text-base leading-relaxed text-[var(--ink-secondary)]">
-          {SITE_CONFIG.title} organizes every article into one of eight primary domains and a
-          focused subcategory—built to stay clear and navigable as the encyclopedia grows.
+        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[var(--ink-secondary)]">
+          Every entry in {SITE_CONFIG.title} is filed under one of eight primary domains and one
+          subcategory so the encyclopedia stays cleanly organized as it expands.
         </p>
       </header>
 

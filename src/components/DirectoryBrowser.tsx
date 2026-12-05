@@ -38,26 +38,22 @@ export function DirectoryBrowser({ categories, articles }: DirectoryBrowserProps
 
   return (
     <div>
-      {/* Clean View Switcher */}
-      <div className="mb-8 flex flex-wrap items-center justify-between gap-4 border-b border-[var(--border)] pb-4">
-        <div
-          role="tablist"
-          aria-label="Directory view mode"
-          className="inline-flex rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)] p-0.5"
-        >
+      {/* Wikipedia-style underline tabs */}
+      <div className="mb-6 flex flex-wrap items-center justify-between gap-4 border-b border-[var(--border-strong)]">
+        <div role="tablist" aria-label="Directory view mode" className="flex items-center gap-1 -mb-px">
           <button
             id="directory-tab-categories"
             type="button"
             role="tab"
             aria-selected={view === "categories"}
             onClick={() => setView("categories")}
-            className={`rounded-md px-3.5 py-1.5 text-sm transition-colors cursor-pointer ${
+            className={`border-b-2 px-3.5 py-2 text-sm transition-colors cursor-pointer ${
               view === "categories"
-                ? "bg-[var(--bg-elevated)] font-medium text-[var(--ink)]"
-                : "text-[var(--ink-secondary)] hover:text-[var(--ink)]"
+                ? "border-[var(--link)] font-semibold text-[var(--ink)]"
+                : "border-transparent text-[var(--link)] hover:underline"
             }`}
           >
-            Category Tree ({categories.length})
+            Category tree ({categories.length})
           </button>
 
           <button
@@ -66,109 +62,100 @@ export function DirectoryBrowser({ categories, articles }: DirectoryBrowserProps
             role="tab"
             aria-selected={view === "alphabetical"}
             onClick={() => setView("alphabetical")}
-            className={`rounded-md px-3.5 py-1.5 text-sm transition-colors cursor-pointer ${
+            className={`border-b-2 px-3.5 py-2 text-sm transition-colors cursor-pointer ${
               view === "alphabetical"
-                ? "bg-[var(--bg-elevated)] font-medium text-[var(--ink)]"
-                : "text-[var(--ink-secondary)] hover:text-[var(--ink)]"
+                ? "border-[var(--link)] font-semibold text-[var(--ink)]"
+                : "border-transparent text-[var(--link)] hover:underline"
             }`}
           >
-            A–Z Index ({articles.length})
+            A–Z index ({articles.length})
           </button>
         </div>
 
         <Link
           href="/guidelines#category-system"
-          className="text-xs text-[var(--accent)] hover:text-[var(--accent-hover)] transition-colors"
+          className="pb-2 text-xs text-[var(--link)] hover:underline"
         >
-          How categorization works →
+          Category system rules
         </Link>
       </div>
 
       {/* Category Taxonomy Tree View */}
       {view === "categories" ? (
-        <div className="grid gap-5 md:grid-cols-2">
+        <div className="grid gap-4 md:grid-cols-2">
           {categories.map((category) => (
             <section
               key={category.slug}
-              className="flex flex-col rounded-lg border border-[var(--border)] bg-[var(--bg-elevated)] p-5"
+              className="border border-[var(--border-strong)] bg-[var(--bg)]"
             >
-              <div className="flex items-baseline justify-between gap-3">
-                <h2 className="font-editorial text-xl font-semibold tracking-tight text-[var(--ink)]">
+              <div className="flex items-baseline justify-between gap-3 border-b border-[var(--border)] bg-[var(--bg-subtle)] px-4 py-2">
+                <h2 className="font-editorial text-lg font-semibold text-[var(--ink)]">
                   <Link
                     href={`/category/${category.slug}`}
-                    className="hover:text-[var(--accent)] transition-colors"
+                    className="text-[var(--link)] hover:underline"
                   >
                     {category.name}
                   </Link>
                 </h2>
-                <span className="shrink-0 font-mono-meta text-xs text-[var(--ink-muted)]">
+                <span className="shrink-0 text-xs text-[var(--ink-muted)]">
                   {category.count} {category.count === 1 ? "article" : "articles"}
                 </span>
               </div>
 
-              <p className="mt-1.5 text-sm leading-relaxed text-[var(--ink-secondary)]">
-                {category.description}
-              </p>
+              <div className="p-4">
+                <p className="text-sm leading-relaxed text-[var(--ink-secondary)]">
+                  {category.description}
+                </p>
 
-              {/* Planned Subcategories */}
-              {category.plannedSubcategories.length > 0 && (
-                <div className="mt-3 flex flex-wrap gap-1.5">
-                  {category.plannedSubcategories.map((subName) => {
-                    const matched = category.subcategories.find((g) => g.name === subName);
-                    return (
-                      <span
-                        key={subName}
-                        className={`rounded px-2 py-0.5 font-mono-meta text-[11px] ${
-                          matched
-                            ? "bg-[var(--accent-soft)] text-[var(--accent)] font-medium"
-                            : "bg-[var(--bg-subtle)] text-[var(--ink-muted)]"
-                        }`}
-                      >
-                        {subName}
-                        {matched ? ` (${matched.count})` : ""}
-                      </span>
-                    );
-                  })}
-                </div>
-              )}
+                {category.plannedSubcategories.length > 0 && (
+                  <p className="mt-2.5 text-xs leading-relaxed text-[var(--ink-muted)]">
+                    <strong className="font-semibold text-[var(--ink-secondary)]">
+                      Subcategories:
+                    </strong>{" "}
+                    {category.plannedSubcategories.map((subName, idx) => {
+                      const matched = category.subcategories.find((g) => g.name === subName);
+                      return (
+                        <span key={subName}>
+                          {idx > 0 && " · "}
+                          <span className={matched ? "font-semibold text-[var(--ink)]" : ""}>
+                            {subName}
+                            {matched ? ` (${matched.count})` : ""}
+                          </span>
+                        </span>
+                      );
+                    })}
+                  </p>
+                )}
 
-              {/* Published Articles inside this Domain */}
-              {category.articles.length > 0 && (
-                <ul className="mt-4 divide-y divide-[var(--border)]/70 border-t border-[var(--border)] pt-3">
-                  {category.articles.map((article) => (
-                    <li
-                      key={article.slug}
-                      className="flex items-baseline justify-between gap-3 py-2 first:pt-0 last:pb-0"
-                    >
-                      <div className="min-w-0">
+                {category.articles.length > 0 && (
+                  <ul className="mt-3 list-disc space-y-1 border-t border-[var(--border)] pl-5 pt-3 text-sm">
+                    {category.articles.map((article) => (
+                      <li key={article.slug}>
                         <Link
                           href={`/article/${article.slug}`}
-                          className="font-editorial text-base font-medium text-[var(--ink)] hover:text-[var(--accent)] transition-colors"
+                          className="font-medium text-[var(--link)] hover:underline"
                         >
                           {article.title}
                         </Link>
                         {article.subcategory && (
-                          <span className="ml-2 font-mono-meta text-[11px] text-[var(--ink-muted)]">
-                            {article.subcategory}
+                          <span className="ml-1.5 text-xs text-[var(--ink-muted)]">
+                            ({article.subcategory})
                           </span>
                         )}
-                      </div>
-                      <span className="shrink-0 font-mono-meta text-[11px] text-[var(--ink-muted)]">
-                        {article.sourceCount} sources
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              )}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
             </section>
           ))}
         </div>
       ) : (
         /* Alphabetical A-Z View */
-        <div className="space-y-8">
+        <div className="space-y-6">
           <nav
             aria-label="Jump to letter"
-            className="flex flex-wrap gap-1 border-b border-[var(--border)] pb-4"
+            className="flex flex-wrap gap-1 border border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3 py-2 text-xs"
           >
             {alphabet.map((letter) => {
               const hasEntries = availableLetters.has(letter);
@@ -176,7 +163,7 @@ export function DirectoryBrowser({ categories, articles }: DirectoryBrowserProps
                 <a
                   key={letter}
                   href={`#letter-${letter}`}
-                  className="inline-flex h-8 w-8 items-center justify-center rounded bg-[var(--accent-soft)] font-mono-meta text-xs font-semibold text-[var(--accent)] transition-colors hover:bg-[var(--accent)] hover:text-[#faf9f6]"
+                  className="inline-flex h-7 w-7 items-center justify-center font-semibold text-[var(--link)] hover:bg-[var(--bg-hover)] hover:underline"
                 >
                   {letter}
                 </a>
@@ -184,7 +171,7 @@ export function DirectoryBrowser({ categories, articles }: DirectoryBrowserProps
                 <span
                   key={letter}
                   aria-disabled="true"
-                  className="inline-flex h-8 w-8 items-center justify-center rounded font-mono-meta text-xs text-[var(--ink-muted)]/40"
+                  className="inline-flex h-7 w-7 items-center justify-center text-[var(--ink-muted)]/45"
                 >
                   {letter}
                 </span>
@@ -192,41 +179,44 @@ export function DirectoryBrowser({ categories, articles }: DirectoryBrowserProps
             })}
           </nav>
 
-          <div className="space-y-8">
+          <div className="space-y-6">
             {groupedByLetter.map(([letter, letterArticles]) => (
-              <section key={letter} id={`letter-${letter}`} className="scroll-mt-24">
-                <h2 className="font-editorial mb-3 border-b border-[var(--border)] pb-1.5 text-2xl font-semibold text-[var(--ink)]">
+              <section key={letter} id={`letter-${letter}`} className="scroll-mt-20">
+                <h2 className="font-editorial mb-2 border-b border-[var(--border-strong)] pb-1 text-2xl font-normal text-[var(--ink)]">
                   {letter}
                 </h2>
 
                 <ul className="divide-y divide-[var(--border)]">
                   {letterArticles.map((article) => (
-                    <li key={article.slug} className="py-3.5 first:pt-1">
-                      <div className="flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between">
+                    <li key={article.slug} className="py-3 first:pt-1">
+                      <div className="flex flex-col gap-1.5 sm:flex-row sm:items-baseline sm:justify-between">
                         <div className="min-w-0 flex-1">
                           <div className="flex flex-wrap items-baseline gap-2">
                             <Link
                               href={`/article/${article.slug}`}
-                              className="font-editorial text-xl font-semibold text-[var(--ink)] hover:text-[var(--accent)] transition-colors"
+                              className="font-semibold text-[var(--link)] hover:underline"
                             >
                               {article.title}
                             </Link>
-                            <Link
-                              href={`/category/${article.categorySlug}`}
-                              className="font-mono-meta text-xs text-[var(--accent)] hover:text-[var(--accent-hover)]"
-                            >
-                              {article.category}
+                            <span className="text-xs text-[var(--ink-muted)]">
+                              —{" "}
+                              <Link
+                                href={`/category/${article.categorySlug}`}
+                                className="text-[var(--link)] hover:underline"
+                              >
+                                {article.category}
+                              </Link>
                               {article.subcategory ? ` / ${article.subcategory}` : ""}
-                            </Link>
+                            </span>
                           </div>
-                          <p className="mt-1 text-sm leading-relaxed text-[var(--ink-secondary)]">
+                          <p className="mt-0.5 text-sm text-[var(--ink-secondary)]">
                             {article.summary}
                           </p>
                         </div>
 
-                        <div className="flex shrink-0 flex-wrap items-center gap-2.5 sm:flex-col sm:items-end">
+                        <div className="flex shrink-0 flex-wrap items-center gap-2 text-xs text-[var(--ink-muted)]">
                           <StatusBadge status={article.verificationStatus} />
-                          <span className="font-mono-meta text-[11px] text-[var(--ink-muted)]">
+                          <span>
                             {article.sourceCount} sources · {formatDate(article.lastUpdated)}
                           </span>
                         </div>

@@ -39,7 +39,6 @@ export interface ArticleSummary {
   verificationStatus: string;
   featured: boolean;
   sourceCount: number;
-  readingTimeMinutes: number;
   infoboxImage?: string;
   infoboxImageAlt?: string;
 }
@@ -49,7 +48,6 @@ export interface Article extends ArticleSummary {
   references: ArticleReference[];
   toc: TocItem[];
   html: string;
-  wordCount: number;
   citedReferenceIndices: number[];
 }
 
@@ -83,5 +81,4 @@ export interface SearchIndexItem {
   lastUpdated: string;
   verificationStatus: string;
   sourceCount: number;
-  readingTimeMinutes: number;
 }

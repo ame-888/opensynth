@@ -194,10 +194,10 @@ export function SearchProvider({ items, children }: SearchProviderProps) {
           }}
           className="fixed inset-0 z-50 flex items-start justify-center bg-black/50 px-4 pt-[10vh] backdrop-blur-[2px] sm:pt-[12vh]"
         >
-          <div className="w-full max-w-2xl overflow-hidden rounded-xl border border-[var(--border-strong)] bg-[var(--bg-elevated)] shadow-[var(--shadow-lg)]">
+          <div className="w-full max-w-2xl overflow-hidden border border-[var(--border-strong)] bg-[var(--bg-elevated)] shadow-[var(--shadow-lg)]">
             {/* Search Input Header */}
-            <div className="flex items-center gap-3 border-b border-[var(--border)] px-4 py-3.5">
-              <Search className="h-4.5 w-4.5 shrink-0 text-[var(--ink-muted)]" aria-hidden="true" />
+            <div className="flex items-center gap-3 border-b border-[var(--border)] px-4 py-3">
+              <Search className="h-4 w-4 shrink-0 text-[var(--ink-muted)]" aria-hidden="true" />
               <input
                 ref={inputRef}
                 id="global-search-input"
@@ -222,7 +222,7 @@ export function SearchProvider({ items, children }: SearchProviderProps) {
                     inputRef.current?.focus();
                   }}
                   aria-label="Clear search"
-                  className="rounded-md p-1 text-[var(--ink-muted)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink)] cursor-pointer"
+                  className="p-1 text-[var(--ink-muted)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink)] cursor-pointer"
                 >
                   <X className="h-4 w-4" aria-hidden="true" />
                 </button>
@@ -241,21 +241,21 @@ export function SearchProvider({ items, children }: SearchProviderProps) {
             <div className="max-h-[60vh] overflow-y-auto p-2">
               {!query.trim() && categories.length > 0 && (
                 <div className="mb-2 border-b border-[var(--border)] px-2.5 pb-3 pt-1.5">
-                  <div className="mb-2 font-mono-meta text-[11px] uppercase tracking-wider text-[var(--ink-muted)]">
+                  <div className="mb-2 text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
                     Browse categories
                   </div>
-                  <div className="flex flex-wrap gap-1.5">
+                  <div className="flex flex-wrap gap-2">
                     {categories.map((cat) => (
                       <Link
                         key={cat.slug}
                         href={`/category/${cat.slug}`}
                         onClick={closeSearch}
-                        className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--bg-subtle)] px-2.5 py-1 text-xs font-medium text-[var(--ink-secondary)] transition-colors hover:border-[var(--accent-border)] hover:bg-[var(--accent-soft)] hover:text-[var(--accent)]"
+                        className="inline-flex items-center gap-1.5 border border-[var(--border-strong)] bg-[var(--bg-subtle)] px-2.5 py-1 text-xs font-medium text-[var(--link)] hover:underline"
                       >
                         <FolderOpen className="h-3 w-3" aria-hidden="true" />
                         <span>{cat.name}</span>
                         <span className="font-mono-meta text-[10px] text-[var(--ink-muted)]">
-                          {cat.count}
+                          ({cat.count})
                         </span>
                       </Link>
                     ))}

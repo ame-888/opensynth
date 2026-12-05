@@ -23,17 +23,18 @@ export function CategoryArticleList({ articles, subcategories }: CategoryArticle
         <div
           role="tablist"
           aria-label="Filter by subcategory"
-          className="mb-6 flex flex-wrap items-center gap-2"
+          className="mb-5 flex flex-wrap items-center gap-2 text-xs"
         >
+          <span className="font-semibold text-[var(--ink-secondary)]">Subcategory:</span>
           <button
             type="button"
             role="tab"
             aria-selected={selectedSlug === "all"}
             onClick={() => setSelectedSlug("all")}
-            className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors cursor-pointer ${
+            className={`border px-2.5 py-1 transition-colors cursor-pointer ${
               selectedSlug === "all"
-                ? "border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)]"
-                : "border-[var(--border)] bg-[var(--bg-elevated)] text-[var(--ink-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--ink)]"
+                ? "border-[var(--link)] bg-[var(--accent-soft)] font-semibold text-[var(--ink)]"
+                : "border-[var(--border-strong)] bg-[var(--bg-subtle)] text-[var(--link)] hover:underline"
             }`}
           >
             All ({articles.length})
@@ -48,10 +49,10 @@ export function CategoryArticleList({ articles, subcategories }: CategoryArticle
                 role="tab"
                 aria-selected={active}
                 onClick={() => setSelectedSlug(sub.slug)}
-                className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors cursor-pointer ${
+                className={`border px-2.5 py-1 transition-colors cursor-pointer ${
                   active
-                    ? "border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)]"
-                    : "border-[var(--border)] bg-[var(--bg-elevated)] text-[var(--ink-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--ink)]"
+                    ? "border-[var(--link)] bg-[var(--accent-soft)] font-semibold text-[var(--ink)]"
+                    : "border-[var(--border-strong)] bg-[var(--bg-subtle)] text-[var(--link)] hover:underline"
                 }`}
               >
                 {sub.name} ({sub.count})
@@ -61,7 +62,7 @@ export function CategoryArticleList({ articles, subcategories }: CategoryArticle
         </div>
       )}
 
-      <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
         {visibleArticles.map((article) => (
           <ArticleCard key={article.slug} article={article} />
         ))}

@@ -4,6 +4,7 @@ import remarkGfm from "remark-gfm";
 import remarkParse from "remark-parse";
 import remarkRehype from "remark-rehype";
 import { unified } from "unified";
+import { slugify } from "@/lib/format";
 import type { ArticleReference, TocItem } from "@/types/article";
 
 interface HastText {
@@ -47,11 +48,12 @@ export interface RenderedMarkdown {
   citedReferenceIndices: number[];
 }
 
-const SKIP_CITATION_TAGS = new Set(["code", "pre", "a", "h1", "h2", "h3", "h4", "h5", "h6", "sup"]);
+const SKIP_INLINE_TAGS = new Set(["code", "pre", "a", "h1", "h2", "h3", "h4", "h5", "h6", "sup"]);
 
 export async function renderArticleMarkdown(
   markdown: string,
-  references: ArticleReference[]
+  references: ArticleReference[],
+  knownSlugs: Set<string> = new Set()
 ): Promise<RenderedMarkdown> {
   const toc: TocItem[] = [];
   const slugger = new GithubSlugger();
@@ -62,65 +64,104 @@ export async function renderArticleMarkdown(
   const citeOccurrences = new Map<number, number>();
   const citedSet = new Set<number>();
 
-  function processCitationsInChildren(parent: HastElement) {
+  // Combined matcher for [[Target]] / [[Target|Display]] wikilinks AND [1] inline citations
+  const INLINE_TOKEN_REGEX = /\[\[([^[\]|]+?)(?:\|([^[\]]+?))?\]\]|\[(\d+)\]/g;
+
+  function processInlineTokensInChildren(parent: HastElement) {
     const nextChildren: HastNode[] = [];
 
     for (const child of parent.children) {
       if (isText(child) && child.value.includes("[")) {
-        const regex = /\[(\d+)\]/g;
+        INLINE_TOKEN_REGEX.lastIndex = 0;
         let lastIndex = 0;
         let match: RegExpExecArray | null;
         let replaced = false;
 
-        while ((match = regex.exec(child.value)) !== null) {
-          const refNumber = Number(match[1]);
-          const ref = refMap.get(refNumber);
-          if (!ref) {
+        while ((match = INLINE_TOKEN_REGEX.exec(child.value)) !== null) {
+          const wikiTarget = match[1];
+          const wikiDisplay = match[2];
+          const citationDigits = match[3];
+
+          if (wikiTarget !== undefined) {
+            const targetTitle = wikiTarget.trim();
+            const label = (wikiDisplay ?? wikiTarget).trim();
+            const targetSlug = slugify(targetTitle);
+
+            if (!targetTitle || !label) continue;
+
+            replaced = true;
+            if (match.index > lastIndex) {
+              nextChildren.push({
+                type: "text",
+                value: child.value.slice(lastIndex, match.index),
+              });
+            }
+
+            const exists = knownSlugs.has(targetSlug);
+            const wikiLinkNode: HastElement = {
+              type: "element",
+              tagName: "a",
+              properties: exists
+                ? {
+                    href: `/article/${targetSlug}`,
+                    className: ["wiki-link"],
+                  }
+                : {
+                    href: `/missing?topic=${encodeURIComponent(targetTitle)}`,
+                    className: ["wiki-redlink"],
+                    title: `${targetTitle} (page does not exist yet)`,
+                  },
+              children: [{ type: "text", value: label }],
+            };
+
+            nextChildren.push(wikiLinkNode);
+            lastIndex = match.index + match[0].length;
             continue;
           }
 
-          replaced = true;
-          if (match.index > lastIndex) {
-            nextChildren.push({
-              type: "text",
-              value: child.value.slice(lastIndex, match.index),
-            });
-          }
+          if (citationDigits !== undefined) {
+            const refNumber = Number(citationDigits);
+            const ref = refMap.get(refNumber);
+            if (!ref) continue;
 
-          const count = (citeOccurrences.get(refNumber) ?? 0) + 1;
-          citeOccurrences.set(refNumber, count);
-          citedSet.add(refNumber);
+            replaced = true;
+            if (match.index > lastIndex) {
+              nextChildren.push({
+                type: "text",
+                value: child.value.slice(lastIndex, match.index),
+              });
+            }
 
-          const citeAnchorId = count === 1 ? `cite-${refNumber}` : `cite-${refNumber}-${count}`;
-          const citationNode: HastElement = {
-            type: "element",
-            tagName: "sup",
-            properties: {
-              className: ["citation-sup"],
-            },
-            children: [
-              {
-                type: "element",
-                tagName: "a",
-                properties: {
-                  href: `#ref-${refNumber}`,
-                  id: citeAnchorId,
-                  className: ["citation-link"],
-                  "data-ref-index": String(refNumber),
-                  "aria-label": `Citation ${refNumber}: ${ref.title}`,
-                },
-                children: [
-                  {
-                    type: "text",
-                    value: `[${refNumber}]`,
-                  },
-                ],
+            const count = (citeOccurrences.get(refNumber) ?? 0) + 1;
+            citeOccurrences.set(refNumber, count);
+            citedSet.add(refNumber);
+
+            const citeAnchorId = count === 1 ? `cite-${refNumber}` : `cite-${refNumber}-${count}`;
+            const citationNode: HastElement = {
+              type: "element",
+              tagName: "sup",
+              properties: {
+                className: ["citation-sup"],
               },
-            ],
-          };
+              children: [
+                {
+                  type: "element",
+                  tagName: "a",
+                  properties: {
+                    href: `#ref-${refNumber}`,
+                    id: citeAnchorId,
+                    className: ["citation-link"],
+                    "data-ref-index": String(refNumber),
+                    "aria-label": `Citation ${refNumber}: ${ref.title}`,
+                  },
+                  children: [{ type: "text", value: `[${refNumber}]` }],
+                },
+              ],
+            };
 
-          nextChildren.push(citationNode);
-          lastIndex = match.index + match[0].length;
+            nextChildren.push(citationNode);
+            lastIndex = match.index + match[0].length;
+          }
         }
 
         if (replaced) {
@@ -144,7 +185,6 @@ export async function renderArticleMarkdown(
   }
 
   function transformElement(node: HastElement) {
-    // Extract H2 & H3 headings and attach deterministic IDs + anchor links
     if (node.tagName === "h2" || node.tagName === "h3") {
       const headingText = extractText(node).trim();
       const id = slugger.slug(headingText || "section");
@@ -171,7 +211,6 @@ export async function renderArticleMarkdown(
       return;
     }
 
-    // Open external links in new tab safely
     if (node.tagName === "a") {
       const href = typeof node.properties?.href === "string" ? node.properties.href : "";
       if (/^https?:\/\//i.test(href)) {
@@ -183,8 +222,8 @@ export async function renderArticleMarkdown(
       }
     }
 
-    if (!SKIP_CITATION_TAGS.has(node.tagName)) {
-      processCitationsInChildren(node);
+    if (!SKIP_INLINE_TAGS.has(node.tagName)) {
+      processInlineTokensInChildren(node);
     } else {
       for (const child of node.children) {
         if (isElement(child)) {

@@ -120,17 +120,6 @@ function parseReferences(raw: unknown): ArticleReference[] {
   return refs;
 }
 
-function estimateReadingTime(content: string): { wordCount: number; readingTimeMinutes: number } {
-  const plainText = content
-    .replace(/```[\s\S]*?```/g, " ")
-    .replace(/[#>*_`[\]()-]/g, " ")
-    .trim();
-  const words = plainText ? plainText.split(/\s+/).filter(Boolean) : [];
-  const wordCount = words.length;
-  const readingTimeMinutes = Math.max(1, Math.round(wordCount / 225));
-  return { wordCount, readingTimeMinutes };
-}
-
 function normalizeDateField(value: unknown): string {
   if (value instanceof Date && !Number.isNaN(value.getTime())) {
     return value.toISOString().slice(0, 10);
@@ -157,7 +146,6 @@ interface ParsedFile {
   infobox: ArticleInfobox;
   references: ArticleReference[];
   content: string;
-  wordCount: number;
 }
 
 function readArticleFile(filename: string): ParsedFile {
@@ -193,7 +181,6 @@ function readArticleFile(filename: string): ParsedFile {
 
   const infobox = parseInfobox(data.infobox, title);
   const references = parseReferences(data.references);
-  const { wordCount, readingTimeMinutes } = estimateReadingTime(content);
 
   const summary: ArticleSummary = {
     slug,
@@ -208,9 +195,8 @@ function readArticleFile(filename: string): ParsedFile {
     verificationStatus,
     featured,
     sourceCount: references.length,
-    readingTimeMinutes,
     infoboxImage: infobox.image,
-    infoboxImageAlt: infobox.imageAlt || `${title} illustration`,
+    infoboxImageAlt: infobox.imageAlt || title,
   };
 
   return {
@@ -218,7 +204,6 @@ function readArticleFile(filename: string): ParsedFile {
     infobox,
     references,
     content,
-    wordCount,
   };
 }
 
@@ -241,10 +226,12 @@ export function getArticleSlugs(): string[] {
 }
 
 export async function getArticleBySlug(slug: string): Promise<Article | null> {
-  const match = getAllParsedFiles().find((item) => item.summary.slug === slug);
+  const allFiles = getAllParsedFiles();
+  const match = allFiles.find((item) => item.summary.slug === slug);
   if (!match) return null;
 
-  const rendered = await renderArticleMarkdown(match.content, match.references);
+  const knownSlugs = new Set(allFiles.map((item) => item.summary.slug));
+  const rendered = await renderArticleMarkdown(match.content, match.references, knownSlugs);
 
   return {
     ...match.summary,
@@ -252,7 +239,6 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
     references: match.references,
     toc: rendered.toc,
     html: rendered.html,
-    wordCount: match.wordCount,
     citedReferenceIndices: rendered.citedReferenceIndices,
   };
 }
@@ -303,7 +289,6 @@ export function getAllCategories(options?: { includeEmpty?: boolean }): Category
 
   const results: CategoryInfo[] = [];
 
-  // 1. Canonical taxonomy categories in editorial order
   for (const canonical of ENCYCLOPEDIA_TAXONOMY) {
     const catArticles = bySlug.get(canonical.slug) ?? [];
     if (!includeEmpty && catArticles.length === 0) continue;
@@ -323,7 +308,6 @@ export function getAllCategories(options?: { includeEmpty?: boolean }): Category
     bySlug.delete(canonical.slug);
   }
 
-  // 2. Any custom non-canonical categories present in article frontmatter
   const extraEntries = Array.from(bySlug.entries()).sort(([, listA], [, listB]) =>
     (listA[0]?.category ?? "").localeCompare(listB[0]?.category ?? "")
   );
@@ -405,7 +389,6 @@ export function getSearchIndex(): SearchIndexItem[] {
     lastUpdated: article.lastUpdated,
     verificationStatus: article.verificationStatus,
     sourceCount: article.sourceCount,
-    readingTimeMinutes: article.readingTimeMinutes,
   }));
 }
 

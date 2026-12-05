@@ -1,6 +1,6 @@
 # OpenSynth
 
-> A solo-authored, read-only, proudly AI-accelerated online encyclopedia built with Next.js App Router and Tailwind CSS—designed for zero-backend static deployment on Vercel, Wikipedia-inspired editorial discipline, and structured long-term expansion via Git.
+> A solo-authored, read-only, proudly AI-accelerated online encyclopedia inspired by Wikipedia—built with Next.js App Router and Tailwind CSS for zero-backend static deployment on Vercel and effortless Git-based expansion.
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fame-888%2Fopensynth)
 
@@ -8,23 +8,21 @@
 
 ## Key Features
 
-- **Zero Backend, Zero Database:** Every route—homepage, articles, category taxonomy, editorial guidelines, sitemap, and search index—prerenders statically at build time from Markdown files in `/content/articles/`.
+- **Wikipedia-Inspired Design (Light & Dark Mode):** Clean, rectilinear Vector-inspired layout—pure white light theme (`#ffffff`) and dark slate mode (`#101418`), `#f8f9fa` infoboxes and wikitables, classic `#3366cc` blue links, and `#ba0000` red links for unwritten articles.
+- **Zero Backend, Zero Database:** Every route—Main Page, articles, categories, guidelines, `/missing` redlink landing page, sitemap, and search index—prerenders statically at build time from `/content/articles/`.
 - **Single-Constant Rebranding:** Rename the entire encyclopedia by changing `SITE_TITLE` in `src/config/site.ts`.
-- **Wikipedia-Inspired Editorial Guidelines (`/guidelines`):** Clearly documented, top-level standards covering neutral tone, inline body citations, citation-free leads supported by the body, anti-overlinking discipline, infobox accuracy, and transparent AI provenance.
-- **Scalable 2-Level Category System (`src/config/taxonomy.ts`):** Every article files cleanly under one of eight non-overlapping top-level domains plus one focused subcategory and cross-cutting tags, preventing category sprawl as the encyclopedia grows.
-- **Clean, Minimalist Encyclopedia UI (Light & Dark Mode):**
-  - Distraction-free reading layout with sticky desktop / collapsible mobile **Table of Contents** (`H2` / `H3`).
-  - Structured **Infobox** card on the right (stacked cleanly on mobile) with optional image, caption, and flexible key-value rows.
-  - **Inline numbered citations** (`[1]`, `[2]`) with hover previews, smooth jump scrolling, and reference back-links.
-  - **Instant client-side search** accessible from the homepage, top navbar, or anywhere via `/` and `Ctrl+K` (`⌘K`).
-  - **Reader feedback without public editing:** Pre-filled GitHub Issue button (or configurable Formspree/Web3Forms modal) capturing article title and URL.
-- **Automated Editorial Validation (`npm run check:content`):** Checks frontmatter completeness, canonical category/subcategory placement, citation-to-reference integrity, and excessive external linking before you push.
+- **Internal `[[Wikilink]]` Hyperlinks (Blue & Red Links):** Write `[[Article Title]]` or `[[Article Title|display text]]` in article prose or infobox rows. Published articles render as blue links; unwritten topics render as classic Wikipedia red links that automatically turn blue as soon as you add their Markdown file.
+- **Wikipedia-Inspired Editorial Guidelines (`/guidelines`):** Documents inline citation rules, citation-free leads supported by the body, anti-overlinking discipline, neutral prose, canonical imagery, and **solo editorial discretion over notability** (no deletion committees—the editor alone decides what gets included).
+- **Scalable 2-Level Category System (`src/config/taxonomy.ts`):** Eight non-overlapping domains with curated subcategories and subcategory filtering on category pages.
+- **Instant Client-Side Search:** Accessible from the Main Page, top navbar, or anywhere via `/` and `Ctrl+K` (`⌘K`).
+- **Reader Feedback Without Public Editing:** Pre-filled GitHub Issue button (or configurable Formspree/Web3Forms modal) capturing article title and URL.
+- **Automated Editorial Validation (`npm run check:content`):** Checks frontmatter completeness, taxonomy placement, citation-to-reference integrity, and duplicate wikilink overlinking.
 
 ---
 
 ## Category Taxonomy
 
-Defined once in `src/config/taxonomy.ts`:
+Defined in `src/config/taxonomy.ts`:
 
 | Domain | Subcategories |
 | --- | --- |
@@ -49,24 +47,25 @@ Defined once in `src/config/taxonomy.ts`:
 │       ├── eternal-september.md  # History & Society / Internet History
 │       └── hollow-knight.md      # Culture & Media / Video Games
 ├── public/
-│   └── images/articles/          # Optional local infobox illustrations
+│   └── images/articles/          # Canonical infobox images (cover art, diagrams, photos)
 ├── scripts/
-│   └── check-articles.mjs        # Automated taxonomy & citation validator
+│   └── check-articles.mjs        # Automated taxonomy, citation & wikilink validator
 └── src/
     ├── app/
-    │   ├── page.tsx              # Clean minimalist homepage
+    │   ├── page.tsx              # Wikipedia-style Main Page
     │   ├── article/[slug]/       # Static article pages
     │   ├── categories/           # 8-domain Category Tree & A–Z Index
-    │   ├── category/[name]/      # Domain page with subcategory filtering
-    │   ├── guidelines/           # Wikipedia-inspired Editorial Guidelines
+    │   ├── category/[name]/      # Category:<Name> pages with subcategory filtering
+    │   ├── guidelines/           # Editorial Guidelines & Style Manual
+    │   ├── missing/              # Redlink landing page for unwritten topics
     │   ├── about/                # Editorial manifesto & status legend
     │   ├── search-index.json/    # Static JSON search index
     │   └── sitemap.ts            # Auto-generated XML sitemap
-    ├── components/               # Minimal UI components
+    ├── components/               # Wikipedia-inspired UI components
     ├── config/
     │   ├── site.ts               # Single SITE_TITLE constant & feedback settings
     │   └── taxonomy.ts           # Canonical 8-domain category taxonomy
-    └── lib/                      # Markdown parser, loader, search engine
+    └── lib/                      # Markdown/wikilink parser, loader, search engine
 ```
 
 ---
@@ -85,7 +84,7 @@ npm run dev
 Useful scripts:
 
 ```bash
-npm run check:content   # Validate frontmatter, taxonomy, citations, and link hygiene
+npm run check:content   # Validate frontmatter, taxonomy, citations, and wikilinks
 npm run lint            # Run ESLint
 npm run build           # Verify full static production build
 npm start               # Serve production build locally
@@ -100,8 +99,6 @@ npm start               # Serve production build locally
 3. Keep the default Next.js build settings (`npm run build`) and click **Deploy**.
 4. *(Optional)* Set `NEXT_PUBLIC_SITE_URL` in Vercel Environment Variables when connecting a custom domain.
 
-Every push to `main` automatically rebuilds and publishes static pages globally.
-
 ---
 
 ## Adding a New Article (Step-by-Step)
@@ -112,11 +109,11 @@ Every push to `main` automatically rebuilds and publishes static pages globally.
    cp content/articles/_template.md content/articles/my-topic.md
    ```
 
-2. Set `category` and `subcategory` from the canonical taxonomy in `src/config/taxonomy.ts`, fill in `infobox` facts, and add numbered `references`.
-3. Write the article following `/guidelines`:
-   - Keep the lead concise and citation-free if every claim is substantiated in the body below.
+2. Set `category` and `subcategory` from `src/config/taxonomy.ts`, add canonical imagery and facts in `infobox`, and list numbered `references`.
+3. Write the entry following `/guidelines`:
+   - Keep the lead concise and citation-free when every claim is substantiated in the body below.
    - Support every factual claim in the body with inline references (`[1]`, `[2]`).
-   - Avoid excessive hyperlinks in prose.
+   - Connect related subjects using `[[Wikilink]]` or `[[Target|display text]]` on first meaningful mention.
 4. Validate and push:
 
    ```bash

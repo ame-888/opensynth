@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Editorial quality & taxonomy checker for /content/articles/*.md(x).
+ * Editorial quality, wikilink, and taxonomy checker for /content/articles/*.md(x).
  * Run with: npm run check:content
  */
 
@@ -85,7 +85,6 @@ for (const file of files) {
     errors.push("Article has 0 references. Every article must cite verifiable sources.");
   }
 
-  // Split into lead (before first H2) and body
   const firstH2Index = content.search(/^##\s+/m);
   const body = firstH2Index >= 0 ? content.slice(firstH2Index) : content;
 
@@ -110,16 +109,36 @@ for (const file of files) {
     errors.push("Article body contains no inline citations.");
   }
 
-  // Check for excessive inline markdown hyperlinks (MOS:OVERLINK guideline)
-  const markdownLinks = [...content.matchAll(/(?<!\!)\[[^\]]+\]\(https?:\/\/[^)]+\)/g)];
-  if (markdownLinks.length > 5) {
+  // Check internal [[Wikilink]] count & duplicate overlinking
+  const wikilinks = [...content.matchAll(/\[\[([^[\]|]+?)(?:\|[^[\]]+?)?\]\]/g)].map((m) =>
+    m[1].trim().toLowerCase()
+  );
+  const seenTargets = new Set();
+  const duplicates = new Set();
+  for (const target of wikilinks) {
+    if (seenTargets.has(target)) {
+      duplicates.add(target);
+    }
+    seenTargets.add(target);
+  }
+  if (duplicates.size > 0) {
     warnings.push(
-      `Found ${markdownLinks.length} external inline hyperlinks in prose. Prefer numbered references over inline links.`
+      `Duplicate internal wikilinks found (prefer linking once on first mention): ${Array.from(duplicates).join(", ")}`
+    );
+  }
+
+  // Check for excessive raw external markdown hyperlinks in prose
+  const markdownLinks = [...content.matchAll(/(?<!\!)\[[^\]]+\]\(https?:\/\/[^)]+\)/g)];
+  if (markdownLinks.length > 3) {
+    warnings.push(
+      `Found ${markdownLinks.length} raw external hyperlinks in prose. Prefer numbered references over external prose links.`
     );
   }
 
   if (errors.length === 0 && warnings.length === 0) {
-    console.log(`✓ ${file} — ${references.length} sources, ${bodyMatches.length} body citations, taxonomy valid`);
+    console.log(
+      `✓ ${file} — ${references.length} sources, ${bodyMatches.length} body citations, ${wikilinks.length} wikilinks, taxonomy valid`
+    );
   } else {
     console.log(`• ${file}`);
     for (const err of errors) {

@@ -12,22 +12,22 @@ tags:
   - "Digital Culture"
 lastUpdated: "2026-12-04"
 verificationStatus: "AI-Drafted · Human-Verified"
-featured: true
+featured: false
 infobox:
-  subtitle: "1993 Internet Cultural Milestone"
-  image: "/images/articles/eternal-september.jpg"
-  imageAlt: "Editorial illustration of a 1990s beige CRT computer monitor on a wooden desk beside stacks of dial-up CD-ROMs and a coiled modem cable"
-  caption: "Editorial illustration evoking a 1990s home dial-up workstation and trial media that introduced mainstream consumers to early online networks."
+  subtitle: "Internet history term"
+  image: "/images/articles/aol-promotional-cds.jpg"
+  imageAlt: "Photograph of colorful America Online promotional free-trial CD-ROMs spread across a wooden table"
+  caption: "Promotional America Online free-trial CD-ROMs from the 1990s and early 2000s, emblematic of the consumer dial-up wave onto Usenet (Wikimedia Commons)."
   Also Known As: "The September That Never Ended"
   Start Date: "September 1993"
   Phrase Coined: "January 26, 1994"
   Attributed To: "Dave Fischer"
-  Origin Venue: "alt.folklore.computers (Usenet)"
-  Catalyst: "America Online (AOL) Usenet gateway"
+  Origin Venue: "alt.folklore.computers ([[Usenet]])"
+  Catalyst: "[[America Online]] (AOL) Usenet gateway"
   Key Themes:
-    - "Netiquette & onboarding"
+    - "[[Netiquette]] & onboarding"
     - "Commercialization of the Internet"
-    - "Community scaling"
+    - "Online community scaling"
 references:
   - title: "Original Usenet Post: 'It's moot now. September 1993 will go down in net.history...'"
     url: "https://groups.google.com/g/alt.folklore.computers/c/eF5h6d6R9b8"
@@ -55,9 +55,9 @@ references:
     publisher: "Living Internet"
 ---
 
-**Eternal September** (also referred to as **the September that never ended**) is a Usenet slang term describing the cultural transition that began in September 1993, when the commercial dial-up service America Online (AOL) opened direct Usenet newsgroup access to its rapidly growing consumer subscriber base.
+**Eternal September** (also referred to as **the September that never ended**) is a [[Usenet]] slang term describing the cultural transition that began in September 1993, when the commercial [[Dial-up Internet access|dial-up]] service [[America Online]] (AOL) opened direct Usenet [[Newsgroup|newsgroup]] access to its rapidly growing consumer subscriber base.
 
-Before 1993, Usenet's largely academic population absorbed a predictable seasonal wave of inexperienced new users each September as university students received campus accounts. Once commercial dial-up gateways introduced a continuous year-round influx of mainstream users, informal peer onboarding broke down, accelerating the shift toward formal netiquette rules, moderation, and web-based platforms.
+Before 1993, Usenet's largely academic population absorbed a predictable seasonal wave of inexperienced new users each September as university students received campus accounts. Once commercial dial-up gateways introduced a continuous year-round influx of mainstream users, informal peer onboarding broke down, accelerating the shift toward formal [[Netiquette|netiquette]] rules, moderation, and web-based platforms.
 
 ## Historical Background
 
@@ -67,11 +67,11 @@ During the 1980s and early 1990s, Usenet and the broader Internet were accessed 
 
 Because university accounts represented a major source of new participants, Usenet's social rhythm mirrored the Northern Hemisphere academic year.[3] Each September, incoming first-year students discovered newsgroups en masse, frequently posting off-topic questions, repeating queries answered in FAQ lists, or overlooking established quoting and formatting conventions.[3][4]
 
-Veteran participants typically spent several weeks orienting newcomers to informal community norms called **netiquette**—conventions later formalized by the Internet Engineering Task Force in RFC 1855.[2][3] By late autumn, most remaining newcomers had acclimated to newsgroup culture, restoring relative calm until the next academic year.[3]
+Veteran participants typically spent several weeks orienting newcomers to informal community norms called **netiquette**—conventions later formalized by the [[Internet Engineering Task Force]] in [[RFC 1855]].[2][3] By late autumn, most remaining newcomers had acclimated to newsgroup culture, restoring relative calm until the next academic year.[3]
 
 ## September 1993 and the AOL Gateway
 
-That seasonal onboarding cycle ended as consumer dial-up services began connecting home subscribers to Internet protocols.[4][5] Although commercial provider Delphi had opened Usenet access earlier, America Online's rollout of a Usenet gateway in September 1993—paired with widespread mailings of free trial floppy disks and CD-ROMs—introduced tens of thousands of non-academic users into forums designed for a small technical community.[3][5]
+That seasonal onboarding cycle ended as consumer dial-up services began connecting home subscribers to Internet protocols.[4][5] Although commercial provider [[Delphi (online service)|Delphi]] had opened Usenet access earlier, America Online's rollout of a Usenet gateway in September 1993—paired with widespread mailings of free trial floppy disks and CD-ROMs—introduced tens of thousands of non-academic users into forums designed for a small technical community.[3][5]
 
 ### Why Informal Onboarding Broke Down
 
@@ -91,14 +91,14 @@ The phrase originated on January 26, 1994, when Dave Fischer posted to the newsg
 
 > "It's moot now. September 1993 will go down in net.history as the September that never ended." — Dave Fischer, `alt.folklore.computers` (January 26, 1994).[1]
 
-The remark was subsequently cataloged in *The Jargon File*, which also documented a running subcultural joke—the "Eternal September date"—that counts calendar days continuously from September 1, 1993 (rendering October 1, 1993, as "September 31, 1993").[3]
+The remark was subsequently cataloged in *[[Jargon File|The Jargon File]]*, which also documented a running subcultural joke—the "Eternal September date"—that counts calendar days continuously from September 1, 1993 (rendering October 1, 1993, as "September 31, 1993").[3]
 
 ## Technical and Cultural Consequences
 
 The rapid demographic expansion of 1993–1994 coincided with broader structural changes across online communities:
 
-- **Formalized Netiquette and Anti-Spam Measures:** High-profile disruptions—most notably the April 1994 Canter & Siegel "Green Card" mass-posting across thousands of newsgroups—accelerated the adoption of stricter charter moderation, automated killfiles, and formal etiquette standards such as RFC 1855.[2][4][6]
-- **Migration Toward Web Platforms:** As the World Wide Web expanded in the mid-1990s, mainstream discussion increasingly shifted from decentralized Usenet relays toward centrally administered web forums, mailing lists, and later commercial social platforms.[4][5]
+- **Formalized Netiquette and Anti-Spam Measures:** High-profile disruptions—most notably the April 1994 [[Canter and Siegel]] "Green Card" mass-posting across thousands of newsgroups—accelerated the adoption of stricter charter moderation, automated [[Kill file|killfiles]], and formal etiquette standards such as RFC 1855.[2][4][6]
+- **Migration Toward Web Platforms:** As the [[World Wide Web]] expanded in the mid-1990s, mainstream discussion increasingly shifted from decentralized Usenet relays toward centrally administered web forums, mailing lists, and later commercial social platforms.[4][5]
 
 ## Legacy in Digital Culture
 

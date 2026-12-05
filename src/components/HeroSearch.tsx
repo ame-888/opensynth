@@ -1,8 +1,9 @@
 "use client";
 
-import { ArrowRight, Search, X } from "lucide-react";
+import { Search, X } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useMemo, useRef, useState } from "react";
+import { SITE_CONFIG } from "@/config/site";
 import { searchArticles } from "@/lib/search";
 import type { SearchIndexItem } from "@/types/article";
 
@@ -49,7 +50,7 @@ export function HeroSearch({ items }: HeroSearchProps) {
   return (
     <div
       ref={containerRef}
-      className="relative mx-auto w-full max-w-xl"
+      className="relative w-full"
       onBlur={(e) => {
         if (!containerRef.current?.contains(e.relatedTarget as Node | null)) {
           setIsFocused(false);
@@ -57,13 +58,13 @@ export function HeroSearch({ items }: HeroSearchProps) {
       }}
     >
       <div
-        className={`flex items-center gap-3 rounded-lg border bg-[var(--bg-elevated)] px-3.5 py-3 transition-colors ${
+        className={`flex items-center gap-2.5 rounded-[2px] border bg-[var(--bg)] px-3 py-2 transition-colors ${
           isFocused
-            ? "border-[var(--accent)] ring-2 ring-[var(--accent-soft)]"
-            : "border-[var(--border-strong)] hover:border-[var(--ink-muted)]"
+            ? "border-[var(--link)] ring-1 ring-[var(--link)]"
+            : "border-[var(--border-strong)]"
         }`}
       >
-        <Search className="h-4.5 w-4.5 shrink-0 text-[var(--ink-muted)]" aria-hidden="true" />
+        <Search className="h-4 w-4 shrink-0 text-[var(--ink-muted)]" aria-hidden="true" />
         <input
           id="homepage-search-input"
           type="search"
@@ -77,13 +78,13 @@ export function HeroSearch({ items }: HeroSearchProps) {
             setIsFocused(true);
           }}
           onKeyDown={handleKeyDown}
-          placeholder="Search articles, categories, or tags..."
-          aria-label="Search encyclopedia articles"
+          placeholder={`Search ${SITE_CONFIG.title} articles, categories, or tags...`}
+          aria-label={`Search ${SITE_CONFIG.title}`}
           aria-expanded={showDropdown}
           aria-controls="homepage-search-results"
           autoComplete="off"
           spellCheck={false}
-          className="w-full bg-transparent text-base text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:outline-none"
+          className="w-full bg-transparent text-sm text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:outline-none"
         />
         {query ? (
           <button
@@ -93,14 +94,12 @@ export function HeroSearch({ items }: HeroSearchProps) {
               setActiveIndex(0);
             }}
             aria-label="Clear search query"
-            className="rounded p-1 text-[var(--ink-muted)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink)] cursor-pointer"
+            className="p-0.5 text-[var(--ink-muted)] hover:text-[var(--ink)] cursor-pointer"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>
         ) : (
-          <span className="hidden shrink-0 items-center gap-1 sm:flex">
-            <kbd className="kbd-key">/</kbd>
-          </span>
+          <kbd className="kbd-key hidden sm:inline">/</kbd>
         )}
       </div>
 
@@ -109,14 +108,14 @@ export function HeroSearch({ items }: HeroSearchProps) {
         <div
           id="homepage-search-results"
           role="listbox"
-          className="absolute right-0 left-0 z-30 mt-1.5 overflow-hidden rounded-lg border border-[var(--border-strong)] bg-[var(--bg-elevated)] p-1.5 shadow-[var(--shadow-md)]"
+          className="absolute right-0 left-0 z-30 mt-1 overflow-hidden border border-[var(--border-strong)] bg-[var(--bg-elevated)] shadow-[var(--shadow-md)]"
         >
           {results.length === 0 ? (
-            <div className="px-4 py-5 text-center text-sm text-[var(--ink-muted)]">
-              No entries matched <span className="font-medium text-[var(--ink)]">&ldquo;{query}&rdquo;</span>.
+            <div className="px-3.5 py-4 text-sm text-[var(--ink-muted)]">
+              No articles matched <strong className="text-[var(--ink)]">&ldquo;{query}&rdquo;</strong>.
             </div>
           ) : (
-            <ul className="space-y-0.5">
+            <ul className="divide-y divide-[var(--border)]">
               {results.map((result, index) => {
                 const active = index === clampedActive;
                 return (
@@ -128,30 +127,22 @@ export function HeroSearch({ items }: HeroSearchProps) {
                         e.preventDefault();
                         goToArticle(result.item.slug);
                       }}
-                      className={`flex w-full items-start justify-between gap-3 rounded-md px-3 py-2.5 text-left transition-colors cursor-pointer ${
+                      className={`block w-full px-3.5 py-2.5 text-left transition-colors cursor-pointer ${
                         active ? "bg-[var(--accent-soft)]" : "hover:bg-[var(--bg-subtle)]"
                       }`}
                     >
-                      <div className="min-w-0 flex-1">
-                        <div className="flex flex-wrap items-baseline gap-2">
-                          <span className="font-editorial text-base font-semibold text-[var(--ink)]">
-                            {result.item.title}
-                          </span>
-                          <span className="font-mono-meta text-[11px] text-[var(--accent)]">
-                            {result.item.category}
-                            {result.item.subcategory ? ` / ${result.item.subcategory}` : ""}
-                          </span>
-                        </div>
-                        <p className="mt-0.5 line-clamp-1 text-xs text-[var(--ink-secondary)]">
-                          {result.item.summary}
-                        </p>
+                      <div className="flex flex-wrap items-baseline gap-2">
+                        <span className="font-semibold text-[var(--link)]">
+                          {result.item.title}
+                        </span>
+                        <span className="text-xs text-[var(--ink-muted)]">
+                          {result.item.category}
+                          {result.item.subcategory ? ` / ${result.item.subcategory}` : ""}
+                        </span>
                       </div>
-                      <ArrowRight
-                        className={`mt-1 h-4 w-4 shrink-0 ${
-                          active ? "text-[var(--accent)]" : "text-[var(--ink-muted)]"
-                        }`}
-                        aria-hidden="true"
-                      />
+                      <p className="mt-0.5 line-clamp-1 text-xs text-[var(--ink-secondary)]">
+                        {result.item.summary}
+                      </p>
                     </button>
                   </li>
                 );

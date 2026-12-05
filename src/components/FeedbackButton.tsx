@@ -118,9 +118,9 @@ export function FeedbackButton({
 
   return (
     <>
-      <div className="flex flex-col gap-3 rounded-lg border border-[var(--border)] px-4 py-3.5 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-sm text-[var(--ink-secondary)]">
-          Notice an error, uncited claim, or broken link?
+      <div className="flex flex-col gap-2.5 border border-[var(--border-strong)] bg-[var(--bg-subtle)] px-3.5 py-2.5 text-xs sm:flex-row sm:items-center sm:justify-between">
+        <p className="text-[var(--ink-secondary)]">
+          This article is read-only. Spot an inaccuracy, uncited claim, or broken reference?
         </p>
 
         {useFormEndpoint ? (
@@ -131,9 +131,9 @@ export function FeedbackButton({
               setStatus("idle");
               setModalOpen(true);
             }}
-            className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-md border border-[var(--border-strong)] bg-[var(--bg-elevated)] px-3.5 py-1.5 text-sm font-medium text-[var(--ink)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)] cursor-pointer"
+            className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-[2px] border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-1.5 text-xs font-medium text-[var(--link)] hover:border-[var(--link)] hover:underline cursor-pointer"
           >
-            <Flag className="h-3.5 w-3.5 text-[var(--accent)]" aria-hidden="true" />
+            <Flag className="h-3.5 w-3.5" aria-hidden="true" />
             <span>Report an Error / Suggest a Fix</span>
           </button>
         ) : (
@@ -141,9 +141,9 @@ export function FeedbackButton({
             id="report-error-button"
             type="button"
             onClick={handleGithubClick}
-            className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-md border border-[var(--border-strong)] bg-[var(--bg-elevated)] px-3.5 py-1.5 text-sm font-medium text-[var(--ink)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)] cursor-pointer"
+            className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-[2px] border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-1.5 text-xs font-medium text-[var(--link)] hover:border-[var(--link)] hover:underline cursor-pointer"
           >
-            <Flag className="h-3.5 w-3.5 text-[var(--accent)]" aria-hidden="true" />
+            <Flag className="h-3.5 w-3.5" aria-hidden="true" />
             <span>Report an Error / Suggest a Fix</span>
             <ExternalLink className="h-3 w-3 text-[var(--ink-muted)]" aria-hidden="true" />
           </button>
@@ -158,44 +158,44 @@ export function FeedbackButton({
           onClick={(e) => {
             if (e.target === e.currentTarget) setModalOpen(false);
           }}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 px-4 backdrop-blur-[2px]"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 px-4"
         >
-          <div className="w-full max-w-lg rounded-lg border border-[var(--border-strong)] bg-[var(--bg-elevated)] p-6 shadow-[var(--shadow-lg)]">
-            <div className="flex items-start justify-between gap-4">
+          <div className="w-full max-w-lg border border-[var(--border-strong)] bg-[var(--bg-elevated)] p-5 shadow-[var(--shadow-lg)]">
+            <div className="flex items-start justify-between gap-4 border-b border-[var(--border)] pb-3">
               <div>
                 <h3
                   id="feedback-modal-title"
-                  className="font-editorial text-xl font-semibold text-[var(--ink)]"
+                  className="font-editorial text-xl font-normal text-[var(--ink)]"
                 >
                   Suggest a Correction
                 </h3>
-                <p className="mt-1 text-xs text-[var(--ink-muted)]">
-                  Article: <span className="font-medium text-[var(--ink)]">{articleTitle}</span>
+                <p className="mt-0.5 text-xs text-[var(--ink-muted)]">
+                  Article: <strong className="text-[var(--ink)]">{articleTitle}</strong>
                 </p>
               </div>
               <button
                 type="button"
                 onClick={() => setModalOpen(false)}
                 aria-label="Close feedback modal"
-                className="rounded p-1 text-[var(--ink-muted)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink)] cursor-pointer"
+                className="p-1 text-[var(--ink-muted)] hover:text-[var(--ink)] cursor-pointer"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
 
             {status === "sent" ? (
-              <div className="mt-5 rounded-md border border-[var(--status-verified-border)] bg-[var(--status-verified-bg)] p-4 text-sm text-[var(--status-verified-fg)]">
+              <div className="mt-4 border border-[var(--status-verified-border)] bg-[var(--status-verified-bg)] p-3.5 text-sm text-[var(--status-verified-fg)]">
                 <div className="flex items-center gap-2 font-medium">
                   <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
                   <span>Thank you—your report has been sent to the editor.</span>
                 </div>
               </div>
             ) : (
-              <form onSubmit={handleFormSubmit} className="mt-5 space-y-4">
+              <form onSubmit={handleFormSubmit} className="mt-4 space-y-3.5">
                 <div>
                   <label
                     htmlFor="feedback-type"
-                    className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]"
+                    className="mb-1 block text-xs font-medium text-[var(--ink-secondary)]"
                   >
                     Type of issue
                   </label>
@@ -203,7 +203,7 @@ export function FeedbackButton({
                     id="feedback-type"
                     value={issueType}
                     onChange={(e) => setIssueType(e.target.value)}
-                    className="w-full rounded-md border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-sm text-[var(--ink)] focus:border-[var(--accent)] focus:outline-none"
+                    className="w-full border border-[var(--border-strong)] bg-[var(--bg)] px-2.5 py-1.5 text-sm text-[var(--ink)] focus:border-[var(--link)] focus:outline-none"
                   >
                     <option value="Factual error">Factual error</option>
                     <option value="Uncited or weakly cited claim">Uncited or weakly cited claim</option>
@@ -216,7 +216,7 @@ export function FeedbackButton({
                 <div>
                   <label
                     htmlFor="feedback-details"
-                    className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]"
+                    className="mb-1 block text-xs font-medium text-[var(--ink-secondary)]"
                   >
                     What should be fixed?
                   </label>
@@ -226,15 +226,15 @@ export function FeedbackButton({
                     rows={4}
                     value={details}
                     onChange={(e) => setDetails(e.target.value)}
-                    placeholder="Quote the passage and explain the correction..."
-                    className="w-full rounded-md border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-sm text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:border-[var(--accent)] focus:outline-none"
+                    placeholder="Quote the passage and describe the correction..."
+                    className="w-full border border-[var(--border-strong)] bg-[var(--bg)] px-2.5 py-1.5 text-sm text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:border-[var(--link)] focus:outline-none"
                   />
                 </div>
 
                 <div>
                   <label
                     htmlFor="feedback-source"
-                    className="mb-1.5 block text-xs font-medium text-[var(--ink-secondary)]"
+                    className="mb-1 block text-xs font-medium text-[var(--ink-secondary)]"
                   >
                     Supporting source URL (optional)
                   </label>
@@ -244,7 +244,7 @@ export function FeedbackButton({
                     value={sourceUrl}
                     onChange={(e) => setSourceUrl(e.target.value)}
                     placeholder="https://..."
-                    className="w-full rounded-md border border-[var(--border-strong)] bg-[var(--bg)] px-3 py-2 text-sm text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:border-[var(--accent)] focus:outline-none"
+                    className="w-full border border-[var(--border-strong)] bg-[var(--bg)] px-2.5 py-1.5 text-sm text-[var(--ink)] placeholder:text-[var(--ink-muted)] focus:border-[var(--link)] focus:outline-none"
                   />
                 </div>
 
@@ -254,7 +254,7 @@ export function FeedbackButton({
                     <button
                       type="button"
                       onClick={handleGithubClick}
-                      className="underline hover:text-[var(--accent)] cursor-pointer"
+                      className="underline text-[var(--link)] cursor-pointer"
                     >
                       open a GitHub issue instead
                     </button>
@@ -266,14 +266,14 @@ export function FeedbackButton({
                   <button
                     type="button"
                     onClick={() => setModalOpen(false)}
-                    className="rounded-md border border-[var(--border)] px-3.5 py-1.5 text-sm text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)] cursor-pointer"
+                    className="border border-[var(--border-strong)] px-3 py-1.5 text-sm text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)] cursor-pointer"
                   >
                     Cancel
                   </button>
                   <button
                     type="submit"
                     disabled={status === "submitting"}
-                    className="inline-flex items-center gap-1.5 rounded-md bg-[var(--accent)] px-4 py-1.5 text-sm font-medium text-[#faf9f6] transition-colors hover:bg-[var(--accent-hover)] disabled:opacity-60 cursor-pointer"
+                    className="inline-flex items-center gap-1.5 bg-[var(--link)] px-3.5 py-1.5 text-sm font-medium text-white hover:bg-[var(--link-hover)] disabled:opacity-60 cursor-pointer"
                   >
                     <Send className="h-3.5 w-3.5" aria-hidden="true" />
                     <span>{status === "submitting" ? "Sending..." : "Submit Report"}</span>

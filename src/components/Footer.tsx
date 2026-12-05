@@ -8,36 +8,35 @@ interface FooterProps {
 
 export function Footer({ articleCount, categoryCount }: FooterProps) {
   return (
-    <footer className="mt-16 border-t border-[var(--border)]">
-      <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 text-sm text-[var(--ink-muted)] sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-        <div>
-          <span className="font-editorial text-base font-semibold text-[var(--ink)]">
-            {SITE_CONFIG.title}
-          </span>
-          <span className="mx-2 text-[var(--border-strong)]">·</span>
-          <span className="font-mono-meta text-xs">
-            {articleCount} {articleCount === 1 ? "article" : "articles"} · {categoryCount}{" "}
-            categories · Solo-edited by @{SITE_CONFIG.author}
-          </span>
-        </div>
+    <footer className="mt-14 border-t border-[var(--border-strong)]/60 bg-[var(--bg-subtle)]">
+      <div className="mx-auto max-w-[1280px] px-4 py-6 text-xs text-[var(--ink-secondary)] sm:px-6 lg:px-8">
+        <p>
+          <strong className="font-semibold text-[var(--ink)]">{SITE_CONFIG.title}</strong> is a
+          solo-authored, read-only, AI-accelerated encyclopedia edited by @{SITE_CONFIG.author}.{" "}
+          Currently indexing {articleCount} {articleCount === 1 ? "article" : "articles"} across{" "}
+          {categoryCount} categories.
+        </p>
 
-        <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-5 gap-y-2 text-xs">
-          <Link href="/categories" className="hover:text-[var(--accent)] transition-colors">
-            Categories &amp; A–Z
+        <nav aria-label="Footer navigation" className="mt-2.5 flex flex-wrap gap-x-5 gap-y-1.5">
+          <Link href="/" className="text-[var(--link)] hover:underline">
+            Main page
           </Link>
-          <Link href="/guidelines" className="hover:text-[var(--accent)] transition-colors">
+          <Link href="/categories" className="text-[var(--link)] hover:underline">
+            Categories &amp; A–Z index
+          </Link>
+          <Link href="/guidelines" className="text-[var(--link)] hover:underline">
             Editorial Guidelines
           </Link>
-          <Link href="/about" className="hover:text-[var(--accent)] transition-colors">
-            About
+          <Link href="/about" className="text-[var(--link)] hover:underline">
+            About {SITE_CONFIG.title}
           </Link>
           <a
             href={SITE_CONFIG.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:text-[var(--accent)] transition-colors"
+            className="text-[var(--link)] hover:underline"
           >
-            GitHub
+            GitHub repository
           </a>
         </nav>
       </div>
