@@ -1,15 +1,24 @@
 #!/usr/bin/env node
 /**
- * Editorial quality, wikilink, and taxonomy checker for /content/articles/*.md(x).
+ * Editorial quality, duplicate slug/title, wikilink, citation, and taxonomy checker
+ * for /content/articles/*.md(x).
  * Run with: npm run check:content
  */
 
 import fs from "node:fs";
-import path from "node:path";
 import matter from "gray-matter";
+import {
+  ARTICLES_DIR,
+  collectArticleFiles,
+  deriveArticleIdentity,
+  extractInlineCitations,
+  extractWikilinks,
+  isValidReferenceDate,
+  normalizeStringArray,
+  stripCodeAndComments,
+} from "./lib/article-utils.mjs";
 
-const ARTICLES_DIR = path.join(process.cwd(), "content", "articles");
-
+// Canonical 2-level taxonomy (must stay aligned with src/config/taxonomy.ts)
 const CANONICAL_TAXONOMY = new Map([
   [
     "Science & Nature",
@@ -45,55 +54,121 @@ const CANONICAL_TAXONOMY = new Map([
   ],
 ]);
 
-const files = fs
-  .readdirSync(ARTICLES_DIR)
-  .filter((f) => !f.startsWith("_") && !f.startsWith(".") && (f.endsWith(".md") || f.endsWith(".mdx")))
-  .sort();
+const files = collectArticleFiles(ARTICLES_DIR);
 
 let errorCount = 0;
 let warningCount = 0;
 
-for (const file of files) {
-  const fullPath = path.join(ARTICLES_DIR, file);
-  const { data, content } = matter(fs.readFileSync(fullPath, "utf8"));
+const seenSlugs = new Map();
+const seenTitles = new Map();
+
+for (const { relPath: file, fullPath } of files) {
   const errors = [];
   const warnings = [];
 
-  for (const field of ["title", "summary", "category", "lastUpdated", "verificationStatus"]) {
-    if (!data[field] || String(data[field]).trim() === "") {
+  let data;
+  let content;
+  try {
+    const parsed = matter(fs.readFileSync(fullPath, "utf8"));
+    data = parsed.data ?? {};
+    content = parsed.content ?? "";
+  } catch (err) {
+    console.log(`• ${file}`);
+    console.error(`  ✗ ERROR: Failed to parse frontmatter/markdown: ${err.message}`);
+    errorCount++;
+    continue;
+  }
+
+  // 1. Required frontmatter fields
+  for (const field of ["title", "summary", "category", "subcategory", "lastUpdated", "verificationStatus"]) {
+    if (data[field] === undefined || data[field] === null || String(data[field]).trim() === "") {
       errors.push(`Missing required frontmatter field "${field}".`);
     }
   }
 
+  // 2. Duplicate slug & duplicate title check
+  const { slug, title } = deriveArticleIdentity(file, data);
+  if (slug) {
+    if (seenSlugs.has(slug)) {
+      errors.push(`Duplicate slug "${slug}" (already used by ${seenSlugs.get(slug)}).`);
+    } else {
+      seenSlugs.set(slug, file);
+    }
+  }
+  const normalizedTitle = title.trim().toLowerCase();
+  if (normalizedTitle) {
+    if (seenTitles.has(normalizedTitle)) {
+      errors.push(`Duplicate title "${title}" (already used by ${seenTitles.get(normalizedTitle)}).`);
+    } else {
+      seenTitles.set(normalizedTitle, file);
+    }
+  }
+
+  // 3. Canonical taxonomy validation (1 domain, 1 subcategory from src/config/taxonomy.ts, 3–6 tags)
   if (data.category) {
     const validSubs = CANONICAL_TAXONOMY.get(data.category);
     if (!validSubs) {
-      warnings.push(
+      errors.push(
         `Category "${data.category}" is not in the canonical taxonomy (src/config/taxonomy.ts).`
       );
-    } else if (!data.subcategory) {
-      warnings.push(`Missing recommended "subcategory" for category "${data.category}".`);
-    } else if (!validSubs.includes(data.subcategory)) {
-      warnings.push(
+    } else if (data.subcategory && !validSubs.includes(data.subcategory)) {
+      errors.push(
         `Subcategory "${data.subcategory}" is not listed under "${data.category}" (${validSubs.join(", ")}).`
       );
     }
   }
 
+  const tags = normalizeStringArray(data.tags);
+  if (tags.length < 3 || tags.length > 6) {
+    errors.push(`Expected 3–6 frontmatter "tags", found ${tags.length}.`);
+  }
+
+  // 4. References list & full source metadata (title, url, publisher, date)
   const references = Array.isArray(data.references) ? data.references : [];
   if (references.length === 0) {
     errors.push("Article has 0 references. Every article must cite verifiable sources.");
   }
 
+  for (let i = 0; i < references.length; i++) {
+    const num = i + 1;
+    const ref = references[i];
+    if (!ref || typeof ref !== "object" || Array.isArray(ref)) {
+      errors.push(`Reference [${num}] must be an object with title, url, publisher, and date fields.`);
+      continue;
+    }
+
+    if (typeof ref.title !== "string" || !ref.title.trim()) {
+      errors.push(`Reference [${num}] is missing required "title".`);
+    }
+    if (typeof ref.publisher !== "string" || !ref.publisher.trim()) {
+      errors.push(`Reference [${num}] is missing required "publisher".`);
+    }
+    if (!isValidReferenceDate(ref.date)) {
+      errors.push(`Reference [${num}] is missing a valid "date".`);
+    }
+    if (typeof ref.url !== "string" || !ref.url.trim()) {
+      errors.push(`Reference [${num}] is missing required "url".`);
+    } else {
+      try {
+        const parsedUrl = new URL(ref.url.trim());
+        if (parsedUrl.protocol !== "http:" && parsedUrl.protocol !== "https:") {
+          errors.push(`Reference [${num}] has unsupported URL protocol "${parsedUrl.protocol}".`);
+        }
+      } catch {
+        errors.push(`Reference [${num}] has a malformed URL: "${ref.url}".`);
+      }
+    }
+  }
+
+  // 5. Inline citations [N] bidirectional integrity
   const firstH2Index = content.search(/^##\s+/m);
   const body = firstH2Index >= 0 ? content.slice(firstH2Index) : content;
 
-  // Check inline citations [N] (supporting chained citations like [1][2] while ignoring markdown links [1](url))
-  const allMatches = [...content.matchAll(/\[(\d+)\](?!\()/g)].map((m) => Number(m[1]));
-  const bodyMatches = [...body.matchAll(/\[(\d+)\](?!\()/g)].map((m) => Number(m[1]));
+  const allMatches = extractInlineCitations(content);
+  const bodyMatches = extractInlineCitations(body);
   const citedSet = new Set(allMatches);
 
-  for (const num of citedSet) {
+  for (const num of Array.from(citedSet).sort((a, b) => a - b)) {
     if (num < 1 || num > references.length) {
       errors.push(`Inline citation [${num}] has no matching entry in references (1..${references.length}).`);
     }
@@ -101,7 +176,7 @@ for (const file of files) {
 
   for (let i = 1; i <= references.length; i++) {
     if (!citedSet.has(i)) {
-      warnings.push(`Reference [${i}] ("${references[i - 1]?.title || "Untitled"}") is never cited inline.`);
+      errors.push(`Reference [${i}] ("${references[i - 1]?.title || "Untitled"}") is never cited inline.`);
     }
   }
 
@@ -109,10 +184,29 @@ for (const file of files) {
     errors.push("Article body contains no inline citations.");
   }
 
-  // Check internal [[Wikilink]] count & duplicate overlinking
-  const wikilinks = [...content.matchAll(/\[\[([^[\]|]+?)(?:\|[^[\]]+?)?\]\]/g)].map((m) =>
-    m[1].trim().toLowerCase()
-  );
+  // 6. Heading hierarchy check (clean ## / ### hierarchy; no # H1 in body)
+  const strippedContent = stripCodeAndComments(content);
+  const headingMatches = [...strippedContent.matchAll(/^(#{1,6})\s+.+$/gm)];
+  let previousLevel = 1;
+  let hasHeadingIssue = false;
+  for (const match of headingMatches) {
+    const level = match[1].length;
+    if (level === 1) {
+      warnings.push("Avoid `#` (H1) headings in article Markdown; the page renders the title as H1 automatically.");
+      hasHeadingIssue = true;
+      break;
+    }
+    if (level > previousLevel + 1) {
+      warnings.push(`Skipped heading level detected (jumped from H${previousLevel} to H${level}). Use clean ##/### hierarchy.`);
+      hasHeadingIssue = true;
+      break;
+    }
+    previousLevel = level;
+  }
+  void hasHeadingIssue;
+
+  // 7. Internal [[Wikilink]] count & duplicate overlinking (MOS:OVERLINK)
+  const wikilinks = extractWikilinks(strippedContent).map((link) => link.targetSlug);
   const seenTargets = new Set();
   const duplicates = new Set();
   for (const target of wikilinks) {
@@ -127,11 +221,15 @@ for (const file of files) {
     );
   }
 
-  // Check for excessive raw external markdown hyperlinks in prose
-  const markdownLinks = [...content.matchAll(/(?<!\!)\[[^\]]+\]\(https?:\/\/[^)]+\)/g)];
-  if (markdownLinks.length > 3) {
-    warnings.push(
-      `Found ${markdownLinks.length} raw external hyperlinks in prose. Prefer numbered references over external prose links.`
+  // 8. Disallow raw external URLs in body prose (external sources belong in frontmatter references)
+  const withoutImages = strippedContent.replace(/!\[[^\]]*\]\([^)]+\)/g, "");
+  const markdownExternalLinks = [...withoutImages.matchAll(/(?<!\!)\[[^\]]+\]\(https?:\/\/[^)]+\)/g)];
+  const withoutMdLinks = withoutImages.replace(/(?<!\!)\[[^\]]+\]\(https?:\/\/[^)]+\)/g, "");
+  const bareExternalUrls = [...withoutMdLinks.matchAll(/\bhttps?:\/\/[^\s<>()]+/g)];
+  const totalRawExternalUrls = markdownExternalLinks.length + bareExternalUrls.length;
+  if (totalRawExternalUrls > 0) {
+    errors.push(
+      `Found ${totalRawExternalUrls} raw external URL${totalRawExternalUrls === 1 ? "" : "s"} in body text. Move external sources to frontmatter "references" and cite with [N].`
     );
   }
 

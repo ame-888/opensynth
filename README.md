@@ -40,6 +40,10 @@ Defined in `src/config/taxonomy.ts`:
 ## Project Structure
 
 ```text
+├── .agent/rules/
+│   └── editorial-guidelines.md   # Always-on Antigravity workspace editorial rule
+├── .github/workflows/
+│   └── editorial-checks.yml      # CI check running check:content & check:citations
 ├── content/
 │   └── articles/
 │       ├── _template.md          # Copy-paste template (ignored by build)
@@ -49,7 +53,10 @@ Defined in `src/config/taxonomy.ts`:
 ├── public/
 │   └── images/articles/          # Canonical infobox images (cover art, diagrams, photos)
 ├── scripts/
-│   └── check-articles.mjs        # Automated taxonomy, citation & wikilink validator
+│   ├── check-articles.mjs        # Automated taxonomy, citation, duplicate & wikilink validator
+│   ├── check-citations.mjs       # Changed-file citation, metadata, red-link cap & live URL validator
+│   ├── next-topics.mjs           # Top N most-referenced red links & existing article count
+│   └── lib/article-utils.mjs     # Shared article/wikilink/citation helpers
 └── src/
     ├── app/
     │   ├── page.tsx              # Wikipedia-style Main Page
@@ -84,10 +91,12 @@ npm run dev
 Useful scripts:
 
 ```bash
-npm run check:content   # Validate frontmatter, taxonomy, citations, and wikilinks
-npm run lint            # Run ESLint
-npm run build           # Verify full static production build
-npm start               # Serve production build locally
+npm run next-topics -- 10 # Show existing article count and top 10 red links
+npm run check:content     # Validate frontmatter, taxonomy, duplicates, citations, and wikilinks
+npm run check:citations   # Validate changed/new articles (numbering, metadata, <=3 red links, live URLs)
+npm run lint              # Run ESLint
+npm run build             # Run check:content followed by full static production build
+npm start                 # Serve production build locally
 ```
 
 ---
@@ -103,21 +112,28 @@ npm start               # Serve production build locally
 
 ## Adding a New Article (Step-by-Step)
 
-1. Copy the template inside `/content/articles/`:
+1. Check existing topics and red-link priorities:
+
+   ```bash
+   npm run next-topics -- 10
+   ```
+
+2. Copy the template inside `/content/articles/`:
 
    ```bash
    cp content/articles/_template.md content/articles/my-topic.md
    ```
 
-2. Set `category` and `subcategory` from `src/config/taxonomy.ts`, add canonical imagery and facts in `infobox`, and list numbered `references`.
-3. Write the entry following `/guidelines`:
-   - Keep the lead concise and citation-free when every claim is substantiated in the body below.
-   - Support every factual claim in the body with inline references (`[1]`, `[2]`).
-   - Connect related subjects using `[[Wikilink]]` or `[[Target|display text]]` on first meaningful mention.
-4. Validate and push:
+3. Set `category` and `subcategory` from `src/config/taxonomy.ts` (plus 3–6 `tags`), keep `verificationStatus: "AI-Drafted"` for AI-written drafts (never `Human-Verified` without human review), add body-verified facts in `infobox`, and list live-verified `references` with full metadata (`title`, `url`, `publisher`, `date`).
+4. Write the entry following `/guidelines` (also enforced automatically by `.agent/rules/editorial-guidelines.md` and `AGENTS.md`):
+   - Keep the lead concise (1–3 paragraphs) and citation-free when every claim is substantiated in the body below.
+   - Support every factual claim in the body with inline references (`[1]`, `[2]`) and avoid raw external URLs in prose.
+   - Connect related subjects using `[[Wikilink]]` or `[[Target|display text]]` on first meaningful mention, capping new red links at 3 per article.
+5. Validate and push (GitHub Actions also runs both checks automatically on every push and PR):
 
    ```bash
    npm run check:content
+   npm run check:citations
    git add content/articles/my-topic.md
    git commit -m "Add article: My Topic"
    git push

@@ -1,21 +1,41 @@
 #!/usr/bin/env node
 /**
- * Citation integrity and external URL checker for OpenSynth articles.
+ * Citation integrity, source metadata, red-link cap, and live external URL checker
+ * for OpenSynth articles.
+ *
+ * Checks changed/new article files (or explicitly passed files) for:
+ *   1. Citation numbering match (every inline [N] maps to frontmatter references 1..K and vice versa)
+ *   2. Full frontmatter source metadata (title, valid http(s) url, publisher, date)
+ *   3. Max 3 new red links per article (links to unwritten encyclopedia topics)
+ *   4. Live HTTP 2xx/3xx reachability for every reference URL
  *
  * Usage:
- *   npm run check:citations                                # checks added/modified articles in git status/diff
- *   npm run check:citations -- content/articles/foo.md ... # checks specific files
- *   npm run check:citations -- --timeout 15000 <files...>  # custom HTTP timeout in ms
+ *   npm run check:citations                                  # checks added/modified articles in git status/diff
+ *   npm run check:citations -- --base origin/main            # checks articles added/modified since a git ref
+ *   npm run check:citations -- content/articles/foo.md ...   # checks specific files
+ *   npm run check:citations -- --timeout 15000 <files...>    # custom HTTP timeout in ms
+ *   npm run check:citations -- --max-redlinks 3 <files...>   # custom max new red links per article
  */
 
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
+import {
+  ARTICLES_DIR,
+  deriveArticleIdentity,
+  extractInlineCitations,
+  extractUniqueRedLinks,
+  isValidReferenceDate,
+  loadArticleIndex,
+  slugify,
+} from "./lib/article-utils.mjs";
 
-const ARTICLES_DIR = path.join(process.cwd(), "content", "articles");
 const DEFAULT_TIMEOUT_MS = 10_000;
+const DEFAULT_MAX_REDLINKS = 3;
 const MAX_CONCURRENCY = 6;
+const RETRY_DELAY_MS = 1_000;
+const TRANSIENT_HTTP_STATUSES = new Set([429, 502, 503, 504]);
 
 const EXPLICIT_COUNT_FIELDS = [
   "sourceCount",
@@ -37,17 +57,35 @@ function printUsage() {
   console.log("Usage: npm run check:citations -- [options] [file1 file2 ...]");
   console.log("");
   console.log("If no files are passed, checks only added or modified article files");
-  console.log("reported by `git status` / `git diff`.");
+  console.log("reported by `git status` / `git diff` (or relative to `--base <ref>`).");
   console.log("");
   console.log("Options:");
-  console.log(`  --timeout <ms>   HTTP request timeout per URL (default: ${DEFAULT_TIMEOUT_MS})`);
-  console.log("  -h, --help       Show this help message");
+  console.log("  --base <ref>         Git base ref for changed-file discovery and red-link diffing");
+  console.log(`  --timeout <ms>       HTTP request timeout per URL (default: ${DEFAULT_TIMEOUT_MS})`);
+  console.log(`  --max-redlinks <N>   Max new red links allowed per article (default: ${DEFAULT_MAX_REDLINKS})`);
+  console.log("  -h, --help           Show this help message");
+}
+
+function parsePositiveIntOption(flag, raw, allowZero = false) {
+  if (!raw || !/^\d+$/.test(raw)) {
+    console.error(`Error: ${flag} requires an integer value (got "${raw ?? ""}").`);
+    process.exit(1);
+  }
+  const value = Number.parseInt(raw, 10);
+  const min = allowZero ? 0 : 1;
+  if (!Number.isSafeInteger(value) || value < min) {
+    console.error(`Error: ${flag} must be at least ${min} (got "${raw}").`);
+    process.exit(1);
+  }
+  return value;
 }
 
 function parseCliArgs(argv) {
   const args = argv.slice(2);
   const files = [];
+  let baseRef = null;
   let timeoutMs = DEFAULT_TIMEOUT_MS;
+  let maxRedLinks = DEFAULT_MAX_REDLINKS;
 
   for (let i = 0; i < args.length; i++) {
     const arg = args[i];
@@ -57,24 +95,46 @@ function parseCliArgs(argv) {
       process.exit(0);
     }
 
-    if (arg === "--timeout") {
+    if (arg === "--base") {
       const next = args[i + 1];
-      if (!next || !/^\d+$/.test(next) || Number.parseInt(next, 10) < 1) {
-        console.error(`Error: --timeout requires a positive integer in milliseconds (got "${next ?? ""}").`);
+      if (!next || next.startsWith("-")) {
+        console.error("Error: --base requires a git ref or commit SHA.");
         process.exit(1);
       }
-      timeoutMs = Number.parseInt(next, 10);
+      baseRef = next;
+      i += 1;
+      continue;
+    }
+
+    if (arg.startsWith("--base=")) {
+      const val = arg.slice("--base=".length).trim();
+      if (!val) {
+        console.error("Error: --base requires a git ref or commit SHA.");
+        process.exit(1);
+      }
+      baseRef = val;
+      continue;
+    }
+
+    if (arg === "--timeout") {
+      timeoutMs = parsePositiveIntOption("--timeout", args[i + 1], false);
       i += 1;
       continue;
     }
 
     if (arg.startsWith("--timeout=")) {
-      const val = arg.slice("--timeout=".length);
-      if (!/^\d+$/.test(val) || Number.parseInt(val, 10) < 1) {
-        console.error(`Error: --timeout requires a positive integer in milliseconds (got "${val}").`);
-        process.exit(1);
-      }
-      timeoutMs = Number.parseInt(val, 10);
+      timeoutMs = parsePositiveIntOption("--timeout", arg.slice("--timeout=".length), false);
+      continue;
+    }
+
+    if (arg === "--max-redlinks") {
+      maxRedLinks = parsePositiveIntOption("--max-redlinks", args[i + 1], true);
+      i += 1;
+      continue;
+    }
+
+    if (arg.startsWith("--max-redlinks=")) {
+      maxRedLinks = parsePositiveIntOption("--max-redlinks", arg.slice("--max-redlinks=".length), true);
       continue;
     }
 
@@ -87,7 +147,7 @@ function parseCliArgs(argv) {
     files.push(arg);
   }
 
-  return { files, timeoutMs };
+  return { files, baseRef, timeoutMs, maxRedLinks };
 }
 
 function runGit(args, cwd) {
@@ -97,6 +157,25 @@ function runGit(args, cwd) {
     maxBuffer: 10 * 1024 * 1024,
     stdio: ["ignore", "pipe", "pipe"],
   });
+}
+
+function tryGetRepoRoot() {
+  try {
+    return runGit(["rev-parse", "--show-toplevel"], process.cwd()).trim();
+  } catch {
+    return null;
+  }
+}
+
+function resolveCompareBase(repoRoot, baseRef) {
+  if (!repoRoot || !baseRef) return baseRef;
+  try {
+    const mergeBase = runGit(["merge-base", baseRef, "HEAD"], repoRoot).trim();
+    return mergeBase || baseRef;
+  } catch {
+    // Fallback for unrelated histories, shallow commits, or empty-tree SHA
+    return baseRef;
+  }
 }
 
 function isArticlePath(absPath, articlesRoot) {
@@ -111,20 +190,11 @@ function isArticlePath(absPath, articlesRoot) {
   return segments.every((segment) => segment && !segment.startsWith("_") && !segment.startsWith("."));
 }
 
-function getChangedArticleFilesFromGit() {
-  let repoRoot;
-  try {
-    repoRoot = runGit(["rev-parse", "--show-toplevel"], process.cwd()).trim();
-  } catch (err) {
-    throw new Error(`Unable to inspect git status/diff: ${err.message}`);
-  }
-
-  const articlesRoot = path.join(repoRoot, "content", "articles");
+function collectUntrackedAndPorcelainPaths(repoRoot) {
   const candidateRelPaths = new Set();
-
-  // 1. Parse `git status --porcelain -uall -z` (covers untracked, staged, unstaged, renames, copies)
   const statusOut = runGit(["status", "--porcelain", "-uall", "-z"], repoRoot);
   const tokens = statusOut.split("\0");
+
   for (let i = 0; i < tokens.length; i++) {
     const entry = tokens[i];
     if (!entry) continue;
@@ -147,22 +217,13 @@ function getChangedArticleFilesFromGit() {
     }
   }
 
-  // 2. Also include `git diff` (unstaged) and `git diff --cached` (staged) for Added/Copied/Modified/Renamed
-  for (const diffArgs of [
-    ["diff", "--name-only", "-z", "--diff-filter=ACMR"],
-    ["diff", "--cached", "--name-only", "-z", "--diff-filter=ACMR"],
-  ]) {
-    try {
-      const diffOut = runGit(diffArgs, repoRoot);
-      for (const relPath of diffOut.split("\0")) {
-        if (relPath) candidateRelPaths.add(relPath);
-      }
-    } catch {
-      // Ignore if HEAD is unborn or diff cannot run; git status already captured staged/untracked files
-    }
-  }
+  return candidateRelPaths;
+}
 
+function filterExistingArticlePaths(candidateRelPaths, repoRoot) {
+  const articlesRoot = path.join(repoRoot, "content", "articles");
   const resolvedFiles = [];
+
   for (const relPath of candidateRelPaths) {
     const absPath = path.resolve(repoRoot, relPath);
     if (!isArticlePath(absPath, articlesRoot)) continue;
@@ -177,6 +238,41 @@ function getChangedArticleFilesFromGit() {
   }
 
   return resolvedFiles.sort();
+}
+
+function getChangedArticleFilesFromGit(repoRoot, compareBase = null) {
+  if (!repoRoot) {
+    throw new Error("Unable to inspect git status/diff: not inside a Git repository.");
+  }
+
+  const candidateRelPaths = collectUntrackedAndPorcelainPaths(repoRoot);
+
+  if (compareBase) {
+    try {
+      const diffOut = runGit(["diff", "--name-only", "-z", "--diff-filter=ACMR", compareBase], repoRoot);
+      for (const relPath of diffOut.split("\0")) {
+        if (relPath) candidateRelPaths.add(relPath);
+      }
+    } catch (err) {
+      throw new Error(`Unable to diff against git base "${compareBase}": ${err.message}`);
+    }
+  } else {
+    for (const diffArgs of [
+      ["diff", "--name-only", "-z", "--diff-filter=ACMR"],
+      ["diff", "--cached", "--name-only", "-z", "--diff-filter=ACMR"],
+    ]) {
+      try {
+        const diffOut = runGit(diffArgs, repoRoot);
+        for (const relPath of diffOut.split("\0")) {
+          if (relPath) candidateRelPaths.add(relPath);
+        }
+      } catch {
+        // Ignore if HEAD is unborn or diff cannot run; git status already captured staged/untracked files
+      }
+    }
+  }
+
+  return filterExistingArticlePaths(candidateRelPaths, repoRoot);
 }
 
 function resolveExplicitFiles(rawArgs) {
@@ -220,35 +316,55 @@ function resolveExplicitFiles(rawArgs) {
   return { resolved, missingErrors };
 }
 
-function stripNonCitationSyntax(markdown) {
-  return (
-    markdown
-      // Remove fenced code blocks (``` or ~~~)
-      .replace(/^[ \t]{0,3}(`{3,}|~{3,})[^\n]*\n[\s\S]*?^[ \t]{0,3}\1[ \t]*$/gm, "")
-      // Remove HTML comments
-      .replace(/<!--[\s\S]*?-->/g, "")
-      // Remove inline code spans (supporting multi-backtick spans)
-      .replace(/(`+)([\s\S]*?)\1/g, "")
-      // Remove line-start markdown reference-style link definitions: [1]: https://...
-      .replace(/^[ \t]{0,3}\[\d+\]:[ \t]*\S+.*$/gm, "")
-  );
+function tryReadFileFromGit(repoRoot, gitRef, absPath) {
+  if (!repoRoot || !gitRef) return null;
+  const relPath = path.relative(repoRoot, absPath).split(path.sep).join("/");
+  if (!relPath || relPath.startsWith("..") || path.isAbsolute(relPath)) {
+    return null;
+  }
+  try {
+    return runGit(["show", `${gitRef}:${relPath}`], repoRoot);
+  } catch {
+    return null;
+  }
 }
 
-function extractInlineCitations(markdown) {
-  const cleaned = stripNonCitationSyntax(markdown);
-  // Match [[Wikilinks]] first so numeric wikilinks like [[1984]] are not treated as citations
-  const regex = /\[\[([^[\]|]+?)(?:\|[^[\]]+?)?\]\]|(?<!\!)\[(\d+)\](?!\()/g;
-  const citations = [];
-  let match;
+function getBaselineRedLinkSlugs(absPath, currentRaw, repoRoot, compareBase, existingSlugs, existingTitles) {
+  if (!repoRoot) return new Set();
 
-  while ((match = regex.exec(cleaned)) !== null) {
-    if (match[1] !== undefined) continue;
-    if (match[2] !== undefined) {
-      citations.push(Number.parseInt(match[2], 10));
+  let baselineRaw = null;
+  if (compareBase) {
+    baselineRaw = tryReadFileFromGit(repoRoot, compareBase, absPath);
+  } else {
+    const headRaw = tryReadFileFromGit(repoRoot, "HEAD", absPath);
+    // For modified tracked files, diff red links against HEAD so pre-existing legacy red links
+    // do not block unrelated edits. For new files (headRaw === null) or clean files explicitly
+    // passed on CLI (headRaw === currentRaw), evaluate all red links in the file standalone.
+    if (headRaw !== null && headRaw !== currentRaw) {
+      baselineRaw = headRaw;
     }
   }
 
-  return citations;
+  if (baselineRaw === null) {
+    return new Set();
+  }
+
+  try {
+    const parsedBase = matter(baselineRaw);
+    const baseRedLinks = extractUniqueRedLinks(
+      parsedBase.data,
+      parsedBase.content,
+      existingSlugs,
+      existingTitles
+    );
+    return new Set(baseRedLinks.keys());
+  } catch {
+    return new Set();
+  }
+}
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
 function formatErrorCause(err) {
@@ -269,7 +385,13 @@ function shouldSkipGetFallback(err) {
   return code === "ENOTFOUND" || code === "ECONNREFUSED" || code === "EAI_AGAIN";
 }
 
-async function checkSingleUrl(url, timeoutMs) {
+function isTransientFailure(result) {
+  if (result.ok) return false;
+  if (result.status && TRANSIENT_HTTP_STATUSES.has(result.status)) return true;
+  return typeof result.message === "string" && result.message.includes("ECONNRESET");
+}
+
+async function checkSingleUrlOnce(url, timeoutMs) {
   let headError = null;
 
   // 1. Try HEAD first for minimal bandwidth
@@ -280,6 +402,7 @@ async function checkSingleUrl(url, timeoutMs) {
       redirect: "follow",
       signal: AbortSignal.timeout(timeoutMs),
     });
+    await headRes.body?.cancel().catch(() => {});
 
     if (headRes.status >= 200 && headRes.status < 400) {
       return {
@@ -340,6 +463,15 @@ async function checkSingleUrl(url, timeoutMs) {
   }
 }
 
+async function checkSingleUrl(url, timeoutMs) {
+  const firstResult = await checkSingleUrlOnce(url, timeoutMs);
+  if (firstResult.ok || !isTransientFailure(firstResult)) {
+    return firstResult;
+  }
+  await sleep(RETRY_DELAY_MS);
+  return checkSingleUrlOnce(url, timeoutMs);
+}
+
 async function checkUrlsWithConcurrency(urls, timeoutMs, concurrency = MAX_CONCURRENCY) {
   const uniqueUrls = Array.from(new Set(urls));
   const results = new Map();
@@ -358,14 +490,16 @@ async function checkUrlsWithConcurrency(urls, timeoutMs, concurrency = MAX_CONCU
   return results;
 }
 
-function inspectArticleStructure(absPath) {
+function inspectArticleStructure(absPath, options) {
+  const { articleIndex, repoRoot, compareBase, maxRedLinks } = options;
   const displayPath = path.relative(process.cwd(), absPath) || absPath;
   const errors = [];
   const urlEntries = [];
 
+  let raw;
   let parsed;
   try {
-    const raw = fs.readFileSync(absPath, "utf8");
+    raw = fs.readFileSync(absPath, "utf8");
     parsed = matter(raw);
   } catch (err) {
     errors.push(`Failed to parse frontmatter/markdown: ${err.message}`);
@@ -375,6 +509,7 @@ function inspectArticleStructure(absPath) {
       urlEntries,
       referenceCount: 0,
       inlineCitationCount: 0,
+      newRedLinkCount: 0,
     };
   }
 
@@ -390,7 +525,7 @@ function inspectArticleStructure(absPath) {
     errors.push("Article has 0 references. Every article must cite verifiable sources.");
   }
 
-  // Validate each reference entry and mirror src/lib/articles.ts valid-source counting
+  // 1. Validate full frontmatter source metadata (title, url, publisher, date) for each reference
   const validIndices = new Set();
   let validRefCount = 0;
 
@@ -399,16 +534,27 @@ function inspectArticleStructure(absPath) {
     const entry = rawRefs[i];
 
     if (!entry || typeof entry !== "object" || Array.isArray(entry)) {
-      errors.push(`Reference [${num}] must be an object with title and url fields.`);
+      errors.push(`Reference [${num}] must be an object with title, url, publisher, and date fields.`);
       continue;
     }
 
     const title = typeof entry.title === "string" ? entry.title.trim() : "";
     if (!title) {
-      errors.push(`Reference [${num}] is missing a non-empty "title" (would be skipped in computed sourceCount).`);
+      errors.push(`Reference [${num}] is missing required frontmatter field "title".`);
     } else {
       validRefCount += 1;
       validIndices.add(num);
+    }
+
+    const publisher = typeof entry.publisher === "string" ? entry.publisher.trim() : "";
+    if (!publisher) {
+      errors.push(`Reference [${num}] is missing required frontmatter field "publisher".`);
+    }
+
+    if (!isValidReferenceDate(entry.date)) {
+      errors.push(
+        `Reference [${num}] is missing a valid frontmatter "date" (expected YYYY-MM-DD or date with 4-digit year).`
+      );
     }
 
     if (entry.index !== undefined || entry.number !== undefined) {
@@ -418,27 +564,29 @@ function inspectArticleStructure(absPath) {
       }
     }
 
-    if (entry.url !== undefined && entry.url !== null && entry.url !== "") {
-      if (typeof entry.url !== "string") {
-        errors.push(`Reference [${num}] has a non-string URL (${JSON.stringify(entry.url)}).`);
+    if (entry.url === undefined || entry.url === null || entry.url === "") {
+      errors.push(`Reference [${num}] is missing required frontmatter field "url".`);
+    } else if (typeof entry.url !== "string") {
+      errors.push(`Reference [${num}] has a non-string URL (${JSON.stringify(entry.url)}).`);
+    } else {
+      const trimmedUrl = entry.url.trim();
+      if (!trimmedUrl) {
+        errors.push(`Reference [${num}] is missing required frontmatter field "url".`);
       } else {
-        const trimmedUrl = entry.url.trim();
-        if (trimmedUrl) {
-          let parsedUrl = null;
-          try {
-            parsedUrl = new URL(trimmedUrl);
-          } catch {
-            errors.push(`Reference [${num}] has a malformed URL: "${trimmedUrl}".`);
-          }
+        let parsedUrl = null;
+        try {
+          parsedUrl = new URL(trimmedUrl);
+        } catch {
+          errors.push(`Reference [${num}] has a malformed URL: "${trimmedUrl}".`);
+        }
 
-          if (parsedUrl) {
-            if (parsedUrl.protocol !== "http:" && parsedUrl.protocol !== "https:") {
-              errors.push(
-                `Reference [${num}] has an unsupported URL protocol "${parsedUrl.protocol}": ${trimmedUrl}`
-              );
-            } else {
-              urlEntries.push({ num, title: title || "Untitled", url: trimmedUrl });
-            }
+        if (parsedUrl) {
+          if (parsedUrl.protocol !== "http:" && parsedUrl.protocol !== "https:") {
+            errors.push(
+              `Reference [${num}] has an unsupported URL protocol "${parsedUrl.protocol}": ${trimmedUrl}`
+            );
+          } else {
+            urlEntries.push({ num, title: title || "Untitled", url: trimmedUrl });
           }
         }
       }
@@ -447,11 +595,11 @@ function inspectArticleStructure(absPath) {
 
   if (Array.isArray(data.references) && validRefCount !== rawRefs.length) {
     errors.push(
-      `Frontmatter source count mismatch: ${rawRefs.length} entries listed in "references", but only ${validRefCount} valid entries.`
+      `Frontmatter source count mismatch: ${rawRefs.length} entries listed in "references", but only ${validRefCount} have a valid title.`
     );
   }
 
-  // Extract inline citations [n] and check bidirectional mapping
+  // 2. Extract inline citations [n] and check bidirectional numbering match
   const inlineCitations = extractInlineCitations(content);
   const citedSet = new Set(inlineCitations);
 
@@ -473,6 +621,14 @@ function inspectArticleStructure(absPath) {
           ? rawRefs[i - 1].title.trim()
           : "Untitled";
       errors.push(`Reference [${i}] ("${refTitle}") is never cited inline.`);
+    }
+  }
+
+  const firstH2Index = content.search(/^##\s+/m);
+  if (firstH2Index >= 0) {
+    const bodyCitations = extractInlineCitations(content.slice(firstH2Index));
+    if (bodyCitations.length === 0) {
+      errors.push("Article body sections contain no inline citations.");
     }
   }
 
@@ -513,17 +669,50 @@ function inspectArticleStructure(absPath) {
     }
   }
 
+  // 3. Enforce max new red links per article (default: 3)
+  const fileExistingSlugs = new Set(articleIndex.existingSlugs);
+  const fileExistingTitles = new Set(articleIndex.existingTitles);
+  const selfIdentity = deriveArticleIdentity(path.basename(absPath), data);
+  if (selfIdentity.slug) fileExistingSlugs.add(selfIdentity.slug);
+  const selfTitleSlug = slugify(selfIdentity.title);
+  if (selfTitleSlug) fileExistingSlugs.add(selfTitleSlug);
+  if (selfIdentity.title) fileExistingTitles.add(selfIdentity.title.toLowerCase());
+
+  const currentRedLinks = extractUniqueRedLinks(data, content, fileExistingSlugs, fileExistingTitles);
+  const baselineRedLinkSlugs = getBaselineRedLinkSlugs(
+    absPath,
+    raw,
+    repoRoot,
+    compareBase,
+    fileExistingSlugs,
+    fileExistingTitles
+  );
+
+  const newRedLinks = Array.from(currentRedLinks.entries()).filter(
+    ([targetSlug]) => !baselineRedLinkSlugs.has(targetSlug)
+  );
+
+  if (newRedLinks.length > maxRedLinks) {
+    const formattedList = newRedLinks.map(([slug, title]) => `${title} (${slug})`).join(", ");
+    errors.push(
+      `Too many new red links: found ${newRedLinks.length} (max ${maxRedLinks} allowed): ${formattedList}.`
+    );
+  }
+
   return {
     displayPath,
     errors,
     urlEntries,
     referenceCount: rawRefs.length,
     inlineCitationCount: inlineCitations.length,
+    newRedLinkCount: newRedLinks.length,
   };
 }
 
 async function main() {
-  const { files: cliFiles, timeoutMs } = parseCliArgs(process.argv);
+  const { files: cliFiles, baseRef, timeoutMs, maxRedLinks } = parseCliArgs(process.argv);
+  const repoRoot = tryGetRepoRoot();
+  const compareBase = resolveCompareBase(repoRoot, baseRef);
 
   let targetFiles = [];
   let fatalErrors = [];
@@ -534,14 +723,15 @@ async function main() {
     fatalErrors = missingErrors;
   } else {
     try {
-      targetFiles = getChangedArticleFilesFromGit();
+      targetFiles = getChangedArticleFilesFromGit(repoRoot, compareBase);
     } catch (err) {
       console.error(`✗ ERROR: ${err.message}`);
       process.exit(1);
     }
 
     if (targetFiles.length === 0) {
-      console.log("No added or modified article files found in git status/diff. Nothing to check.");
+      const scope = baseRef ? `relative to "${baseRef}"` : "in git status/diff";
+      console.log(`No added or modified article files found ${scope}. Nothing to check.`);
       process.exit(0);
     }
   }
@@ -550,9 +740,17 @@ async function main() {
     console.error(`✗ ERROR: ${err}`);
   }
 
-  const fileReports = targetFiles.map((absPath) => inspectArticleStructure(absPath));
+  const articleIndex = loadArticleIndex(ARTICLES_DIR);
+  const fileReports = targetFiles.map((absPath) =>
+    inspectArticleStructure(absPath, {
+      articleIndex,
+      repoRoot,
+      compareBase,
+      maxRedLinks,
+    })
+  );
 
-  // Gather all valid external citation URLs across target files and check them concurrently
+  // 4. Gather all valid external citation URLs across target files and verify live HTTP 2xx/3xx
   const allUrls = fileReports.flatMap((report) => report.urlEntries.map((entry) => entry.url));
   const urlResults = await checkUrlsWithConcurrency(allUrls, timeoutMs);
 
@@ -581,7 +779,7 @@ async function main() {
     if (report.errors.length === 0) {
       passedFiles += 1;
       console.log(
-        `✓ ${report.displayPath} — ${report.referenceCount} sources, ${report.inlineCitationCount} inline citations, ${urlsPassed}/${report.urlEntries.length} URLs OK`
+        `✓ ${report.displayPath} — ${report.referenceCount} sources, ${report.inlineCitationCount} inline citations, ${report.newRedLinkCount}/${maxRedLinks} new red links, ${urlsPassed}/${report.urlEntries.length} URLs OK`
       );
     } else {
       failedFiles += 1;

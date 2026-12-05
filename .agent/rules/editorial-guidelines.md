@@ -1,0 +1,80 @@
+---
+trigger: always_on
+description: "Always-on OpenSynth editorial policy, sourcing standards, wikilink rules, taxonomy requirements, and pre-commit validation gates whenever creating or editing files in content/articles/."
+---
+
+# OpenSynth Editorial Guidelines (Always On)
+
+This rule **ALWAYS applies** whenever creating, drafting, updating, or reviewing encyclopedia articles in `content/articles/` (excluding `_template.md`). You must follow these rules automatically in every manual edit, chat session, and automation without waiting to be asked.
+
+## Authoritative Policy Sources
+
+Treat these repository files as the authoritative source of truth and consult them whenever needed:
+
+- **Full Editorial Guidelines (`/guidelines`):** `src/app/guidelines/page.tsx`
+- **Canonical 2-Level Category Taxonomy:** `src/config/taxonomy.ts`
+- **Article Frontmatter & Structure Template:** `content/articles/_template.md`
+
+---
+
+## 1. Core Principles
+
+- **Neutral Point of View (NPOV):** Describe subjects fairly, proportionately, and without bias. Summarize notable perspectives neutrally rather than arguing a personal thesis.
+- **Verifiability:** Every factual claim, date, figure, mechanism, attribution, and quotation must be verifiable from published sources listed in `references`.
+- **No Original Research:** Synthesize documented public knowledge only. Never fabricate facts, statistics, quotes, URLs, or reference metadata.
+- **Low Notability Threshold:** The solo editor decides what is worth documenting—any topic qualifies regardless of Wikipedia-style notability debates. Topic freedom never relaxes writing, neutrality, or sourcing standards.
+- **Transparent AI Provenance (`AI-Drafted` Status):** Set `verificationStatus: "AI-Drafted"` on all AI-written or AI-drafted articles. **NEVER** set `Human-Verified` (such as `"AI-Drafted · Human-Verified"`) without explicit human review and verification.
+
+---
+
+## 2. Citations & Sources
+
+- **Inline Numbered Body Citations:** Place inline numbered citations immediately after punctuation in body sections (`sentence.[1]` or `sentence.[1][2]`). Never leave factual body sections unsourced.
+- **Citation-Free Lead (`MOS:LEADCITE`):** Keep the opening lead to **1–3 concise paragraphs** summarizing the article without inline citations, provided every claim in the lead is restated and cited in the body sections below.
+  - *Exceptions:* Include inline citations directly in the lead for verbatim quotations or extraordinary/controversial claims requiring immediate attribution.
+- **Live-Verified Reliable Sources:** Prefer primary sources, peer-reviewed papers, official specifications/announcements, and established journalism. Every URL must be live-verified to return HTTP 2xx/3xx.
+- **Full Frontmatter Reference Metadata:** Every entry in frontmatter `references` MUST include all four fields:
+  - `title` (non-empty source title)
+  - `url` (valid live `http://` or `https://` URL)
+  - `publisher` (publication, journal, or institution)
+  - `date` (publication date, e.g., `YYYY-MM-DD`)
+- **Strict Numbering Match:** Inline citation numbers `[1]..[N]` and frontmatter `references` must match 1-to-1 with no missing, out-of-range, or uncited entries.
+- **No Raw External URLs in Body Text:** Never place bare `http(s)://...` URLs or external Markdown hyperlinks (`[text](https://...)`) in article prose. All external links belong in frontmatter `references` via inline `[N]` citations.
+
+---
+
+## 3. Wikilinks & Topic Hygiene
+
+- **First Meaningful Mention Only (`MOS:OVERLINK`):** Use `[[Article Title]]` or `[[Article Title|display text]]` to link significant concepts, people, works, and technical terms on their **first relevant mention only**. Do not repeat the same wikilink throughout the prose, and do not link everyday words or bare calendar years.
+- **Check for Duplicates First:** Before creating any new article, check existing files in `content/articles/` (both slugs and titles) to avoid duplicates. Use `npm run next-topics -- <N>` to view the existing article count and top-referenced red-link backlog.
+- **Cap New Red Links at 3 per Article:** Link freely to existing published articles (blue links), but introduce **at most 3 new red links** (unique internal links to unwritten articles) per new article or per edit to an existing article.
+
+---
+
+## 4. Structure, Tone & Metadata
+
+- **Opening Definition:** Begin with a direct sentence defining the subject and **bolding its canonical title** (and common alternate names) on first mention (e.g., `**Topic Name** is ...` or `***Work Title*** is ...`).
+- **Clean Section Hierarchy:** Use `##` (H2) for major sections and `###` (H3) for subsections. Do not use `#` (H1) in Markdown body, skip heading levels, or write fragmented single-sentence sections.
+- **Encyclopedic Prose & Neutral Tone:** Write in plain, dispassionate third-person voice. Avoid first/second person ("I", "we", "you"), promotional puffery ("revolutionary masterpiece"), and weasel words ("many critics say"). Replace vague claims with concrete cited facts or specifically attributed commentary, and keep date formats, spelling, and units consistent.
+- **Body-Verified Infobox Facts:** Every fact listed in frontmatter `infobox` must reflect details verified and cited in the article body. Prefer canonical visuals (official cover art, real diagrams, historical photos) paired with factual `imageAlt` and `caption` fields.
+- **Valid 2-Level Taxonomy:** Assign every article:
+  - Exactly **1 primary domain** (`category`) from `src/config/taxonomy.ts`
+  - Exactly **1 matching subcategory** (`subcategory`) listed under that domain in `src/config/taxonomy.ts`
+  - **3–6 cross-cutting `tags`**
+  - Valid `title`, `slug` (matching filename), `summary`, `lastUpdated` (`YYYY-MM-DD`), and `verificationStatus`.
+
+---
+
+## 5. Mandatory Pre-Commit Validation Gate
+
+Before committing, pushing, or finishing any creation or edit under `content/articles/`, you **MUST** run both validation scripts and confirm **zero errors**:
+
+```bash
+npm run check:content
+npm run check:citations
+```
+
+- `npm run check:content` validates frontmatter completeness, duplicate slugs/titles, canonical taxonomy + tags, reference metadata, citation-to-reference mapping, raw external URL prohibition, heading hierarchy, and wikilink balance across all articles.
+- `npm run check:citations` validates changed/new article files for bidirectional citation numbering match, full frontmatter source metadata (`title`, `url`, `publisher`, `date`), max 3 new red links, and live HTTP 2xx/3xx reachability for every reference URL.
+
+Do **not** commit or consider an article complete until both commands pass with exit code `0` and zero errors.

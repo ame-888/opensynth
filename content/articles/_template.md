@@ -1,8 +1,9 @@
 ---
 # Copy this file into /content/articles/<your-slug>.md (without a leading underscore).
 # Any file whose name starts with "_" is ignored during builds.
-# Follow /guidelines before publishing, and run `npm run check:content` to verify.
+# Follow /guidelines before publishing, and run `npm run check:content` and `npm run check:citations` to verify.
 # Remember: the solo editor decides what is notable—any topic may be included.
+# Cap new red links (wikilinks to unwritten articles) at 3 per article.
 
 title: "Article Title"
 slug: "article-slug" # URL becomes /article/article-slug (defaults to filename if omitted)
@@ -24,7 +25,7 @@ tags:
   - "Subtopic"
   - "Cross-Cutting Theme"
 lastUpdated: "2026-12-04" # YYYY-MM-DD
-verificationStatus: "AI-Drafted · Human-Verified" # or "AI-Drafted · Editor-Reviewed" / "AI-Synthesized · Living Draft"
+verificationStatus: "AI-Drafted" # Use "AI-Drafted" for AI-written drafts; never set "Human-Verified" without human review (e.g. "AI-Drafted · Editor-Reviewed" or "AI-Drafted · Human-Verified")
 featured: false
 
 # Flexible Infobox:

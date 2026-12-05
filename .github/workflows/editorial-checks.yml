@@ -1,0 +1,71 @@
+name: Editorial & Citation Checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: editorial-checks-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  editorial-checks:
+    name: Content & Citation Validation
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run content validation (all articles)
+        run: npm run check:content
+
+      - name: Run citation & red-link validation (modified/added articles)
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PUSH_BEFORE_SHA: ${{ github.event.before }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+
+          EMPTY_TREE="4b825dc642cb6eb9a060e54bf8d69288fbee4904"
+          ZERO_SHA="0000000000000000000000000000000000000000"
+          BASE_REF=""
+
+          if [ "$EVENT_NAME" = "pull_request" ] && [ -n "$PR_BASE_SHA" ]; then
+            BASE_REF="$PR_BASE_SHA"
+          elif [ -n "$PUSH_BEFORE_SHA" ] && [ "$PUSH_BEFORE_SHA" != "$ZERO_SHA" ] && git cat-file -e "${PUSH_BEFORE_SHA}^{commit}" 2>/dev/null; then
+            BASE_REF="$PUSH_BEFORE_SHA"
+          elif [ -n "$DEFAULT_BRANCH" ] && git rev-parse --verify "origin/${DEFAULT_BRANCH}" >/dev/null 2>&1; then
+            DEFAULT_SHA="$(git rev-parse "origin/${DEFAULT_BRANCH}")"
+            HEAD_SHA="$(git rev-parse HEAD)"
+            if [ "$DEFAULT_SHA" != "$HEAD_SHA" ]; then
+              BASE_REF="origin/${DEFAULT_BRANCH}"
+            elif git rev-parse --verify HEAD~1 >/dev/null 2>&1; then
+              BASE_REF="HEAD~1"
+            else
+              BASE_REF="$EMPTY_TREE"
+            fi
+          elif git rev-parse --verify HEAD~1 >/dev/null 2>&1; then
+            BASE_REF="HEAD~1"
+          else
+            BASE_REF="$EMPTY_TREE"
+          fi
+
+          echo "Checking modified/added articles against base: $BASE_REF"
+          npm run check:citations -- --base "$BASE_REF"

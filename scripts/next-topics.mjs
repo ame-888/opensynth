@@ -1,38 +1,21 @@
 #!/usr/bin/env node
 /**
  * Scans content/articles/*.md(x) to identify the most-referenced "red links"
- * (internal links pointing to encyclopedia pages that do not exist yet).
+ * (internal links pointing to encyclopedia pages that do not exist yet),
+ * along with the current existing article count.
  *
  * Usage:
  *   npm run next-topics           # prints top 5 red links (default)
  *   npm run next-topics -- 10     # prints top 10 red links
  */
 
-import fs from "node:fs";
-import path from "node:path";
-import matter from "gray-matter";
+import {
+  ARTICLES_DIR,
+  extractAllInternalLinks,
+  loadArticleIndex,
+} from "./lib/article-utils.mjs";
 
-const ARTICLES_DIR = path.join(process.cwd(), "content", "articles");
 const DEFAULT_LIMIT = 5;
-
-const RESERVED_INFOBOX_KEYS = new Set([
-  "title",
-  "subtitle",
-  "image",
-  "imageAlt",
-  "caption",
-  "fields",
-  "facts",
-]);
-
-function slugify(input) {
-  return String(input)
-    .toLowerCase()
-    .trim()
-    .replace(/&/g, " and ")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "");
-}
 
 function printUsage() {
   console.log("Usage: npm run next-topics -- [N]");
@@ -67,178 +50,6 @@ function parseLimitArg(argv) {
   return limit;
 }
 
-function collectArticleFiles(dir, prefix = "") {
-  if (!fs.existsSync(dir)) return [];
-
-  const entries = fs.readdirSync(dir, { withFileTypes: true });
-  const files = [];
-
-  for (const entry of entries) {
-    if (entry.name.startsWith("_") || entry.name.startsWith(".")) continue;
-    const relPath = prefix ? path.join(prefix, entry.name) : entry.name;
-    const fullPath = path.join(dir, entry.name);
-
-    if (entry.isDirectory()) {
-      files.push(...collectArticleFiles(fullPath, relPath));
-    } else if (entry.isFile() && /\.(md|mdx)$/i.test(entry.name)) {
-      files.push({ relPath, fullPath });
-    }
-  }
-
-  return files.sort((a, b) => a.relPath.localeCompare(b.relPath));
-}
-
-function stripCodeAndComments(markdown) {
-  return (
-    markdown
-      // Remove fenced code blocks (``` or ~~~)
-      .replace(/^[ \t]{0,3}(`{3,}|~{3,})[^\n]*\n[\s\S]*?^[ \t]{0,3}\1[ \t]*$/gm, "")
-      // Remove HTML comments
-      .replace(/<!--[\s\S]*?-->/g, "")
-      // Remove inline code spans (supporting multi-backtick spans)
-      .replace(/(`+)([\s\S]*?)\1/g, "")
-  );
-}
-
-function normalizeStringArray(value) {
-  if (Array.isArray(value)) {
-    return value.map((item) => String(item).trim()).filter(Boolean);
-  }
-  if (typeof value === "string" && value.trim()) {
-    return [value.trim()];
-  }
-  if (typeof value === "number" || typeof value === "boolean") {
-    return [String(value)];
-  }
-  return [];
-}
-
-function extractInfoboxValues(rawInfobox) {
-  if (!rawInfobox || typeof rawInfobox !== "object" || Array.isArray(rawInfobox)) {
-    return [];
-  }
-
-  const values = [];
-  const explicitFields = rawInfobox.fields ?? rawInfobox.facts;
-
-  if (Array.isArray(explicitFields)) {
-    for (const entry of explicitFields) {
-      if (entry && typeof entry === "object") {
-        values.push(...normalizeStringArray(entry.value ?? entry.values));
-      }
-    }
-  } else if (explicitFields && typeof explicitFields === "object") {
-    for (const value of Object.values(explicitFields)) {
-      values.push(...normalizeStringArray(value));
-    }
-  }
-
-  for (const [key, value] of Object.entries(rawInfobox)) {
-    if (RESERVED_INFOBOX_KEYS.has(key)) continue;
-    values.push(...normalizeStringArray(value));
-  }
-
-  return values;
-}
-
-function extractWikilinks(text) {
-  const results = [];
-  const regex = /\[\[([^[\]|]+?)(?:\|[^[\]]+?)?\]\]/g;
-  let match;
-
-  while ((match = regex.exec(text)) !== null) {
-    // Strip optional section fragment (e.g. [[Topic#Section]])
-    const targetTitle = match[1].split("#")[0].trim();
-    const targetSlug = slugify(targetTitle);
-    if (!targetTitle || !targetSlug) continue;
-    results.push({ targetTitle, targetSlug });
-  }
-
-  return results;
-}
-
-function parseInternalHref(rawHref, fallbackLabel = "") {
-  const href = rawHref.trim();
-  if (!href || href.startsWith("#")) return null;
-  if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href)) return null;
-
-  try {
-    const parsed = new URL(href, "https://opensynth.local");
-    const pathname = decodeURIComponent(parsed.pathname);
-
-    // /missing?topic=<Topic>
-    if (pathname === "/missing") {
-      const topic = parsed.searchParams.get("topic")?.trim();
-      if (!topic) return null;
-      const targetSlug = slugify(topic);
-      return targetSlug ? { targetTitle: topic, targetSlug } : null;
-    }
-
-    // /article/<slug> or /articles/<slug>
-    const articleMatch = /^\/articles?\/([^/]+)\/?$/i.exec(pathname);
-    if (articleMatch) {
-      const rawSlug = articleMatch[1].replace(/\.(md|mdx)$/i, "");
-      const targetSlug = slugify(rawSlug);
-      if (!targetSlug) return null;
-      const cleanLabel = fallbackLabel.trim();
-      return {
-        targetTitle: cleanLabel || rawSlug,
-        targetSlug,
-      };
-    }
-
-    // Relative markdown/MDX file link (e.g. ./some-topic.md or some-topic.mdx)
-    if (!href.startsWith("/") && /\.(md|mdx)$/i.test(pathname)) {
-      const base = path.basename(pathname).replace(/\.(md|mdx)$/i, "");
-      if (base.startsWith("_") || base.startsWith(".")) return null;
-      const targetSlug = slugify(base);
-      if (!targetSlug) return null;
-      const cleanLabel = fallbackLabel.trim();
-      return {
-        targetTitle: cleanLabel || base,
-        targetSlug,
-      };
-    }
-  } catch {
-    return null;
-  }
-
-  return null;
-}
-
-function extractInternalLinksFromBody(markdown) {
-  const stripped = stripCodeAndComments(markdown);
-  const links = [];
-
-  // 1. [[Wikilink]] and [[Wikilink|Display]]
-  links.push(...extractWikilinks(stripped));
-
-  // 2. Standard Markdown internal links [label](href), ignoring images ![alt](src)
-  const mdLinkRegex = /(?<!\!)\[([^\]]*)\]\(([^)\s]+)(?:\s+["'][^"']*["'])?\)/g;
-  let match;
-  while ((match = mdLinkRegex.exec(stripped)) !== null) {
-    const label = match[1];
-    const href = match[2];
-    const parsed = parseInternalHref(href, label);
-    if (parsed) {
-      links.push(parsed);
-    }
-  }
-
-  // 3. MDX / HTML <a href="..."> or <Link href="...">
-  const jsxLinkRegex = /<(?:a|Link)\b[^>]*\bhref=["']([^"']+)["'][^>]*>([\s\S]*?)<\/(?:a|Link)>/g;
-  while ((match = jsxLinkRegex.exec(stripped)) !== null) {
-    const href = match[1];
-    const label = match[2].replace(/<[^>]+>/g, "").trim();
-    const parsed = parseInternalHref(href, label);
-    if (parsed) {
-      links.push(parsed);
-    }
-  }
-
-  return links;
-}
-
 function pickCanonicalTitle(titleCounts, slug) {
   const entries = Array.from(titleCounts.entries());
   entries.sort(([titleA, countA], [titleB, countB]) => {
@@ -261,48 +72,16 @@ function pickCanonicalTitle(titleCounts, slug) {
 
 function main() {
   const limit = parseLimitArg(process.argv);
-  const articleFiles = collectArticleFiles(ARTICLES_DIR);
-
-  const existingSlugs = new Set();
-  const existingTitles = new Set();
-  const parsedArticles = [];
-
-  for (const { relPath, fullPath } of articleFiles) {
-    const rawSource = fs.readFileSync(fullPath, "utf8");
-    const { data, content } = matter(rawSource);
-
-    const fallbackSlug = path.basename(relPath).replace(/\.(md|mdx)$/i, "");
-    const slug =
-      typeof data.slug === "string" && data.slug.trim()
-        ? slugify(data.slug)
-        : slugify(fallbackSlug);
-    const title =
-      typeof data.title === "string" && data.title.trim() ? data.title.trim() : fallbackSlug;
-
-    if (slug) existingSlugs.add(slug);
-    const titleSlug = slugify(title);
-    if (titleSlug) existingSlugs.add(titleSlug);
-    if (title) existingTitles.add(title.toLowerCase());
-
-    parsedArticles.push({
-      relPath,
-      slug,
-      title,
-      data,
-      content,
-    });
-  }
+  const { articles: parsedArticles, existingSlugs, existingTitles } = loadArticleIndex(ARTICLES_DIR);
 
   /** @type {Map<string, { slug: string, count: number, articles: Set<string>, titleCounts: Map<string, number> }>} */
   const redLinks = new Map();
   let totalRedLinkRefs = 0;
 
   for (const article of parsedArticles) {
-    const bodyLinks = extractInternalLinksFromBody(article.content);
-    const infoboxValues = extractInfoboxValues(article.data.infobox);
-    const infoboxLinks = infoboxValues.flatMap(extractWikilinks);
+    const links = extractAllInternalLinks(article.data, article.content);
 
-    for (const { targetTitle, targetSlug } of [...infoboxLinks, ...bodyLinks]) {
+    for (const { targetTitle, targetSlug } of links) {
       if (existingSlugs.has(targetSlug) || existingTitles.has(targetTitle.toLowerCase())) {
         continue;
       }
@@ -333,8 +112,8 @@ function main() {
       articles: Array.from(entry.articles).sort(),
     }))
     .sort((a, b) => {
-      if (b.count !== a.count) return b.count - a.count;
       if (b.articles.length !== a.articles.length) return b.articles.length - a.articles.length;
+      if (b.count !== a.count) return b.count - a.count;
       return a.title.localeCompare(b.title);
     });
 
