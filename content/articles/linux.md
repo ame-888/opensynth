@@ -62,7 +62,7 @@ references:
 
 **Linux** is a family of open-source, Unix-like operating systems built around the Linux kernel, first developed in 1991 by Finnish computer science student [[Linus Torvalds]]. Originally created as a personal hobby project for Intel 386 personal computers, the kernel was combined with system utilities and compilers from the [[GNU]] Project to form a complete, freely redistributable operating system.
 
-Distributed in numerous tailored packages known as distributions, Linux has become foundational infrastructure across modern computing. It powers the vast majority of public cloud workloads, web servers, and internet infrastructure, every supercomputer on the TOP500 ranking, and billions of mobile and embedded devices through derivatives such as Android.
+Linux is distributed in packages that combine the kernel with system software and applications. These distributions are used in cloud computing, web servers, supercomputers, and embedded devices. Android also uses the Linux kernel.
 
 ## Origins
 

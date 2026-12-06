@@ -95,9 +95,9 @@ references:
     publisher: "TechCrunch"
 ---
 
-**America Online** (**AOL**) is an American web portal, email provider, and former [[Dial-up Internet access|dial-up]] internet service provider founded in 1985 as Quantum Computer Services following the 1983 launch of Control Video Corporation. Adopting the America Online brand across its personal computer software in 1989 and corporate identity in 1991, it introduced millions of mainstream households to consumer networking, [[Usenet]] newsgroups, and the [[World Wide Web]].
+**America Online** (**AOL**) is an American web portal, email provider, and former [[Dial-up Internet access|dial-up]] internet service provider founded in 1985 as Quantum Computer Services following the 1983 launch of Control Video Corporation. Adopting the America Online brand across its personal computer software in 1989 and corporate identity in 1991, it introduced millions of households to consumer networking, [[Usenet]] newsgroups, and the [[World Wide Web]].
 
-Widely recognized for mass-mailed trial discs, Elwood Edwards's *"You've got mail"* audio greeting, AOL Instant Messenger (`AIM`), and the 1993 Usenet expansion associated with [[Eternal September]], the company grew past 21 million subscribers by early 2000. Following a turbulent 2001 merger with Time Warner and a 2009 spinoff, AOL passed through Verizon Communications (2015), Apollo Global Management (2021), and Milan-based Bending Spoons (2026), shortly after retiring its legacy dial-up service on September 30, 2025.
+AOL promoted its service by mailing trial discs. Subscribers heard Elwood Edwards's recorded greeting, "You've got mail," and the company later launched AOL Instant Messenger (AIM). Its expansion to Usenet is associated with [[Eternal September]]. By early 2000, AOL had more than 21 million subscribers. After a 2001 merger with Time Warner and a 2009 spinoff, AOL passed through Verizon Communications (2015), Apollo Global Management (2021), and Milan-based Bending Spoons (2026), shortly after retiring its legacy dial-up service on September 30, 2025.
 
 ## Origins
 
@@ -111,7 +111,7 @@ Rather than targeting technical specialists, AOL marketed internet connectivity 
 
 > "America Online didn't make the brand stand for high technology like CompuServe did. AOL was saying, 'Simple, simple, simple,' and 'Stupid, stupid, stupid'—and it worked." — Forrester Research analyst Bruce Kasrel, quoted by CNET[2]
 
-In late 1996, AOL shifted from metered plans ($9.95 per month for five hours) to a $19.95 flat-rate monthly unlimited subscription.[8][9] Demand surged so rapidly that widespread modem busy signals prompted regulatory pressure from New York officials and a $350 million network expansion commitment in January 1997.[9] In May 1997, the company launched AOL Instant Messenger (`AIM`), a free standalone desktop messenger featuring screen names, Buddy Lists, and custom away messages that later exceeded 61 million users before shutting down in December 2017.[8][15]
+In late 1996, AOL shifted from metered plans ($9.95 per month for five hours) to a $19.95 flat-rate monthly unlimited subscription.[8][9] Demand surged so rapidly that widespread modem busy signals prompted regulatory pressure from New York officials and a $350 million network expansion commitment in January 1997.[9] In May 1997, the company launched AOL Instant Messenger (AIM), a free standalone desktop messenger featuring screen names, Buddy Lists, and custom away messages that later exceeded 61 million users before shutting down in December 2017.[8][15]
 
 Flush with rising subscriber counts and dot-com equity, AOL moved to consolidate the sector and integrate Web publishing.[1][2] It announced plans to acquire CompuServe's online services in September 1997, agreed to purchase ICQ developer Mirabilis in June 1998, and acquired web browser pioneer Netscape Communications in a $4.2 billion deal announced in November 1998.[1][2] By December 1999, AOL membership passed 20 million, climbing above 21 million core subscribers (plus 2 million on CompuServe) by February 2000.[2][10]
 

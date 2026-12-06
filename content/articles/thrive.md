@@ -30,7 +30,7 @@ references:
     publisher: "Revolutionary Games"
 ---
 
-***Thrive*** is an evolution game developed by Revolutionary Games. Its stages include versions of microbial and multicellular life, with conditions such as oxygen and ultraviolet exposure represented in the simulation.
+***Thrive*** is an evolution game developed by Revolutionary Games. It simulates microbial and multicellular life under conditions that include varying oxygen levels and ultraviolet exposure.
 
 ## Life stages
 
@@ -38,4 +38,4 @@ The microbe and multicellular stages share some systems, including the environme
 
 ## Development
 
-The project uses Godot for its scenes and C# for its main game code. Simulation parameters are maintained separately, in data files and code constants. The development team described version 1.9.0 as the last release planned before the 2.0 milestone for the multicellular stage. That milestone was a development goal stated when the update was published.[1][2]
+The project uses Godot for its scenes and C# for its main game code. Simulation parameters are maintained separately, in data files and code constants. The development team described version 1.9.0 as the last release planned before the 2.0 milestone for the multicellular stage.[1][2]

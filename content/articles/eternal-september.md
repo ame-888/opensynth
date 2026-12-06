@@ -56,9 +56,9 @@ references:
     publisher: "Columbia Journalism Review (Justin Peters)"
 ---
 
-**Eternal September** (also referred to as **the September that never ended**) is a [[Usenet]] slang term describing the cultural transition that began in September 1993, when the commercial [[Dial-up Internet access|dial-up]] service [[America Online]] (AOL) opened direct Usenet [[Newsgroup|newsgroup]] access to its rapidly growing consumer subscriber base.
+**Eternal September** (also referred to as **the September that never ended**) is a [[Usenet]] slang term describing the influx of new participants in September 1993, when [[America Online]] (AOL) gave its [[Dial-up Internet access|dial-up]] subscribers access to Usenet [[Newsgroup|newsgroups]].
 
-Before 1993, Usenet's largely academic population absorbed a predictable seasonal wave of inexperienced new users each September as university students received campus accounts. Once commercial dial-up gateways introduced a continuous year-round influx of mainstream users, informal peer onboarding broke down, accelerating the shift toward formal [[Netiquette|netiquette]] rules, moderation, and web-based platforms.
+Before 1993, Usenet's largely academic population absorbed a predictable seasonal wave of inexperienced new users each September as university students received campus accounts. Once commercial dial-up gateways introduced a continuous year-round influx of mainstream users, participants had less time to introduce newcomers to established customs. The change drew attention to [[Netiquette|netiquette]] and moderation.
 
 ## Background
 

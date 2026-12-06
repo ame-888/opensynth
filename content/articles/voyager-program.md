@@ -56,9 +56,9 @@ references:
     publisher: "NASA History Office (Andrew J. Butrica)"
 ---
 
-The **Voyager program** is an American scientific spaceflight program operated by [[NASA]] and its [[Jet Propulsion Laboratory]] (JPL) that launched two robotic probes, Voyager 1 and Voyager 2, in the summer of 1977 to explore the outer Solar System. Designed initially to study Jupiter and Saturn over a four-year primary mission, the twin spacecraft took advantage of a rare planetary alignment to revolutionize planetary science, with Voyager 2 continuing onward to conduct the only close-up flybys of Uranus and Neptune to date.
+The **Voyager program** is an American scientific spaceflight program operated by [[NASA]] and its [[Jet Propulsion Laboratory]] (JPL) that launched two robotic probes, Voyager 1 and Voyager 2, in the summer of 1977 to explore the outer Solar System. Designed initially to study Jupiter and Saturn over a four-year primary mission, the twin spacecraft used a rare planetary alignment to visit Jupiter and Saturn. Voyager 2 continued to Uranus and Neptune and remains the only spacecraft to have flown past either planet.
 
-On January 1, 1990, NASA formally transitioned the surviving probes into the Voyager Interstellar Mission to measure the boundary of the Sun's magnetic influence. Both spacecraft subsequently crossed the heliopause into interstellar space—Voyager 1 in August 2012 and Voyager 2 in November 2018—making them the longest-operating and most distant human-made objects ever built.
+On January 1, 1990, NASA formally transitioned the surviving probes into the Voyager Interstellar Mission to measure the outer boundary of the solar wind. Both spacecraft subsequently crossed the heliopause into interstellar space—Voyager 1 in August 2012 and Voyager 2 in November 2018—and became the first spacecraft to make measurements in interstellar space.
 
 ## Origins
 

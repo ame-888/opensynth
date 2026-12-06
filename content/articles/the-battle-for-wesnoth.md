@@ -42,4 +42,4 @@ Wesnoth organizes its armies into factions whose units have different abilities 
 
 ## Scenario design
 
-A built-in map editor lets players place terrain and save maps to share with others. Community add-ons extend beyond individual maps to packages that change the set of factions, known in Wesnoth as eras, or that provide entire campaigns. Development continues on the built-in campaigns as well. The changelog leading into version 1.18.0 records additions to scenery and revisions to swamp terrain in *Heir to the Throne*, along with work on *Eastern Invasion* and *Under the Burning Suns*.[1][2]
+A built-in map editor lets players place terrain and save maps to share with others. Community add-ons include individual maps, entire campaigns, and alternative sets of factions called eras. The developers have also revised the built-in campaigns. The changelog leading into version 1.18.0 records additions to scenery and revisions to swamp terrain in *Heir to the Throne*, along with work on *Eastern Invasion* and *Under the Burning Suns*.[1][2]

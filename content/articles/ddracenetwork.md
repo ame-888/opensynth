@@ -38,8 +38,8 @@ references:
 
 ## Team racing
 
-The server tracks separate states for starting and finishing a course. Its team code records which members have crossed the start and finish, then uses that information to determine when the team has completed a run. Players can also record an individual finish under the rules for individual play. The server derives the elapsed time from the start time and the rate of its simulation.[2]
+The server tracks separate states for starting and finishing a course. Its team code records which members have crossed the start and finish, then uses that information to determine when the team has completed a run. Players can also record an individual finish under the rules for individual play. The server derives the elapsed time from the start time and the number of simulation updates per second.[2]
 
 ## Distribution
 
-The project describes DDNet as its own version of DDRace. It maintains game and server code in its public repository and distributes playable builds through its website and Steam. The versioned source lets map makers and players consult the rules used by a particular release, including the distinctions between individual and team runs.[1][2]
+The project describes DDNet as its own version of DDRace. It maintains game and server code in its public repository and distributes playable builds through its website and Steam.[1]

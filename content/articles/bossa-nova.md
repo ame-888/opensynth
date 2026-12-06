@@ -59,9 +59,9 @@ references:
     publisher: "The Recording Academy"
 ---
 
-**Bossa nova** (Portuguese for "new trend" or "new flair") is a style of Brazilian popular music that emerged in the beachfront neighborhoods of Rio de Janeiro in the late 1950s. Pioneered primarily by composer [[Antônio Carlos Jobim]], guitarist and singer [[João Gilberto]], and poet-lyricist Vinícius de Moraes, the genre distilled the syncopated pulse of urban [[Samba|samba]] through the sophisticated harmonic vocabulary of American cool jazz and a quiet, conversational vocal delivery.
+**Bossa nova** (Portuguese for "new trend" or "new flair") is a style of Brazilian popular music that emerged in Rio de Janeiro in the late 1950s. Pioneered primarily by composer [[Antônio Carlos Jobim]], guitarist and singer [[João Gilberto]], and poet-lyricist Vinícius de Moraes, the genre combined the syncopation of urban [[Samba|samba]] with harmonies associated with cool jazz and a quiet vocal style.
 
-Following the release of Gilberto's landmark recording *Chega de Saudade*, bossa nova rapidly transformed Brazilian songwriting before crossing into the international mainstream. A celebrated 1962 showcase at Carnegie Hall in New York and the 1964 album *Getz/Gilberto*—featuring the global hit "The Girl from Ipanema"—established bossa nova as an enduring standard within both jazz and popular music worldwide.
+João Gilberto's recording of *Chega de Saudade* helped establish the style in Brazil. A 1962 concert at Carnegie Hall in New York and the 1964 album *Getz/Gilberto*—featuring the global hit "The Girl from Ipanema"—helped introduce bossa nova to listeners outside Brazil.
 
 ## Origins
 

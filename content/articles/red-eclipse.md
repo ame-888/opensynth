@@ -34,7 +34,7 @@ references:
     publisher: "Red Eclipse project"
 ---
 
-***Red Eclipse*** is an open-source arena shooter whose movement includes wall running and dashes. Its built-in editor allows multiple players to work on a map together online.
+***Red Eclipse*** is an open-source arena shooter whose movement includes wall running and dashes. Players can edit maps together online using the built-in editor.
 
 ## Movement and maps
 

@@ -52,9 +52,9 @@ references:
     publisher: "The Unicode Consortium"
 ---
 
-The **International Phonetic Alphabet** (**IPA**) is a standardized alphabetic system of phonetic notation designed to represent the distinct speech sounds of any spoken human language in a consistent, unambiguous form. Maintained by the International Phonetic Association since the late nineteenth century, the alphabet is built primarily on the Latin script, supplemented by modified Latin letterforms, a small number of Greek letters, diacritics, and prosodic marks.
+The **International Phonetic Alphabet** (**IPA**) is a standardized alphabetic system of phonetic notation designed to represent speech sounds across languages in a consistent way. Maintained by the International Phonetic Association since the late nineteenth century, the alphabet is built primarily on the Latin script, supplemented by modified Latin letterforms, a small number of Greek letters, diacritics, and prosodic marks.
 
-Created to overcome the inconsistent spelling conventions of ordinary writing systems, the IPA assigns a dedicated symbol to each contrastive speech sound recognized across the world's languages. It is widely used by linguists, lexicographers, foreign-language teachers, singers, actors, and speech-language pathologists to transcribe pronunciation accurately across languages and dialects.
+Created to overcome the inconsistent spelling conventions of ordinary writing systems, the IPA uses letters and diacritics to distinguish speech sounds and mark features such as stress and length. It is widely used by linguists, lexicographers, foreign-language teachers, singers, actors, and speech-language pathologists to transcribe pronunciation accurately across languages and dialects.
 
 ## History
 

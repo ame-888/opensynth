@@ -1,7 +1,7 @@
 ---
 title: "Kaizo Mario World 2"
 slug: "kaizo-mario-world-2"
-summary: "The 2008 sequel to T. Takemoto's Super Mario World ROM hack Kaizo Mario World, known for escalating platforming complexity and introducing the iconic post-goal 'Kaizo Trap'."
+summary: "T. Takemoto's 2008 sequel to Kaizo Mario World, a Super Mario World modification featuring traps that can kill Mario even after he crosses the goal."
 category: "Culture & Media"
 subcategory: "Video Games"
 quality: "Chronicle"
@@ -50,7 +50,7 @@ references:
 
 ***Kaizo Mario World 2*** (also known in English-language videos as ***Asshole Mario 2***) is a 2008 [[ROM hacking|ROM hack]] of *[[Super Mario World]]* created by Japanese designer T. Takemoto as the direct sequel to *[[Kaizo Mario World]]* (2007). Like its predecessor, it was built for Takemoto's friend R. Kiba to play and documented as an edited video series on Japan's Niconico video-sharing platform before spreading internationally.
 
-Raising the technical precision and deceptiveness established by the original hack, *Kaizo Mario World 2* introduced or codified several enduring staples of Kaizo platforming—most notably the **Kaizo Trap**, a post-goal hazard capable of killing Mario after crossing the finish tape unless specific preconditions are met. It served as the bridge between the 2007 original and Takemoto's 2012 finale, *[[Kaizo Mario World 3]]*, and remains a staple challenge in the *Super Mario World* [[Speedrunning|speedrunning]] community.
+The sequel continues the original's use of precise jumps and hidden traps. It includes the Kaizo Trap, a hazard that can cause Mario to die after he crosses the goal tape. Takemoto followed it with *[[Kaizo Mario World 3]]* in 2012. Players have also completed the sequel in [[Speedrunning|speedruns]].
 
 ## Development
 

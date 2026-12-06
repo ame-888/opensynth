@@ -44,7 +44,7 @@ references:
 
 Players can run a transport network alone or with others. Vehicles follow orders that specify their work. These orders can include conditions, such as a test of the reliability of a vehicle. The simulation tracks details such as the cargo capacity of individual trains and the fuel of aircraft. These systems carry over into multiplayer, where clients must agree on the outcome of events such as train crashes.[1][2]
 
-## Compatibility
+## Game data and add-ons
 
 The project aims to preserve the behavior of *Transport Tycoon Deluxe* while extending it. Its documentation distinguishes the game code from base sets of graphics, sound, and music. Players can use free base sets, and the game also supports using the corresponding original assets. The built-in content service provides a separate way to acquire extras such as scenarios and NewGRF add-ons, which can change the assortment or behavior of objects used in a game.[1]
 

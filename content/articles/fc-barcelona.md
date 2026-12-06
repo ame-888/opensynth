@@ -66,9 +66,9 @@ references:
     publisher: "FC Barcelona"
 ---
 
-**FC Barcelona** (*Futbol Club Barcelona*, commonly referred to as **Barcelona** or **Barça**, and nicknamed the *Blaugrana* for its blue-and-garnet stripes) is a professional [[Association football|association football]] club based in Barcelona, Catalonia, Spain. Founded on November 29, 1899 by a group of Swiss, Catalan, English, German, and Aragonese footballers led by Joan Gamper, the club plays in [[La Liga]] and has been anchored at Camp Nou since 1957.
+**FC Barcelona** (*Futbol Club Barcelona*, commonly referred to as **Barcelona** or **Barça**, and nicknamed the *Blaugrana* for its blue-and-garnet stripes) is a professional [[Association football|association football]] club based in Barcelona, Catalonia, Spain. Founded on November 29, 1899 by a group of Swiss, Catalan, English, German, and Aragonese footballers led by Joan Gamper, the club plays in [[La Liga]] and first moved to Camp Nou in 1957.
 
-Barcelona is one of the most successful clubs in world football, having won 29 Spanish league championships, a national record 32 Copa del Rey trophies, and five European Cup / [[UEFA Champions League]] titles. In 2009, Barcelona became the first club in football history to win six official competitions in a single calendar year, and in 2015 it became the first European club to complete two continental trebles.
+Barcelona is one of the most successful clubs in world football, having won 29 Spanish league championships, a national record 32 Copa del Rey trophies, and five European Cup and [[UEFA Champions League]] titles. In 2009, Barcelona became the first club in football history to win six official competitions in a single calendar year, and in 2015 it became the first European club to complete two continental trebles.
 
 ## History
 
@@ -78,7 +78,7 @@ In October 1899, Swiss sportsman Hans (Joan) Gamper placed an advertisement in t
 
 ### European dominance
 
-Although Barcelona established domestic prominence across the 20th century, its greatest sustained period of international dominance arrived in the late 2000s and 2010s.[3][6] In the 2008–09 season under manager Pep Guardiola, Barcelona defeated [[FC Bayern Munich]] and Chelsea in the knockout rounds before beating [[Manchester United F.C.]] on May 27, 2009 to win the UEFA Champions League, completing a continental treble alongside La Liga and the Copa del Rey.[6] By adding the Spanish Super Cup, UEFA Super Cup, and FIFA Club World Cup later that year, Barcelona became the first team in football history to capture all six available trophies in a single calendar year—the sextuple.[6]
+Although Barcelona established domestic prominence across the 20th century, its greatest sustained period of international dominance arrived in the late 2000s and 2010s.[3][6] In the 2008–09 season under manager Pep Guardiola, Barcelona defeated [[FC Bayern Munich]] and Chelsea in the knockout rounds before beating [[manchester-united-fc|Manchester United F.C.]] on May 27, 2009 to win the UEFA Champions League, completing a continental treble alongside La Liga and the Copa del Rey.[6] By adding the Spanish Super Cup, UEFA Super Cup, and FIFA Club World Cup later that year, Barcelona became the first team in football history to capture all six available trophies in a single calendar year—the sextuple.[6]
 
 Two seasons later, in 2010–11, Barcelona won La Liga and eliminated [[Real Madrid CF]] in the Champions League semifinals before again defeating Manchester United in the final.[6] In 2014–15, under head coach Luis Enrique in his debut season, the club overcame Bayern Munich in the semifinals, clinched La Liga, beat Athletic Club in the Copa del Rey final at Camp Nou, and defeated Juventus in Berlin to become the first club in European football history to win two continental trebles.[6][7]
 

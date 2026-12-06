@@ -38,7 +38,7 @@ references:
 
 ## Colonies
 
-The game opens with a small group of settlers at sea. Colonies become centers of production as the game progresses, and the colony panel gives access to buildings, workers, storage, and construction. The game frames independence as an explicit objective and provides an interface for declaring it.[1][2]
+The game opens with a small group of settlers at sea. Colonies become centers of production as the game progresses, and the colony panel gives access to buildings, workers, storage, and construction. The player can declare independence through a dedicated panel.[1][2]
 
 ## Maps and rules
 

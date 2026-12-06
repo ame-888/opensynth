@@ -1,7 +1,7 @@
 ---
 title: "Penicillin"
 slug: "penicillin"
-summary: "Penicillin is a group of beta-lactam antibiotics originally derived from Penicillium molds whose clinical introduction in the 1940s inaugurated the modern era of antimicrobial medicine."
+summary: "A group of beta-lactam antibiotics first isolated from Penicillium molds and introduced into widespread clinical use in the 1940s."
 category: "Science & Nature"
 subcategory: "Medicine & Health"
 quality: "Monograph"
@@ -57,9 +57,9 @@ references:
     publisher: "World Health Organization"
 ---
 
-**Penicillin** is a group of beta-lactam [[Antibiotic|antibiotics]] originally isolated from molds of the genus *Penicillium* that inhibit bacterial cell-wall synthesis. Discovered accidentally in 1928 by Scottish physician and bacteriologist [[Alexander Fleming]] and transformed into a purified, mass-produced medicine during World War II by researchers in Britain and the United States, penicillin became the first widely effective systemic antibiotic for treating life-threatening bacterial infections.
+**Penicillin** is the name for a group of beta-lactam [[Antibiotic|antibiotics]] first isolated from molds of the genus *Penicillium*. They inhibit bacterial cell-wall synthesis. In 1928, the Scottish bacteriologist [[Alexander Fleming]] observed that a mold inhibited bacterial growth. Researchers in Britain and the United States later developed penicillin into a medicine that could be mass-produced during World War II.
 
-By sharply reducing mortality from wound sepsis, pneumonia, streptococcal infections, and syphilis, penicillin reshaped twentieth-century medicine and surgery. Its widespread clinical deployment also revealed the biological reality of [[Antimicrobial resistance|antimicrobial resistance]], prompting decades of semisynthetic drug chemistry and global public-health efforts to preserve antibiotic efficacy.
+By sharply reducing mortality from wound sepsis, pneumonia, streptococcal infections, and syphilis, penicillin reshaped twentieth-century medicine and surgery. Its widespread use also drew attention to [[Antimicrobial resistance|antimicrobial resistance]], prompting decades of semisynthetic drug chemistry and global public-health efforts to preserve antibiotic efficacy.
 
 ## Discovery
 

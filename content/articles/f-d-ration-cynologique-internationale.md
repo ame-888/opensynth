@@ -58,9 +58,9 @@ references:
     publisher: "Fédération Cynologique Internationale"
 ---
 
-The **Fédération Cynologique Internationale** (**FCI**), known in English as the World Canine Organisation, is the international federation uniting national kennel clubs to promote [[cynology]] and regulate purebred [[dog|dogs]] across Europe, the Americas, Africa, Asia, and Oceania. Headquartered in the Walloon town of Thuin, Belgium, it coordinates mutual recognition of national studbooks, judges, and international championship titles across more than one hundred member and partner bodies.
+The **Fédération Cynologique Internationale** (**FCI**), known in English as the World Canine Organisation, is an international federation of kennel clubs that promotes [[cynology]] and coordinates agreements concerning breed standards and competitions. Headquartered in the Walloon town of Thuin, Belgium, it coordinates mutual recognition of national studbooks, judges, and international championship titles across more than one hundred member and partner bodies.
 
-Operating through a decentralized model that assigns stewardship of each recognized breed to its country of origin or patronage, the FCI maintains official breed descriptions across ten functional groups and sanctions thousands of international conformation exhibitions and canine sporting trials each year. Its governance emphasizes pedigree harmonization, working capability, and breed health standards across member federations.
+Operating through a decentralized model that assigns responsibility for each breed standard to its country of origin or patronage, the FCI maintains official breed descriptions across ten functional groups and sanctions thousands of international conformation exhibitions and canine sporting trials each year. Its governance emphasizes pedigree harmonization, working capability, and breed health standards across member federations.
 
 ## Origins
 

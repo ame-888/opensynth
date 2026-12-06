@@ -38,7 +38,7 @@ references:
     publisher: "ppy Pty Ltd"
 ---
 
-***osu!*** is a rhythm game in which beatmaps determine the sequence and timing of player inputs. Its standard ruleset uses circles, sliders, and spinners. The project's open-source client is called *lazer*.
+***osu!*** is a rhythm game in which beatmaps determine when and where players must respond to cues. Its standard ruleset uses circles, sliders, and spinners. The project's open-source client is called *lazer*.
 
 ## Beatmaps
 

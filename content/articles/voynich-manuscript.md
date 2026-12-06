@@ -52,9 +52,9 @@ references:
     publisher: "Yale News"
 ---
 
-The **Voynich manuscript** (catalogued as **Beinecke MS 408**) is an illustrated medieval codex handwritten in an unidentified script and unknown language. Named after rare-book dealer [[Wilfrid Voynich]], who acquired it from a Jesuit collection in Italy in 1912, the vellum volume has been held since 1969 at Yale University's [[Beinecke Rare Book and Manuscript Library]].
+The **Voynich manuscript** (catalogued as **Beinecke MS 408**) is an illustrated medieval codex handwritten in an undeciphered script. Named after rare-book dealer [[Wilfrid Voynich]], who acquired it from a Jesuit collection in Italy in 1912, the vellum volume has been held since 1969 at Yale University's [[Beinecke Rare Book and Manuscript Library]].
 
-[[Radiocarbon dating]] performed in 2009 placed the manuscript's parchment between 1404 and 1438, firmly situating its physical creation in the early fifteenth century. Despite more than a century of investigation by cryptographers, linguists, historians, and computer scientists, no proposed decipherment has gained scholarly consensus, leaving the codex's authorship, origin, and meaning unresolved.
+[[Radiocarbon dating]] performed in 2009 dated the parchment to between 1404 and 1438. Despite more than a century of investigation by cryptographers, linguists, historians, and computer scientists, no proposed decipherment has gained scholarly consensus, leaving the codex's authorship, origin, and meaning unresolved.
 
 ## Physical description
 

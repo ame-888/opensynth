@@ -71,7 +71,7 @@ references:
     publisher: "World Health Organization"
 ---
 
-**CRISPR-Cas9** (Clustered Regularly Interspaced Short Palindromic Repeats and CRISPR-associated protein 9) is a programmable molecular [[Genome editing|genome-editing]] system adapted from a natural immune defense mechanism in [[Bacteria|bacteria]] and [[Archaea|archaea]]. By pairing the [[DNA]]-cutting enzyme **[[Cas9]]** with a short synthetic [[RNA|guide RNA]] sequence, researchers can direct targeted double-strand breaks at chosen sites within a genome.
+**CRISPR-Cas9** (Clustered Regularly Interspaced Short Palindromic Repeats and CRISPR-associated protein 9) is a [[Genome editing|genome-editing]] tool adapted from a bacterial immune system. By pairing the [[DNA]]-cutting enzyme **[[Cas9]]** with a short synthetic [[RNA|guide RNA]] sequence, researchers can direct targeted double-strand breaks at chosen sites within a genome.
 
 Demonstrated as a programmable DNA-cleavage tool in 2012 and adapted to eukaryotic cells in 2013, CRISPR-Cas9 significantly reduced the cost and design complexity of genetic engineering compared with earlier protein-based nucleases. Its developers [[Emmanuelle Charpentier]] and [[Jennifer Doudna]] received the 2020 [[Nobel Prize in Chemistry]], and in December 2023 the U.S. Food and Drug Administration approved Casgevy as the first clinical therapy utilizing CRISPR-Cas9 editing.
 

@@ -1,7 +1,7 @@
 ---
 title: "Hollow Knight"
 slug: "hollow-knight"
-summary: "A 2017 Metroidvania action-adventure video game developed and published by Australian studio Team Cherry, set in the ruined subterranean kingdom of Hallownest."
+summary: "A 2017 Metroidvania developed by Team Cherry in which the Knight explores the underground kingdom of Hallownest."
 category: "Culture & Media"
 subcategory: "Video Games"
 quality: "Opus"
@@ -73,9 +73,9 @@ references:
     publisher: "GamesIndustry.biz"
 ---
 
-***Hollow Knight*** is a 2017 side-scrolling [[Metroidvania]] [[Action-adventure game|action-adventure]] video game developed and published by the independent Adelaide-based studio [[Team Cherry]]. The player controls a silent, insectoid traveler—commonly referred to as the Knight—exploring Hallownest, an interconnected subterranean kingdom afflicted by a supernatural plague.
+***Hollow Knight*** is a 2017 side-scrolling [[Metroidvania]] [[Action-adventure game|action-adventure]] video game developed and published by the independent Adelaide-based studio [[Team Cherry]]. The player controls the Knight, an insect-like traveler exploring Hallownest, an underground kingdom afflicted by a supernatural plague.
 
-Originally funded through a 2014 [[Kickstarter]] campaign and built using the [[Unity (game engine)|Unity]] engine, the game launched on Windows in February 2017 before expanding to macOS, Linux, [[Nintendo Switch]], PlayStation 4, and Xbox One alongside four free content updates. It received broad critical acclaim for its non-linear level design, hand-drawn 2D artwork, combat pacing, and score by [[Christopher Larkin]]. Having sold over 15 million copies by August 2025, it was followed by a standalone sequel, *[[Hollow Knight: Silksong]]*, on September 4, 2025.
+Funded in part through a 2014 [[Kickstarter]] campaign and built using the [[Unity (game engine)|Unity]] engine, the game launched on Windows in February 2017 before expanding to macOS, Linux, [[Nintendo Switch]], PlayStation 4, and Xbox One alongside four free content updates. It received broad critical acclaim for its non-linear level design, hand-drawn 2D artwork, combat pacing, and score by [[Christopher Larkin]]. Having sold over 15 million copies by August 2025, it was followed by a standalone sequel, *[[Hollow Knight: Silksong]]*, on September 4, 2025.
 
 ## Gameplay
 

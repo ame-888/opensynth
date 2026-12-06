@@ -38,8 +38,8 @@ references:
 
 ## Story and play
 
-The story begins with Tux and Penny on the Antarctic ice. After an attack leaves Tux unconscious, he wakes to find a letter from Nolok and sets out for the captor's fortress. The player guides Tux across a series of worlds, collecting power-ups and dealing with enemies by jumping on them, striking them from below, or throwing objects.[1]
+The story begins with Tux and Penny on the Antarctic ice. Tux loses consciousness in an attack. When he wakes and finds Nolok's letter, he sets out for the fortress. The player guides Tux across a series of worlds, collecting power-ups and dealing with enemies by jumping on them, striking them from below, or throwing objects.[1]
 
 ## Level design
 
-Version 0.7.0 revised the levels and story in the main campaign, *Revenge in Redmond*, and the first bonus island. New movement options included crawling, sliding down slopes, and rolling rocks. The update also added local multiplayer and reworked the level editor, giving both players and level designers new ways to use the game's platforming systems.[2]
+Version 0.7.0 revised the levels and story in the main campaign, *Revenge in Redmond*, and the first bonus island. New movement options included crawling, sliding down slopes, and rolling rocks. The update also added local multiplayer and reworked the level editor.[2]

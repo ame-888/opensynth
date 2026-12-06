@@ -38,7 +38,7 @@ references:
 
 ## Piloting
 
-The project names the *Escape Velocity* series as one of its influences. The player is free to trade and fight while following or setting aside storyline missions. Different ships and equipment are available, and descriptions of planets and equipment supply background on the setting. Missions can depend on the interaction of ships, such as boarding a target or following its movements between locations.[1][2]
+The project names the *Escape Velocity* series as one of its influences. The player is free to trade and fight while following or setting aside storyline missions. Different ships and equipment are available, and descriptions of planets and equipment supply background on the setting. Some missions involve boarding a target or tracking a ship as it moves between locations.[1][2]
 
 ## Extensions
 

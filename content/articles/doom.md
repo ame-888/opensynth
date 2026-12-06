@@ -48,7 +48,7 @@ references:
 
 ## Episodes
 
-The game's text identifies locations such as Phobos Lab and the Deimos Anomaly. Its episodes take the player through facilities infested with demons, with the story advancing in passages after episodes. During a level, some doors or switches require a key of a particular color. The interface reports when the player tries to use one without the corresponding key. Other messages distinguish the ammunition, armor, and weapons found during play, including the shotgun and plasma gun.[2]
+The game's text identifies locations such as Phobos Lab and the Deimos Anomaly. Its episodes take the player through facilities infested with demons, with the story advancing in passages after episodes. During a level, some doors or switches require a key of a particular color. The interface reports when the player tries to use one without the corresponding key. Pickup messages identify items such as armor, ammunition, and weapons, including the shotgun and plasma gun.[2]
 
 ## Shareware distribution
 

@@ -1,7 +1,7 @@
 ---
 title: "Basenji"
 slug: "basenji"
-summary: "An ancient Central African hunting dog sitting near the base of the domestic dog phylogeny, renowned as the 'barkless dog' for its yodel-like vocalization, wrinkled forehead, curled tail, and cat-like grooming."
+summary: "A Central African hunting dog with a short coat, curled tail, and a distinctive yodel-like call."
 category: "Science & Nature"
 subcategory: "Biology & Genetics"
 quality: "Chronicle"
@@ -51,9 +51,9 @@ references:
     publisher: "BMC Genomics"
 ---
 
-The **Basenji** is a small, lightly built hunting [[Dog|dog]] breed originating in Central Africa, where it has lived and hunted alongside communities in the Congo Basin for centuries. Widely nicknamed the "barkless dog," the Basenji does not produce a typical canine bark; instead, its uniquely structured larynx yields a distinctive vocalization described as a cross between a chortle and a yodel.
+The **Basenji** is a small, lightly built hunting [[Dog|dog]] breed originating in Central Africa, where it has lived and hunted alongside communities in the Congo Basin for centuries. Often called the "barkless dog," the Basenji is known for a yodel-like vocalization associated with the shape of its larynx.
 
-Classified in Group 5 (Primitive type) by the [[Fédération Cynologique Internationale]] under British patronage, the Basenji occupies a basal position near the root of the domestic dog evolutionary tree alongside other ancient breeds such as the [[Shiba Inu]]. Its short sleek coat, furrowed forehead, tightly curled tail, fastidious cat-like self-grooming, and deep evolutionary lineage have made it both a prized companion hound and a benchmark genome in canine evolutionary biology.
+The [[Fédération Cynologique Internationale]] classifies the Basenji among spitz and primitive types. It has a short coat, wrinkled forehead, and tightly curled tail. Genetic studies have used it to investigate the relationships among modern dog breeds, including the [[Shiba Inu]], and their ancestry.
 
 ## Origins
 
@@ -69,7 +69,7 @@ The Basenji's inability to produce an ordinary explosive bark is attributed to d
 
 ## Genomics
 
-Because the Basenji retains deep ancestral genetic diversity with minimal historical admixture from modern European breeds, geneticists routinely use it as a basal reference lineage for reconstructing dog domestication.[5][6] In a landmark 2014 *PLOS Genetics* study sequencing high-coverage genomes of gray wolves alongside two basal dog lineages (the Basenji and the Australian Dingo), researchers inferred that domestic dogs diverged from wolves roughly 11,000 to 16,000 years ago amid severe population bottlenecks and ancient post-divergence wolf admixture.[5] Unlike dingoes and Arctic sled dogs, the Basenji genome showed an expanded copy number of the *AMY2B* amylase gene associated with starch digestion.[5]
+Researchers have compared Basenji genomes with those of other dogs and wolves to study domestication.[5][6] In a 2014 *PLOS Genetics* study of gray wolves, a Basenji, and an Australian dingo, the authors inferred that domestic dogs diverged from wolves roughly 11,000 to 16,000 years ago amid severe population bottlenecks and ancient post-divergence wolf admixture.[5] Unlike dingoes and Arctic sled dogs, the Basenji genome showed an expanded copy number of the *AMY2B* amylase gene associated with starch digestion.[5]
 
 In 2021, researchers published two high-contiguity chromosome-length de novo Basenji genome assemblies (*CanFam_Bas* from a female named China and a male named Wags) in *BMC Genomics*, demonstrating that using a basal Basenji reference genome significantly affects variant detection and structural-variation mapping across 58 domestic dog breeds.[6]
 

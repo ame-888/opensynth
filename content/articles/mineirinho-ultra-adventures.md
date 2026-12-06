@@ -1,7 +1,7 @@
 ---
 title: "Mineirinho Ultra Adventures"
 slug: "mineirinho-ultra-adventures"
-summary: "A 2017 Brazilian independent 3D platformer and advergame created by Dennis Ferreira in the Blender Game Engine, which gained cult notoriety for its erratic mechanics and speedrunning community."
+summary: "A 2017 Brazilian independent 3D platformer and advergame created by Dennis Ferreira in the Blender Game Engine, which was featured at Summer Games Done Quick in 2018."
 category: "Culture & Media"
 subcategory: "Video Games"
 quality: "Monograph"
@@ -72,7 +72,7 @@ references:
 
 ***Mineirinho Ultra Adventures*** (released internationally on Steam as ***Miner Ultra Adventures***) is a 2017 Brazilian independent 3D platformer and [[Advergame|advergame]] created by solo programmer Dennis Ferreira under the studio name Manic Mind Game Lab. Built using the [[Blender (software)|Blender Game Engine]], the game stars the mascot of Dom Zelittu's, a restaurant in Itaguaí, Rio de Janeiro, battling alien invaders across a short sequence of surreal 3D obstacle courses.
 
-Although widely criticized upon its January 2017 Windows release for erratic physics, unpolished controls, and frequent software bugs, the title developed an ironic cult following in Brazil and internationally. Its exploitable glitches attracted a dedicated [[Speedrunning|speedrunning]] community, culminating in a live showcase at Summer Games Done Quick 2018, a televised interview with its creator in Brazil, a 2019 *Director's Cut* relaunch, and a 2022 sequel.
+The game drew criticism for its controls and bugs after its 2017 release. Players also used some of those bugs in [[Speedrunning|speedruns]], and the game appeared at Summer Games Done Quick in 2018. A *Director's Cut* followed in 2019 and a sequel in 2022.
 
 ## Gameplay
 
@@ -102,4 +102,4 @@ Despite—and largely because of—its technical flaws, the game became a fixtur
 
 In early 2019, the original Steam listing of *Mineirinho Ultra Adventures* and its downloadable content were removed from the storefront.[7] Ferreira relaunched the game under his Sinned Games label on December 18, 2019, as *Mineirinho Director's Cut*, adding shared- and split-screen two-player co-op ("Double Miner") alongside previously unpublished scenes.[5][7] On September 24, 2020, Sinned Games released *Mineirinho Classic (Miner Ultra Adventures)* as downloadable content for *Director's Cut*, restoring the original Blender Game Engine build.[6]
 
-A full sequel, *Miner Ultra Adventures 2*, followed on May 12, 2022, introducing cel-shaded visuals, updated physics, new stages, and local cooperative play.[7][8] Both *Mineirinho Director's Cut* and *Miner Ultra Adventures 2* received "Mixed" overall user review ratings on Steam, reflecting the franchise's enduring status as an ironic cult phenomenon in Brazilian independent gaming.[5][8]
+A full sequel, *Miner Ultra Adventures 2*, followed on May 12, 2022, introducing cel-shaded visuals, updated physics, new stages, and local cooperative play.[7][8] Both *Mineirinho Director's Cut* and *Miner Ultra Adventures 2* received "Mixed" overall user review ratings on Steam.[5][8]

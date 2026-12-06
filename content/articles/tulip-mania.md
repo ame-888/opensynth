@@ -51,9 +51,9 @@ references:
     publisher: "Journal of Political Economy (Peter M. Garber)"
 ---
 
-**Tulip mania** (Dutch: *tulpenmanie*) was a period of intense speculative trading in contracts for tulip bulbs in the [[Dutch Republic]] during the 1630s, culminating in a sharp price surge between November 1636 and January 1637 and an abrupt market collapse in early February 1637. Frequently cited as the first recorded [[Economic bubble|economic bubble]], the episode saw paper claims on rare patterned tulips trade for thousands of guilders before buyers abruptly withdrew.
+**Tulip mania** (Dutch: *tulpenmanie*) was a period of intense speculative trading in contracts for tulip bulbs in the [[Dutch Republic]] during the 1630s, culminating in a sharp price surge between November 1636 and January 1637 and an abrupt market collapse in early February 1637. Often described as an early [[Economic bubble|speculative bubble]], the episode saw contracts for some rare bulbs reach prices of thousands of guilders before demand fell.
 
-For more than a century, popular accounts portrayed the crash as a nationwide catastrophe that bankrupted ordinary Dutch households across every social class. Archival research by modern historians and economists has substantially revised that narrative, showing that trading was largely confined to prosperous merchants and skilled artisans, involved very few actual defaults, and left the broader Dutch economy virtually untouched.
+For more than a century, popular accounts portrayed the crash as a nationwide catastrophe that bankrupted ordinary Dutch households across every social class. Archival research by modern historians and economists has substantially revised that narrative, showing that trading was largely confined to prosperous merchants and skilled artisans, involved very few actual defaults, and had limited effects on the wider Dutch economy.
 
 ## Botanical origins
 

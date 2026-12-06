@@ -38,7 +38,7 @@ references:
 
 ## Scavenging
 
-Survivors look through the remains of settlements for usable supplies. A survivor can search on foot or use a vehicle to travel farther, provided it has fuel. The world persists as the player moves through it, and encounters with hostile creatures and other survivors can force a choice between fighting and leaving an area.[1]
+Survivors search abandoned settlements for supplies, traveling on foot or using a vehicle if they have fuel. The world persists as the player moves through it, and encounters with hostile creatures and other survivors can force a choice between fighting and leaving an area.[1]
 
 ## World simulation
 

@@ -62,9 +62,9 @@ references:
     publisher: "European Southern Observatory (ESO)"
 ---
 
-**Taurus** (IAU abbreviation **Tau**, genitive **Tauri**, English name **The Bull**) is a large, bright northern zodiac constellation officially defined among the 88 constellations of the [[International Astronomical Union]] (IAU). Occupying roughly 797.2 square degrees of the celestial sphere, it is the 17th-largest constellation overall and the sixth-largest among the zodiac constellations.
+**Taurus** (IAU abbreviation **Tau**, genitive **Tauri**, English name **The Bull**) is a northern constellation of the zodiac recognized by the [[International Astronomical Union]] (IAU). Occupying roughly 797.2 square degrees of the celestial sphere, it is the 17th-largest constellation overall and the sixth-largest among the zodiac constellations.
 
-Located immediately northwest of [[Orion (constellation)|Orion]], Taurus is home to two of the nearest and most famous naked-eye open star clusters in the sky—the V-shaped **Hyades** and the **[[Pleiades]]** (Messier 45)—as well as the **[[Crab Nebula]]** (Messier 1), a landmark supernova remnant first recorded in 1054 CE that inspired Charles Messier to begin his celebrated catalog of deep-sky objects.
+Located immediately northwest of [[Orion (constellation)|Orion]], Taurus is home to two nearby open star clusters visible to the naked eye—the V-shaped **Hyades** and the **[[Pleiades]]** (Messier 45)—as well as the **[[Crab Nebula]]** (Messier 1), the remnant of a supernova recorded in 1054 CE and the first entry in Charles Messier's catalog.
 
 ## Location
 
@@ -74,7 +74,7 @@ Because the ecliptic passes directly through Taurus—passing between the Pleiad
 
 ## Star clusters
 
-Taurus features two iconic open clusters readily seen without optical aid.[1][3][7] The **Pleiades** (Messier 45, or the Seven Sisters) is one of the nearest open clusters to Earth, encompassing more than a thousand loosely bound stars dominated visually by hot, luminous blue B-type stars veiled in wispy dust filaments; known since prehistory across world cultures, it was first sketched through a telescope by Galileo Galilei.[3][7] Nearby, the sprawling V-shaped **Hyades** outlines the bull's face and pairs with the Pleiades to frame the Golden Gate asterism.[1][7]
+Two open clusters in Taurus are readily visible to the naked eye.[1][3][7] The **Pleiades** (Messier 45, or the Seven Sisters) is one of the nearest open clusters to Earth, encompassing more than a thousand loosely bound stars dominated visually by hot, luminous blue B-type stars veiled in wispy dust filaments; known since prehistory across world cultures, it was first sketched through a telescope by Galileo Galilei.[3][7] Nearby, the sprawling V-shaped **Hyades** outlines the bull's face and pairs with the Pleiades to frame the Golden Gate asterism.[1][7]
 
 ## Crab Nebula
 

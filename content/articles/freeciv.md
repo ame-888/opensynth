@@ -48,6 +48,6 @@ Version 3.1 rebalanced the civ2civ3 ruleset and gave authors more options for wr
 
 ## Clients and servers
 
-Freeciv separates the client interface from the server that runs a game. Version 3.1 added clients based on Qt 6 and GTK 4. This distinction matters for compatibility. Most pre-3.1 saved games can be loaded into 3.1, but multiplayer requires clients and servers from the same release line.[2]
+Freeciv separates the client interface from the server that runs a game. Version 3.1 added Qt 6 and GTK 4 clients. Many older saved games can be loaded in 3.1, but 3.0 and 3.1 clients and servers cannot be mixed in multiplayer.[2]
 
 Freeciv-web connects the Freeciv server to a browser client. The web project provides a two-dimensional isometric view and a three-dimensional WebGL view. The server is distributed under the GNU General Public License and the web client under the GNU Affero General Public License.[3]

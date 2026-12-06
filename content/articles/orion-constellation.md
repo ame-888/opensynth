@@ -59,9 +59,9 @@ references:
     publisher: "European Southern Observatory (ESO)"
 ---
 
-**Orion** (IAU abbreviation **Ori**, genitive **Orionis**, English name **The Hunter**) is one of the most recognizable constellations in Earth's night sky. Straddling the celestial equator, it is visible from virtually every inhabited latitude and is anchored by an hourglass outline of bright stars bisected by the three aligned stars of **Orion's Belt**.
+**Orion** (IAU abbreviation **Ori**, genitive **Orionis**, English name **The Hunter**) is a constellation on the celestial equator. Its bright stars form an hourglass shape, with three stars in a row across the middle known as Orion's Belt.
 
-Formally defined among the 88 modern constellations by the [[International Astronomical Union]] (IAU), Orion hosts several of the sky's most luminous stars—including the red supergiant [[Betelgeuse]] and the blue-white supergiant Rigel—as well as the [[Orion Nebula]] (Messier 42), the closest major star-forming region to Earth. Its central placement makes it a widely used signpost for locating neighboring winter constellations such as [[Taurus (constellation)|Taurus]] and [[Canis Major]].
+Formally defined among the 88 modern constellations by the [[International Astronomical Union]] (IAU), Orion hosts several of the sky's most luminous stars—including the red supergiant [[Betelgeuse]] and the blue-white supergiant Rigel—as well as the [[Orion Nebula]] (Messier 42), the closest major star-forming region to Earth. Observers use its bright stars to locate nearby constellations such as [[Taurus (constellation)|Taurus]] and [[Canis Major]].
 
 ## Visibility
 

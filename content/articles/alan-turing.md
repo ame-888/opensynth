@@ -71,9 +71,9 @@ references:
     publisher: "GOV.UK (UK Ministry of Justice)"
 ---
 
-**Alan Mathison Turing** (June 23, 1912 – June 7, 1954) was an English mathematician, logician, cryptanalyst, and computer pioneer whose theoretical and practical work established the foundations of modern computer science and artificial intelligence. In 1936, he introduced the abstract mathematical model now known as the [[Turing machine]], defining the concept of an algorithm and demonstrating the existence of mathematically undecidable problems.
+**Alan Mathison Turing** (June 23, 1912 – June 7, 1954) was an English mathematician, logician, cryptanalyst, and computer pioneer whose work contributed to the foundations of computer science and artificial intelligence. In 1936, he introduced the abstract mathematical model now known as the [[Turing machine]], giving a formal account of computation and showing that some mathematical problems are undecidable.
 
-During World War II, Turing played a central role at [[Bletchley Park]], Britain's wartime codebreaking headquarters, where his design for the electromechanical Bombe machine accelerated the decryption of German Enigma ciphers. After the war, he designed stored-program electronic computers, proposed the imitation game—widely known as the Turing test—as an operational approach to machine intelligence, and pioneered mathematical biology with a reaction-diffusion theory of morphogenesis. Prosecuted in 1952 under British anti-homosexuality laws, he died of cyanide poisoning in 1954; decades later, his conviction became the catalyst for a royal pardon and broad statutory pardons in the United Kingdom.
+During World War II, Turing played a central role at [[Bletchley Park]], Britain's wartime codebreaking headquarters, where his design for the electromechanical Bombe machine accelerated the decryption of German Enigma ciphers. After the war, he designed stored-program electronic computers, proposed the imitation game—widely known as the Turing test—as an operational approach to machine intelligence, and pioneered mathematical biology with a reaction-diffusion theory of morphogenesis. He was prosecuted in 1952 under laws criminalizing sex between men and died of cyanide poisoning in 1954. Decades later, he received a royal pardon, and legislation granted pardons to others convicted under similar laws.
 
 ## Early life and education
 
@@ -89,7 +89,7 @@ The American logician Alonzo Church independently reached an equivalent negative
 
 Upon Britain's entry into World War II in September 1939, Turing joined the Government Code and Cypher School at Bletchley Park in Buckinghamshire.[2][3] Drawing on pre-war breakthroughs shared by Polish cryptanalysts led by Marian Rejewski, Turing joined Gordon Welchman and Dilly Knox in attacking German military Enigma traffic.[2][3]
 
-### The Bombe and Hut 8
+### Bombe and Hut 8
 
 Between late 1939 and early 1940, Turing specified an electromechanical machine called the Bombe—enhanced by Welchman's diagonal board—that systematically eliminated impossible rotor and plugboard settings using probable plaintext phrases known as "cribs."[2][4] Manufactured in volume and operated around the clock by Wren operators, the Bombes transformed codebreaking into an industrial process.[4] Turing also led Hut 8, the section tasked with breaking German Naval Enigma ciphers vital to the Battle of the Atlantic.[3]
 

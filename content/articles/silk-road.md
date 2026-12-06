@@ -60,9 +60,9 @@ references:
     publisher: "JSTOR Daily"
 ---
 
-The **Silk Road** (often referred to in the plural as the **Silk Roads**) was a sprawling network of overland caravan tracks and complementary sea lanes that connected East Asia with Central Asia, South Asia, the Middle East, East Africa, and the Mediterranean world from roughly the 2nd century BCE until the mid-15th century CE. Rather than a single paved highway, it comprised shifting corridors of oasis towns, mountain passes, steppe trails, and coastal ports across which merchants moved high-value goods in staggered relays.
+The **Silk Road** (often referred to in the plural as the **Silk Roads**) was a network of overland trade routes and sea lanes that connected East Asia with Central Asia, South Asia, the Middle East, East Africa, and the Mediterranean world from roughly the 2nd century BCE until the mid-15th century CE. Merchants moved goods in stages through oasis towns, mountain passes, steppe routes, and ports.
 
-Although Chinese silk became the network's most iconic export to the West, commerce along these routes carried an extraordinary range of commodities, technologies, artistic styles, religions, and epidemic diseases. Over more than a millennium and a half, the Silk Road shaped the economic and intellectual development of major Eurasian civilizations, reaching peaks of integration during the Han, Tang, and Mongol eras before declining as maritime oceanic routes bypassed Central Asia.
+Silk was one of many goods traded along the routes. People moving through the network also carried techniques, religious traditions, artistic styles, and diseases. Over more than a millennium and a half, the Silk Road shaped the economic and intellectual development of major Eurasian civilizations, reaching peaks of integration during the Han, Tang, and Mongol eras before declining as maritime oceanic routes bypassed Central Asia.
 
 ## Terminology
 
@@ -106,4 +106,4 @@ Transcontinental overland trade contracted sharply during the fourteenth and fif
 
 ## Legacy
 
-Although its medieval caravan network waned, the Silk Road left an indelible imprint on Eurasian languages, architecture, agriculture, and religious geography.[1][5] In 2014, UNESCO inscribed the 5,000-kilometer Chang'an–Tianshan Corridor—encompassing 33 archaeological, architectural, and religious sites across China, Kazakhstan, and Kyrgyzstan—on the World Heritage List to recognize the network's role in cross-cultural dialogue.[5] In contemporary diplomacy and economics, the name continues to be invoked for trans-Eurasian transport and infrastructure initiatives seeking to reconnect inland Asia with global markets.[1][7]
+The routes left traces in the languages, architecture, agriculture, and religious practices of the regions they connected.[1][5] In 2014, UNESCO inscribed the 5,000-kilometer Chang'an–Tianshan Corridor—encompassing 33 archaeological, architectural, and religious sites across China, Kazakhstan, and Kyrgyzstan—on the World Heritage List to recognize the network's role in cross-cultural dialogue.[5] In contemporary diplomacy and economics, the name continues to be invoked for trans-Eurasian transport and infrastructure initiatives seeking to reconnect inland Asia with global markets.[1][7]

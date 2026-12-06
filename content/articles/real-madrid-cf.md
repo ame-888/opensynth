@@ -1,7 +1,7 @@
 ---
 title: "Real Madrid CF"
 slug: "real-madrid-cf"
-summary: "A Spanish professional football club based in Madrid that holds the all-time records for both La Liga championships (36) and European Cup / UEFA Champions League titles (15)."
+summary: "A professional football club based in Madrid, founded in 1902 and a record winner of Europe’s top club competition."
 category: "Everyday Life & Games"
 subcategory: "Sports & Recreation"
 quality: "Monograph"
@@ -59,7 +59,7 @@ references:
 
 **Real Madrid CF** (*Real Madrid Club de Fútbol*, commonly known as **Real Madrid** and nicknamed *Los Blancos*) is a professional [[Association football|association football]] club based in Madrid, Spain. Founded on March 6, 1902 as Madrid Foot Ball Club, the club competes in [[La Liga]], the top tier of Spanish football, and has played its home matches at the Santiago Bernabéu Stadium since 1947.
 
-Real Madrid is the most decorated club in European continental competition, holding all-time records of 15 European Cup / [[UEFA Champions League]] titles and 36 Spanish league championships. Named by FIFA as the Best Club of the 20th Century, the club is also a major commercial force in global sport, maintaining a historic domestic rivalry known as *El Clásico* with [[FC Barcelona]].
+Real Madrid is the most decorated club in European continental competition, holding all-time records of 15 European Cup and [[UEFA Champions League]] titles and 36 Spanish league championships. FIFA named Real Madrid its Club of the Twentieth Century. Its matches against [[FC Barcelona]] are known as *El Clásico*.
 
 ## History
 
@@ -85,7 +85,7 @@ Over its history, the stadium has hosted four European Cup finals—including Re
 
 Real Madrid holds Spain's all-time league record with 36 La Liga championships—most recently in 2023–24—alongside 20 Copa del Rey titles (last won in 2023 against Osasuna at La Cartuja) and 13 Spanish Super Cups (including its 2024 win over Barcelona).[1][2] In continental competition, the club's 15 European Cup / UEFA Champions League crowns and six UEFA Super Cups are both all-time records, supplemented by back-to-back UEFA Cup triumphs in 1985 and 1986.[1][2][4] Named FIFA's Best Club of the 20th Century, Real Madrid also holds nine world club championships across the Intercontinental Cup and FIFA Club World Cup formats.[1]
 
-## Rivalry and reach
+## Rivalry
 
 Real Madrid's foremost sporting rivalry is ***El Clásico*** against FC Barcelona, a fixture dating back to 1902 that pairs Spain's two most successful clubs and carries long-standing cultural and regional significance.[6]
 

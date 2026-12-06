@@ -34,11 +34,11 @@ references:
     publisher: "SuperTuxKart Team"
 ---
 
-***SuperTuxKart*** is a free kart racing game with arcade handling. Its modes include races, a story mode, and a soccer mode that uses karts in place of players on foot.
+***SuperTuxKart*** is a free kart racing game with arcade handling. Its modes include races, a story mode, and kart soccer.
 
 ## Racing and modes
 
-The project emphasizes accessible control over realistic vehicle physics. Racing mechanics include speed boosts and effects that can slow a kart. Story mode tracks unlocks after Grand Prix events. In soccer, the position of a recovered kart can depend on the ball. Version 1.5 changed the in-game rescue bird to place a kart facing toward the ball after a rescue.[1][2]
+The game uses simplified vehicle physics and includes speed boosts and hazards. Grand Prix events affect which content is available in story mode. In soccer, version 1.5 changed vehicle recovery so that a kart faces the ball when returned to play.[1][2]
 
 ## Network play
 

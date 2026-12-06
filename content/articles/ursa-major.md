@@ -61,13 +61,13 @@ references:
     publisher: "NASA Science"
 ---
 
-**Ursa Major** (IAU abbreviation **UMa**, genitive **Ursae Majoris**, English name **The Great Bear**) is the third-largest of the 88 modern constellations recognized by the [[International Astronomical Union]] (IAU) and the largest constellation in the Northern Hemisphere. Visible year-round across much of the northern sky, it is best known for its seven brightest stars forming the [[Big Dipper]] asterism.
+**Ursa Major** (IAU abbreviation **UMa**, genitive **Ursae Majoris**, English name **The Great Bear**) is the third-largest of the 88 modern constellations recognized by the [[International Astronomical Union]] (IAU) and the largest constellation in the Northern Hemisphere. Visible year-round across much of the northern sky, it is best known for the seven stars that form the [[Big Dipper]] asterism.
 
-Beyond its historical role as a northern navigational guide pointing toward [[Polaris]] in [[Ursa Minor]], Ursa Major looks away from the dusty plane of our own galaxy into deep intergalactic space. As a result, its boundaries encompass several of the sky's most extensively studied extragalactic landmarks, including the interacting galaxy pair Messier 81 and Messier 82, the giant spiral Pinwheel Galaxy (Messier 101), and the patch of sky selected for the original Hubble Deep Field.
+Two of the Big Dipper’s stars point toward [[Polaris]] in [[Ursa Minor]] and have long been used to find north. Ursa Major lies away from the plane of the Milky Way, where less dust obscures distant galaxies. Its deep-sky objects include the interacting galaxy pair Messier 81 and Messier 82, the giant spiral Pinwheel Galaxy (Messier 101), and the patch of sky selected for the original Hubble Deep Field.
 
 ## The Big Dipper
 
-Ursa Major lies in the northern celestial hemisphere, where its stars appear to wheel counter-clockwise around the north celestial pole across the year opposite [[Cassiopeia (constellation)|Cassiopeia]].[2][3] While the full constellation is much larger than its seven brightest stars, the **Big Dipper**—also called **the Plough** in Europe and **the Northern Dipper** in traditional Chinese astronomy—serves as its most famous visual anchor.[1][2][3]
+Ursa Major lies in the northern celestial hemisphere, where its stars appear to wheel counter-clockwise around the north celestial pole across the year opposite [[Cassiopeia (constellation)|Cassiopeia]].[2][3] The seven stars of the **Big Dipper**—also called **the Plough** in Europe and **the Northern Dipper** in traditional Chinese astronomy—form a recognizable pattern within the larger constellation.[1][2][3]
 
 From mid-northern latitudes such as New York City (around 41° N), all seven stars of the Big Dipper remain circumpolar and never set, whereas slightly farther south near 40° N (such as Philadelphia), the handle-tip star **Alkaid** briefly dips below the northern horizon for roughly 66 minutes each day.[3] When positioned low near the horizon, the Big Dipper often appears disproportionately large to observers due to the same perceptual effect as the "Moon illusion," even though its true angular span remains unchanged.[3]
 
@@ -83,6 +83,6 @@ Also within the constellation sits **Messier 101** (the Pinwheel Galaxy), a magn
 
 ## Cultural traditions
 
-Ursa Major is one of the oldest recorded star patterns, formalized in Western astronomy by Ptolemy and given standardized celestial boundaries by Eugène Delporte for the IAU in 1928–1930.[1] In ancient Greece, the bear imagery was associated with the northern skies—the Greek word *arktos* ("bear") gave rise to the modern geographic term "Arctic." Remarkably, both European classical traditions and several Indigenous peoples of North America independently associated this region of the northern sky with a bear.[3]
+Ursa Major is one of the oldest recorded star patterns, formalized in Western astronomy by Ptolemy and given standardized celestial boundaries by Eugène Delporte for the IAU in 1928–1930.[1] In ancient Greece, the bear imagery was associated with the northern skies—the Greek word *arktos* ("bear") gave rise to the modern geographic term "Arctic." Both European classical traditions and several Indigenous peoples of North America associated this region of the sky with a bear.[3]
 
 Other cultures pictured entirely different figures within the same stars: early Arab skywatchers visualized the three closely spaced pairs of stars marking the bear's paws as the "Leaps of the Gazelle," imagining a gazelle bounding across the sky and leaving paired hoofprints behind.[3] In modern astronomy, the constellation's official Latin name and boundaries remain the scientific reference framework for cataloging stars and deep-sky objects across the region.[1]

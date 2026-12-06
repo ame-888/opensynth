@@ -80,9 +80,9 @@ references:
     publisher: "Science"
 ---
 
-**Cas9** (CRISPR-associated protein 9, formerly **Csn1**) is an [[RNA]]-guided DNA endonuclease enzyme that forms the catalytic effector of Type II adaptive immune systems in bacteria, notably *[[Streptococcus pyogenes]]*. In nature, Cas9 binds small RNA molecules derived from viral sequences and cleaves matching foreign DNA by generating a targeted double-strand break.
+**Cas9** (CRISPR-associated protein 9, formerly **Csn1**) is an [[RNA]]-guided DNA-cutting enzyme used by type II CRISPR immune systems in bacteria, notably *[[Streptococcus pyogenes]]*. In nature, Cas9 binds small RNA molecules derived from viral sequences and cleaves matching foreign DNA by generating a targeted double-strand break.
 
-Because its sequence specificity depends on base pairing with a replaceable RNA guide rather than engineered protein motifs, *S. pyogenes* Cas9 (`SpCas9`) became the primary enzyme powering [[CRISPR-Cas9]] genome editing after work by [[Emmanuelle Charpentier]], [[Jennifer Doudna]], and colleagues in 2012. High-resolution structural studies later mapped its two-lobed architecture and enabled engineered nickases, catalytically inactive variants, compact bacterial orthologs, high-fidelity mutants, and enzymes with relaxed targeting constraints.
+Because its sequence specificity depends on base pairing with a replaceable RNA guide rather than engineered protein motifs, *S. pyogenes* Cas9 (`SpCas9`) became the enzyme most widely associated with [[CRISPR-Cas9]] genome editing after work by [[Emmanuelle Charpentier]], [[Jennifer Doudna]], and colleagues in 2012. High-resolution structural studies later mapped its two-lobed architecture and enabled engineered nickases, catalytically inactive variants, compact bacterial orthologs, high-fidelity mutants, and enzymes with relaxed targeting constraints.
 
 ## Discovery
 

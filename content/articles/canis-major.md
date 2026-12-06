@@ -55,9 +55,9 @@ references:
     publisher: "Space.com"
 ---
 
-**Canis Major** (IAU abbreviation **CMa**, genitive **Canis Majoris**, English name **The Great Dog**) is a prominent constellation of the southern celestial hemisphere officially cataloged among the 88 constellations of the [[International Astronomical Union]] (IAU). Lying just southeast of [[Orion (constellation)|Orion]] along the edge of the Milky Way, it is dominated by **[[Sirius]]**, the brightest star in Earth's night sky.
+**Canis Major** (IAU abbreviation **CMa**, genitive **Canis Majoris**, English name **The Great Dog**) is a constellation in the southern celestial hemisphere and one of 88 recognized by the [[International Astronomical Union]] (IAU). Lying just southeast of [[Orion (constellation)|Orion]] along the edge of the Milky Way, it is dominated by **[[Sirius]]**, the brightest star in Earth's night sky.
 
-In classical mythology, Canis Major represents the larger of the two hunting dogs trailing Orion across the winter sky. Astrophysically, the Sirius binary system—pairing a hot main-sequence star (Sirius A) with a dense [[White dwarf|white dwarf]] remnant (Sirius B)—has served since the nineteenth century as a cornerstone laboratory for testing theories of stellar evolution and general relativity.
+In classical mythology, Canis Major represents the larger of the two hunting dogs trailing Orion across the winter sky. The Sirius system consists of a main-sequence star, Sirius A, and a [[White dwarf|white dwarf]], Sirius B. Astronomers have used it to study white dwarfs and test predictions of general relativity.
 
 ## Location
 

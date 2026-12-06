@@ -68,7 +68,7 @@ references:
 
 **Usenet** (short for **Users Network**) is a worldwide, decentralized discussion system created in 1979 and publicly released in 1980 that enables users to read and post messages organized into topical categories called newsgroups. Operating without a central server or single governing authority, Usenet propagates articles across a federated mesh of independently administered servers that synchronize feeds with one another.
 
-Predating the commercial Internet by more than a decade, Usenet served as one of the earliest global public squares for computing, science, hobbies, and digital culture. It hosted landmark public announcements for both the [[World Wide Web]] and [[Linux]], shaped early online etiquette and slang, and laid conceptual groundwork for modern internet forums and discussion aggregators.
+Predating the commercial Internet by more than a decade, Usenet served as an early forum for discussions of computing, science, hobbies, and other topics. It hosted landmark public announcements for both the [[World Wide Web]] and [[Linux]], and helped develop conventions for online discussion.
 
 ## Origins
 

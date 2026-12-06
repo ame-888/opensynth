@@ -39,7 +39,7 @@ references:
     publisher: "The Funkin' Crew"
 ---
 
-***Friday Night Funkin'*** is a rhythm game created using HaxeFlixel for Ludum Dare 47. The game presents songs as duels with separate note streams for the player and the opponent.
+***Friday Night Funkin'*** is a rhythm game created using HaxeFlixel for Ludum Dare 47. The game presents songs as duels with separate sequences of notes for the player and the opponent.
 
 ## Game jam origins
 

@@ -1,7 +1,7 @@
 ---
 title: "Magna Carta"
 slug: "magna-carta"
-summary: "A royal charter of liberties sealed by King John of England at Runnymede on June 15, 1215, establishing the enduring principle that the sovereign is subject to the law."
+summary: "A charter sealed by King John at Runnymede in 1215 that placed written limits on royal power."
 category: "History & Society"
 subcategory: "Politics & Law"
 quality: "Chronicle"
@@ -51,9 +51,9 @@ references:
     publisher: "Smithsonian Magazine"
 ---
 
-**Magna Carta** (Medieval Latin for "Great Charter," formally *Magna Carta Libertatum*) is a royal charter of rights sealed by King John of England at Runnymede on June 15, 1215, under pressure from rebellious feudal barons. Drafted as an attempted peace settlement to avert civil war, it became the first English constitutional document to record in writing that the monarch and royal government are not above the law.
+**Magna Carta** (Medieval Latin for "Great Charter," formally *Magna Carta Libertatum*) is a royal charter of rights sealed by King John of England at Runnymede on June 15, 1215, under pressure from rebellious feudal barons. Drafted as an attempted peace settlement to avert civil war, it set out constraints on the king's exercise of power.
 
-Although the 1215 charter was annulled within months and addressed mostly medieval feudal grievances, revised versions reissued under Henry III and Edward I entered permanent English statute law. Its clauses guaranteeing lawful judgment and accessible justice grew into foundational cornerstones of constitutionalism, due process, and individual liberty across the common-law world.
+Although the 1215 charter was annulled within months and addressed mostly medieval feudal grievances, revised versions reissued under Henry III and Edward I entered permanent English statute law. Later jurists drew on its clauses on lawful judgment and access to justice in developing principles of due process.
 
 ## Historical context
 

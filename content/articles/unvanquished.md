@@ -46,4 +46,4 @@ Humans and aliens can build while the match is underway, combining arena combat 
 
 ## Development
 
-Unvanquished is divided among the game logic, the Dæmon engine, and the assets used by both. The project publishes the gameplay code separately so that contributors can work on the official game or produce modified rules without building a replacement engine. A public release line tracks playable versions, including the Beta 56 release published in March 2026.[1][2]
+Unvanquished is divided among the game logic, the Dæmon engine, and the assets used by both. The project publishes the gameplay code separately, allowing contributors to change the rules while using the same engine. A public release line tracks playable versions, including the Beta 56 release published in March 2026.[1][2]

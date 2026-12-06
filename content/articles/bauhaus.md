@@ -62,9 +62,9 @@ references:
     publisher: "The Guardian"
 ---
 
-The **Bauhaus** (officially the *Staatliches Bauhaus*) was an influential German school of art, design, and architecture that operated from 1919 to 1933 in Weimar, Dessau, and Berlin. Founded by architect [[Walter Gropius]], the institution sought to dissolve the traditional boundary between fine art and practical craft by training artists, artisans, and architects together in collaborative workshops.
+The **Bauhaus** (officially the *Staatliches Bauhaus*) was an influential German school of art, design, and architecture that operated from 1919 to 1933 in Weimar, Dessau, and Berlin. Founded by architect [[Walter Gropius]], the school taught artists, artisans, and architects in shared workshops.
 
-Over its fourteen-year existence under three successive directors—Gropius, Hannes Meyer, and [[Ludwig Mies van der Rohe]]—the Bauhaus moved from craft-oriented expressionism toward functionalist industrial design, geometric typography, and modernist architecture built with reinforced concrete, steel, and glass. Although political hostility from the rising Nazi Party forced its closure in 1933, the emigration of its faculty and students spread Bauhaus pedagogy and aesthetics across Europe, the United States, and beyond.
+Over its fourteen-year existence under three successive directors—Gropius, Hannes Meyer, and [[Ludwig Mies van der Rohe]]—the Bauhaus moved from craft-oriented expressionism toward functionalist industrial design, geometric typography, and modernist architecture built with reinforced concrete, steel, and glass. Although political hostility from the Nazi Party forced its closure in 1933, the emigration of its faculty and students spread Bauhaus pedagogy and aesthetics across Europe, the United States, and beyond.
 
 ## Origins
 

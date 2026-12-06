@@ -38,8 +38,8 @@ references:
 
 ## Careers
 
-The cockpit provides a starting point for several kinds of play. A merchant can move cargo between systems, while other contracts ask the player to carry passengers or take on missions. Bounty hunting and exploration are also available. Earnings can go toward a replacement ship or improvements to an existing vessel, including engines and weapons.[1]
+Players can move cargo between systems, carry passengers, or take on other contracts. Bounty hunting and exploration are also available. Earnings can go toward a replacement ship or improvements to an existing vessel, including engines and weapons.[1]
 
 ## Missions and plugins
 
-The main storyline coexists with smaller missions and leaves the player free to spend time away from it. Some escort missions require a non-player ship to travel with the player's vessel. The 0.11.4 release fixed a case in which such ships could remain cloaked until they exhausted their fuel, preventing the missions from finishing. The same update changed how plugins can extend an existing interface definition.[1][2]
+Players can follow the main storyline or take on shorter missions. Some escort missions require a non-player ship to travel with the player's vessel. The 0.11.4 release fixed a case in which such ships could remain cloaked until they exhausted their fuel, preventing the missions from finishing. The same update changed how plugins can extend an existing interface definition.[1][2]

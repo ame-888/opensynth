@@ -58,7 +58,7 @@ references:
 
 **Manchester United F.C.** (commonly known as **Manchester United** and nicknamed the **Red Devils**) is a professional [[Association football|association football]] club based in Old Trafford, Greater Manchester, England. Founded in 1878 by railway workers as Newton Heath L&YR Football Club and renamed Manchester United in 1902, the club has played at Old Trafford since 1910 and competes in the [[Premier League]].
 
-Across its history, Manchester United has won 20 English top-flight league titles—including a competition-record 13 Premier League championships—13 FA Cups, and six major European trophies, highlighted by three European Cup / [[UEFA Champions League]] titles. Under managers Sir Matt Busby and Sir Alex Ferguson, the club became the first English side to win the European Cup in 1968 and the first English team to complete the continental Treble in 1998–99.
+Manchester United has won 20 English top-flight league titles—including a competition-record 13 Premier League championships—13 FA Cups, and six major European trophies, including three European Cup and [[UEFA Champions League]] titles. Under managers Sir Matt Busby and Sir Alex Ferguson, the club became the first English side to win the European Cup in 1968 and the first English team to complete the continental treble in 1998–99.
 
 ## History
 
@@ -74,7 +74,7 @@ Following the Second World War, manager Sir Matt Busby built a celebrated youth-
 
 Appointed manager in 1986, Sir Alex Ferguson ended a 26-year wait for an English league title by winning the inaugural 1992–93 Premier League season.[1][4] Over the next two decades, Ferguson transformed Manchester United into the defining force of English football, winning a record 13 Premier League championships, 11 Premier League Manager of the Season awards, and 528 victories from 810 Premier League matches before retiring at the end of the 2012–13 campaign—United's 20th top-flight league title overall.[1][4][5]
 
-The centerpiece of Ferguson's tenure was the 1998–99 season, when United became the first English club to complete the continental Treble of Premier League, FA Cup, and UEFA Champions League, overturning a deficit against [[FC Bayern Munich]] with stoppage-time goals in the final in Barcelona.[3] Ferguson added a second Champions League title in 2008 by defeating Chelsea on penalties, and twice reached subsequent finals against [[FC Barcelona]].[3]
+The centerpiece of Ferguson's tenure was the 1998–99 season, when United became the first English club to complete the continental treble of Premier League, FA Cup, and UEFA Champions League, overturning a deficit against [[FC Bayern Munich]] with stoppage-time goals in the final in Barcelona.[3] Ferguson added a second Champions League title in 2008 by defeating Chelsea on penalties, and twice reached subsequent finals against [[FC Barcelona]].[3]
 
 ### Recent years
 

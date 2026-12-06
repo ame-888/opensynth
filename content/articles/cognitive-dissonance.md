@@ -51,13 +51,13 @@ references:
     publisher: "NeuroImage (Kitayama et al.)"
 ---
 
-**Cognitive dissonance** is an unpleasant psychological state of mental tension that occurs when an individual simultaneously holds two or more psychologically inconsistent cognitions—such as conflicting beliefs, values, or pieces of knowledge—or engages in behavior that contradicts an existing attitude. Because this tension is aversive, it motivates people to reduce the inconsistency by changing their behavior, revising their beliefs, adding justifying cognitions, or avoiding contradictory information.
+**Cognitive dissonance** is the discomfort that can arise from holding conflicting beliefs, attitudes, or values, or from acting in a way that conflicts with them. People may try to reduce that discomfort by changing their behavior, revising their beliefs, finding justifications, or avoiding contradictory information.
 
 Formally proposed by American psychologist [[Leon Festinger]] in 1957, cognitive dissonance theory became one of the most influential and extensively tested frameworks in [[Social psychology|social psychology]]. Over the subsequent decades, experimental studies, theoretical revisions, and neuroimaging research have illuminated how inconsistency drives attitude change, post-decision rationalization, and motivated reasoning in everyday life.
 
 ## Origins
 
-Festinger developed the theory in the mid-1950s while examining how people respond when deeply held expectations collide with disconfirming evidence.[2] Before publishing his landmark 1957 monograph *A Theory of Cognitive Dissonance*, he and colleagues Henry Riecken and Stanley Schachter conducted an observational study, published as *When Prophecy Fails* (1956), examining a small Chicago-area apocalyptic group after its predicted flood failed to occur.[2] Rather than abandoning their faith, heavily committed members who had made public sacrifices rationalized the failure and intensified their efforts to win new converts, illustrating how individuals can defend beliefs against stark contradiction.[2]
+Festinger developed the theory in the mid-1950s while examining how people respond when deeply held expectations collide with disconfirming evidence.[2] Before publishing his 1957 book *A Theory of Cognitive Dissonance*, he and colleagues Henry Riecken and Stanley Schachter conducted an observational study, published as *When Prophecy Fails* (1956), examining a small Chicago-area apocalyptic group after its predicted flood failed to occur.[2] Rather than abandoning their faith, heavily committed members who had made public sacrifices rationalized the failure and intensified their efforts to win new converts, illustrating how individuals can defend beliefs against stark contradiction.[2]
 
 ## Mechanism
 
@@ -77,7 +77,7 @@ Even before Festinger's 1957 book appeared, Jack W. Brehm demonstrated in 1956 t
 
 ### Effort justification
 
-A third major paradigm examined how costly effort shapes evaluation.[2] In 1959, Elliot Aronson and Judson Mills found that students who underwent a severely embarrassing screening test to join a dull discussion group rated the group far more favorably than those who faced mild or no initiation.[2] Enduring discomfort for an unrewarding outcome produced dissonance that participants resolved by inflating the perceived value of membership.[2]
+A third major paradigm examined how costly effort shapes evaluation.[2] In 1959, Elliot Aronson and Judson Mills found that students who underwent a severely embarrassing screening test to join a dull discussion group rated the group far more favorably than those who faced mild or no initiation.[2] Aronson and Mills interpreted the higher ratings as an attempt to justify the effort of joining the group.[2]
 
 ## Revisions and neuroscience
 

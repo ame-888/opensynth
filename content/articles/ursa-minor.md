@@ -55,11 +55,11 @@ references:
 
 **Ursa Minor** (IAU abbreviation **UMi**, genitive **Ursae Minoris**, English name **The Little Bear**) is a circumpolar constellation of the far northern sky officially cataloged among the 88 constellations of the [[International Astronomical Union]] (IAU). Seven of its primary stars outline the **Little Dipper** asterism, with Earth's current North Star, [[Polaris]], marking the tip of the dipper's handle.
 
-Although most of its stars are relatively faint compared with neighboring [[Ursa Major]], Ursa Minor holds central historical and practical importance in celestial navigation because it contains the [[Celestial pole|north celestial pole]]. While [[Crux]] fulfills an analogous directional role in the Southern Hemisphere, Ursa Minor provides a stationary northern beacon visible throughout the night and year across the Northern Hemisphere.
+Although most of its stars are relatively faint compared with neighboring [[Ursa Major]], Ursa Minor holds central historical and practical importance in celestial navigation because it contains the [[Celestial pole|north celestial pole]]. While [[Crux]] fulfills an analogous directional role in the Southern Hemisphere, Ursa Minor provides a practical reference for finding north at many northern latitudes.
 
 ## Navigation
 
-Ursa Minor lies immediately surrounding the north celestial pole, making it fully circumpolar across the Northern Hemisphere: rather than rising and setting, the constellation appears to pivot around Polaris as Earth rotates.[2][4] Because Polaris sits almost directly above Earth's northern rotational axis, its apparent position remains fixed in the northern sky at an altitude roughly equal to the observer's northern latitude, allowing travelers and mariners to determine due north without a compass.[2]
+Ursa Minor lies immediately surrounding the north celestial pole, so at middle and high northern latitudes it stays above the horizon as the sky appears to rotate.[2][4] Because Polaris sits almost directly above Earth's northern rotational axis, it appears nearly stationary at an altitude roughly equal to the observer’s northern latitude, allowing travelers and mariners to determine due north without a compass.[2]
 
 Because the middle stars of the Little Dipper are faint and easily washed out by light pollution, observers typically locate Ursa Minor using the two bright "pointer" stars at the outer edge of the Big Dipper's bowl in Ursa Major, which point straight toward Polaris.[2][5] Across the pole on the opposite side sits [[Cassiopeia (constellation)|Cassiopeia]], creating a seasonal balance around the pivot of Ursa Minor.[1][4]
 
@@ -75,4 +75,4 @@ Each December, Ursa Minor hosts the radiant of the **Ursid meteor shower**, the 
 
 ## History
 
-Recorded since antiquity as the smaller companion to the Great Bear, Ursa Minor was included among Ptolemy's classical constellations and received fixed coordinate boundaries from Eugène Delporte under the IAU in 1928–1930.[1] Because the constellation's tight proximity to the north celestial pole kept it continuously aloft for Mediterranean and northern seafarers, Ursa Minor became an enduring symbol of steadfast orientation in both classical astronomy and maritime navigation.[1][2]
+Recorded since antiquity as the smaller companion to the Great Bear, Ursa Minor was included among Ptolemy's classical constellations and received fixed coordinate boundaries from Eugène Delporte under the IAU in 1928–1930.[1] Because the constellation's tight proximity to the north celestial pole kept it continuously aloft for Mediterranean and northern seafarers, Ursa Minor became a useful reference in classical astronomy and maritime navigation.[1][2]

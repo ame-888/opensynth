@@ -51,9 +51,9 @@ references:
     publisher: "European Southern Observatory (ESO)"
 ---
 
-**Crux** (IAU abbreviation **Cru**, genitive **Crucis**, English name **The Southern Cross**, also traditionally styled **Crux Australis**) is the smallest of the 88 modern constellations officially recognized by the [[International Astronomical Union]] (IAU). Despite its compact footprint in the deep southern sky, its four brightest stars form the brilliant **Southern Cross** asterism, making Crux one of the most celebrated celestial landmarks of the Southern Hemisphere.
+**Crux** (IAU abbreviation **Cru**, genitive **Crucis**, English name **The Southern Cross**, also traditionally styled **Crux Australis**) is the smallest of the 88 modern constellations officially recognized by the [[International Astronomical Union]] (IAU). Four of its bright stars form the Southern Cross asterism.
 
-Because the southern sky lacks a bright pole star equivalent to Polaris in [[Ursa Minor]], the long axis of Crux has served for centuries as a vital directional guide pointing toward the south celestial pole. Embedded within the rich southern band of the [[Milky Way]], the constellation also contains prominent deep-sky targets—including the dark [[Coalsack Nebula]] and the colorful Jewel Box open star cluster—and appears prominently on the national flags of Australia, Brazil, New Zealand, Papua New Guinea, and Samoa.
+Because the southern sky lacks a bright pole star equivalent to Polaris in [[Ursa Minor]], the long axis of Crux has served for centuries as a guide for finding the south celestial pole. Embedded within the rich southern band of the [[Milky Way]], the constellation also contains prominent deep-sky targets—including the dark [[Coalsack Nebula]] and the colorful Jewel Box open star cluster—and appears prominently on the national flags of Australia, Brazil, New Zealand, Papua New Guinea, and Samoa.
 
 ## Navigation
 

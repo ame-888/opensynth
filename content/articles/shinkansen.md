@@ -1,7 +1,7 @@
 ---
 title: "Shinkansen"
 slug: "shinkansen"
-summary: "Japan's network of dedicated high-speed passenger railway lines, inaugurated in 1964 with the Tokaido Shinkansen and renowned worldwide for its speed, punctuality, seismic safety systems, and zero passenger fatalities from derailments or collisions."
+summary: "Japan's network of dedicated high-speed passenger railway lines, inaugurated in 1964 with the Tokaido Shinkansen and known for its operating speeds, punctuality, and earthquake detection systems."
 category: "Everyday Life & Games"
 subcategory: "Architecture & Transport"
 quality: "Chronicle"
@@ -58,13 +58,13 @@ references:
 
 The **Shinkansen** (literally "new trunk line"), widely known in English as the **bullet train**, is Japan's network of dedicated [[High-speed rail|high-speed rail]] lines linking major cities across Honshu, Kyushu, and Hokkaido. Inaugurated in October 1964 with the Tokaido Shinkansen connecting [[Tokyo]], Nagoya, [[Kyoto]], and Osaka, it was the world's first modern commercial high-speed railway.
 
-Originally developed by the state-owned Japanese National Railways and operated since 1987 by regional companies of the privatized Japan Railways (JR) Group, the network is internationally recognized for its operational density, environmental efficiency, and safety record. Over more than six decades of service, Shinkansen trains have carried billions of passengers with minimal delays and zero passenger fatalities from onboard train collisions or derailments.
+Originally developed by the state-owned Japanese National Railways and operated since 1987 by regional companies of the privatized Japan Railways (JR) Group, the network provides frequent service and uses automated earthquake detection systems. Over more than six decades of service, Shinkansen trains have carried billions of passengers with minimal delays and zero passenger fatalities from onboard train collisions or derailments.
 
 ## History
 
 By the late 1950s, postwar economic recovery had heavily congested Japan's conventional Tokaido Main Line linking Tokyo and Osaka.[2] Under Japanese National Railways president Shinji Sogō and chief engineer Hideo Shima—with substantial technical contributions from former aeronautical engineers transferred to the Railway Technical Research Institute—Japan constructed a completely separate standard-gauge high-speed corridor engineered for distributed electric multiple-unit trains.[1][2]
 
-The 515.3-kilometer Tokaido Shinkansen opened on October 1, 1964, shortly ahead of the Tokyo Summer Olympics, operating from its first day at a commercial maximum speed of 210 kilometers per hour.[1][2] Once the ballasted track bed stabilized, travel time between Tokyo and Osaka fell to three hours and ten minutes in November 1965, holding the global benchmark for operating speed until France launched its TGV in 1981.[2] The Tokaido line's commercial profitability and ridership catalyzed national expansion westward along the San'yō Shinkansen toward Kyushu and northward across eastern and northern Honshu, with regional JR companies assuming operations after the 1987 privatization of Japanese National Railways.[1][2][6]
+The 515.3-kilometer Tokaido Shinkansen opened on October 1, 1964, shortly ahead of the Tokyo Summer Olympics, operating from its first day at a commercial maximum speed of 210 kilometers per hour.[1][2] Once the ballasted track bed stabilized, travel time between Tokyo and Osaka fell to three hours and ten minutes in November 1965.[2] The Tokaido line’s ridership and financial performance encouraged expansion westward along the San'yō Shinkansen toward Kyushu and northward across eastern and northern Honshu, with regional JR companies assuming operations after the 1987 privatization of Japanese National Railways.[1][2][6]
 
 ## Network and operations
 

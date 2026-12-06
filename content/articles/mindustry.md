@@ -42,7 +42,7 @@ references:
 
 ## Construction and combat
 
-Both factories and defenses are built from placeable blocks. Conveyor blocks accept items and pass them to adjacent blocks. Each conveyor has a limited capacity, and the game expresses its throughput in items per second. Mobile units travel through the same maps, where solid blocks and the boundary between land and water matter for finding a route. Build 146 addressed cases in which units handled those obstacles incorrectly.[1][2][3]
+Players place blocks to build factories and defenses. Conveyor blocks accept items and pass them to adjacent blocks. Each conveyor has a limited capacity, and the game expresses its throughput in items per second. Mobile units travel through the same maps, where solid blocks and the boundary between land and water matter for finding a route. Build 146 addressed cases in which units handled those obstacles incorrectly.[1][2][3]
 
 ## Game rules
 

@@ -60,9 +60,9 @@ references:
     publisher: "NASA Science"
 ---
 
-The **Milky Way** is the barred spiral galaxy that includes the Solar System. Viewed from Earth under dark skies, its densely packed stellar disk appears as a luminous, irregular band arching across the night sky, a feature whose pale glow inspired its English name and the Latin *Via Lactea*. Spanning more than 100,000 light-years in diameter, the galaxy holds hundreds of billions of stars together with vast clouds of interstellar gas, cosmic dust, and an extensive halo of dark matter.
+The **Milky Way** is the barred spiral galaxy that includes the Solar System. Viewed from Earth under dark skies, the combined light of stars in its disk appears as a pale band across the sky, giving the galaxy its English name and the Latin *Via Lactea*. Spanning more than 100,000 light-years in diameter, the galaxy holds hundreds of billions of stars together with vast clouds of interstellar gas, cosmic dust, and an extensive halo of dark matter.
 
-At its core lies the supermassive black hole [[Sagittarius A*]], situated in the direction of the constellation [[Sagittarius (constellation)|Sagittarius]]. The Sun orbits roughly 27,000 light-years from that center within a minor spiral feature known as the Orion Spur. Together with the neighboring [[Andromeda Galaxy]], the Milky Way is one of the two dominant members of the Local Group of galaxies.
+At its core lies the supermassive black hole [[Sagittarius A*]], situated in the direction of the constellation [[Sagittarius (constellation)|Sagittarius]]. The Sun orbits roughly 27,000 light-years from that center within a minor spiral feature known as the Orion Spur. Together with the neighboring [[Andromeda Galaxy]], the Milky Way is one of the two largest galaxies in the Local Group.
 
 ## Structure
 
@@ -90,6 +90,6 @@ For millennia, observers debated the nature of the pale band crossing the night 
 
 In 1918, American astronomer Harlow Shapley measured distances to globular clusters using variable stars and demonstrated that the clusters center on a distant point in Sagittarius, displacing the Solar System far from the galaxy's core.[6] Shapley initially argued during the 1920 Great Debate with Heber Curtis that the Milky Way encompassed the entire universe.[6] That view ended in 1923 and 1924, when Edwin Hubble used the 100-inch Hooker telescope at Mount Wilson Observatory to measure Cepheid variable stars in the Andromeda Nebula, proving it to be an independent galaxy far outside the Milky Way.[6]
 
-## Cosmic neighborhood
+## Local Group
 
 The Milky Way belongs to the Local Group, a gravitationally bound collection of several dozen galaxies dominated by the Milky Way and the Andromeda Galaxy, which lies roughly 2.5 million light-years away, alongside the smaller Triangulum Galaxy and numerous dwarf satellites such as the Large Magellanic Cloud.[6][7] Earlier analyses of Hubble Space Telescope measurements indicated a high likelihood of a head-on merger between the Milky Way and Andromeda in roughly 4.5 billion years.[7] A 2025 study combining updated Hubble observations with precise stellar-motion data from the European Space Agency's Gaia mission, however, incorporated the gravitational influence of the Large Magellanic Cloud and found that the probability of a Milky Way–Andromeda collision over the next 10 billion years is far more uncertain than previously concluded.[7]

@@ -65,21 +65,21 @@ references:
     publisher: "Space.com"
 ---
 
-**Cygnus** (IAU abbreviation **Cyg**, genitive **Cygni**, English name **The Swan**) is a prominent constellation of the northern sky formally recognized among the 88 constellations of the [[International Astronomical Union]] (IAU). Centered directly on the bright band of the [[Milky Way]], its core stars outline the large **Northern Cross** asterism, giving the appearance of a swan soaring southward along the Galactic plane toward [[Sagittarius (constellation)|Sagittarius]].
+**Cygnus** (IAU abbreviation **Cyg**, genitive **Cygni**, English name **The Swan**) is a northern constellation recognized by the [[International Astronomical Union]] (IAU). Centered directly on the bright band of the [[Milky Way]], its core stars outline the large **Northern Cross** asterism, giving the appearance of a swan soaring southward along the Galactic plane toward [[Sagittarius (constellation)|Sagittarius]].
 
-Anchored at its tail by the luminous supergiant **Deneb**—one of the three vertices of the **Summer Triangle**—Cygnus is celebrated among both amateur observers and astrophysicists. Its boundaries contain the striking double star **Albireo**, vast emission nebulae and supernova remnants such as the **North America Nebula** and **Veil Nebula**, and **[[Cygnus X-1]]**, the historic X-ray binary system that provided the first widely accepted observational evidence of a black hole.
+Deneb, a supergiant at the swan's tail, is one of the three stars of the Summer Triangle. The constellation also contains the double star Albireo, the North America and Veil nebulae, and [[Cygnus X-1]], one of the first systems identified as containing a black hole.
 
 ## Stars
 
-Cygnus rises high overhead across the Northern Hemisphere during summer and autumn evenings, passing near the zenith around 8 p.m. local time in October.[6] Situated along the Galactic plane between [[Cassiopeia (constellation)|Cassiopeia]] to the northeast and Aquila and Sagittarius to the south, its central upright and crossbar form the unmistakable **Northern Cross**.[6]
+Cygnus is high in the evening sky from many northern latitudes in summer and autumn.[6] Situated along the Galactic plane between [[Cassiopeia (constellation)|Cassiopeia]] to the northeast and Aquila and Sagittarius to the south, its central upright and crossbar form the unmistakable **Northern Cross**.[6]
 
 At the top of the cross (the swan's tail) shines **Deneb** (α Cygni), which pairs with Vega in Lyra and Altair in Aquila to anchor the **Summer Triangle**, one of the signature seasonal asterisms of the northern sky.[1][6] At the opposite foot of the cross (the swan's beak) sits **Albireo** (β Cygni), a celebrated optical double star that resolves easily through binoculars or a small telescope into contrasting yellowish-orange and deep blue components.[6][7]
 
 ## Cygnus X-1
 
-Cygnus holds a landmark place in modern high-energy astrophysics as the host constellation of **Cygnus X-1**, an X-ray binary system consisting of a stellar-mass black hole orbiting a massive blue companion star.[2][3] Because Cygnus X-1 became the first celestial source widely confirmed to harbor a black hole, it was famously the subject of a 1974 scientific wager placed—and later conceded—by physicist Stephen Hawking.[2][3]
+**Cygnus X-1** is an X-ray binary in Cygnus containing a stellar-mass black hole and a massive blue companion star.[2][3] Because Cygnus X-1 became the first celestial source widely confirmed to harbor a black hole, it was famously the subject of a 1974 scientific wager placed—and later conceded—by physicist Stephen Hawking.[2][3]
 
-Coordinated radio, optical, and X-ray observations involving NASA's Chandra X-ray Observatory refined measurements of Cygnus X-1's distance, spin, and mass—demonstrating a rapidly spinning black hole roughly 15 times the mass of the Sun and clarifying how massive binary stars collapse without disrupting their orbits.[2][3]
+In 2011, researchers used radio, optical, and X-ray observations to estimate the object's distance, spin, and mass. The analysis suggested that the black hole was spinning rapidly and had about 15 times the Sun's mass.[2][3]
 
 ## Deep-sky objects
 

@@ -42,7 +42,7 @@ references:
 
 ## Multiplayer
 
-The project describes matches for up to sixteen participants. Players can choose modes with different objectives, including team deathmatch and capture the flag. Players can design custom arenas alongside those supplied with the game. *[[DDraceNetwork]]*, a later project, grew out of a modification of Teeworlds.[1][3]
+A match can include up to sixteen players. Players can choose modes with different objectives, including team deathmatch and capture the flag. Players can use their own arena maps as well as those supplied with the game. *[[DDraceNetwork]]*, a later project, grew out of a modification of Teeworlds.[1][3]
 
 ## Releases
 

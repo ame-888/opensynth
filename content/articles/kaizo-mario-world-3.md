@@ -1,7 +1,7 @@
 ---
 title: "Kaizo Mario World 3"
 slug: "kaizo-mario-world-3"
-summary: "The 2012 third and final entry in T. Takemoto's Kaizo Mario World trilogy of Super Mario World ROM hacks, renowned for its elaborate conceptual stages and extreme difficulty."
+summary: "The 2012 third and final entry in T. Takemoto's Kaizo Mario World trilogy of Super Mario World ROM hacks, with stages built around platforming puzzles."
 category: "Culture & Media"
 subcategory: "Video Games"
 quality: "Chronicle"
@@ -49,7 +49,7 @@ references:
 
 ***Kaizo Mario World 3*** (also known in English-language coverage as ***Asshole Mario 3***) is a 2012 [[ROM hacking|ROM hack]] of *[[Super Mario World]]* created by Japanese designer T. Takemoto as the third and final installment of the *[[Kaizo Mario World]]* trilogy. Released roughly five years after the 2007 original and four years after *[[Kaizo Mario World 2]]* (2008), it once again featured Takemoto's friend R. Kiba playing through the stages on Japan's [[Niconico]] video-sharing platform.
 
-Widely regarded by critics and ROM-hacking historians as the most ambitious and punishing entry in Takemoto's trilogy, *Kaizo Mario World 3* shifted away from relying solely on isolated traps toward sprawling, high-concept set-piece levels—including a vertical beanstalk-clearing maze and an intricate blue-shell Rube Goldberg machine in Stage 9. Its release also marked the final major online appearance of both Takemoto and Kiba, who retired from public posting later in 2012.
+Several levels revolve around puzzles that unfold across a whole stage. These include a vertical maze involving beanstalks and a chain reaction using a blue shell in Stage 9. Its release also marked the final major online appearance of both Takemoto and Kiba, who retired from public posting later in 2012.
 
 ## Release
 
@@ -71,6 +71,6 @@ The culminating highlight is Stage 9, which pairs Koopa shell stunts and near-bl
 
 ## Legacy
 
-Critical retrospectives treat *Kaizo Mario World 3* as the culmination of T. Takemoto's six-year evolution as an underground level designer.[3] Writing in *VICE* in February 2013, Colin Snyder described the 2012 hack as "a remarkable testament to his competence as a game designer," arguing that Takemoto's mastery of *Super Mario World*'s underlying mechanics and player psychology exposed the hidden machinery beneath classic platformer conventions.[3] *IGN* similarly cited Stage 9 in 2015 as one of the premier achievements of the entire *Mario* ROM-hacking tradition, exemplifying the balance of puzzle logic, platforming execution, and dark humor.[4]
+Retrospectives in *VICE* and *IGN* discussed the third game in terms of its level design.[3] Writing in *VICE* in February 2013, Colin Snyder described the 2012 hack as "a remarkable testament to his competence as a game designer," arguing that Takemoto's mastery of *Super Mario World*'s underlying mechanics and player psychology exposed the hidden machinery beneath classic platformer conventions.[3] *IGN* similarly cited Stage 9 in 2015 as one of the premier achievements of the entire *Mario* ROM-hacking tradition, exemplifying the balance of puzzle logic, platforming execution, and dark humor.[4]
 
 In community histories of Kaizo gaming, *Kaizo Mario World 3* remains renowned as one of the steepest challenges available to *Super Mario World* players, continuing to test veteran runners more than a decade after its release.[5] Shortly after completing the *Kaizo Mario World 3* series and uploading a final *Mario Party* video featuring himself and R. Kiba, Takemoto noted that he would be attending technical school later in 2012.[5] Neither creator has maintained a public online presence since, cementing the trilogy's mythic status as the foundational canon of modern Kaizo platforming.[5]

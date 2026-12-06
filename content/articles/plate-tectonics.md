@@ -63,9 +63,9 @@ references:
     publisher: "National Oceanic and Atmospheric Administration"
 ---
 
-**Plate tectonics** is the unifying scientific theory of geology describing how Earth's rigid outer shell, the lithosphere, is segmented into large and small slabs called tectonic plates that move slowly over the hotter, more ductile asthenosphere beneath them. Interactions along the margins of these plates account for the global distribution of earthquakes, volcanic arcs, deep-ocean trenches, mid-ocean ridges, and major mountain belts.
+**Plate tectonics** is the unifying scientific theory of geology describing how Earth's rigid outer shell, the lithosphere, is divided into plates that move over the more ductile asthenosphere. Interactions along the margins of these plates account for the global distribution of earthquakes, volcanic arcs, deep-ocean trenches, mid-ocean ridges, and major mountain belts.
 
-Building on [[Alfred Wegener]]'s early twentieth-century hypothesis of continental drift and mid-century discoveries of seafloor spreading and [[Subduction|subduction]], plate tectonics achieved broad scientific consensus in the late 1960s. Moving at rates comparable to fingernail growth—typically a few centimeters per year—the plates continually assemble and break apart continents while recycling oceanic crust back into Earth's mantle over hundreds of millions of years.
+Building on [[Alfred Wegener]]'s early twentieth-century hypothesis of continental drift and mid-century discoveries of seafloor spreading and [[Subduction|subduction]], plate tectonics gained broad acceptance in the late 1960s. Moving at rates comparable to fingernail growth—typically a few centimeters per year—the plates continually assemble and break apart continents while recycling oceanic crust back into Earth's mantle over hundreds of millions of years.
 
 ## Earth's lithosphere
 

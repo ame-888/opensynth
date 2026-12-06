@@ -62,7 +62,7 @@ references:
 
 The **Amazon rainforest**, also known as **Amazonia**, is the largest tropical rainforest on Earth, occupying the drainage basin of the [[Amazon River]] and its tributaries across northern [[South America]]. Spanning roughly six million square kilometers from the Atlantic coast to the foothills of the [[Andes]], the forest lies primarily within Brazil while extending into neighboring South American nations.
 
-Recognized as one of the planet's richest biological reservoirs, the biome sustains extraordinary concentrations of plant, bird, reptile, amphibian, primate, and insect life. Beyond its ecological diversity, the rainforest plays a central role in moderating global greenhouse gas concentrations and cycling continental rainfall, while supporting tens of millions of residents, including hundreds of Indigenous communities whose territories help preserve intact forest cover.
+The rainforest supports a wide diversity of plants, insects, and vertebrates. The forest stores carbon and influences rainfall across South America. Tens of millions of people live in the Amazon region, including Indigenous communities whose territories help preserve forest cover.
 
 ## Geography
 

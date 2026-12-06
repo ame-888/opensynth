@@ -68,9 +68,9 @@ references:
     publisher: "Google DeepMind"
 ---
 
-**Chess** is a two-player abstract strategy board game played on a checkered board of 64 squares arranged in an eight-by-eight grid. Each player commands 16 pieces—a king, a queen, two rooks, two bishops, two knights, and eight pawns—moving alternately with the objective of placing the opponent's king under inescapable attack, known as checkmate.
+**Chess** is a two-player abstract strategy board game played on a checkered board of 64 squares arranged in an eight-by-eight grid. Each player starts with a king, a queen, two rooks, two bishops, two knights, and eight pawns. Players take turns moving, with the aim of checkmating the opposing king, which occurs when it is under attack and the player has no legal move to escape that attack.
 
-Descended from the ancient Indian game of chaturanga and shaped through Persian, Islamic, and medieval European traditions, chess evolved over centuries into a globally standardized competitive sport governed by the International Chess Federation ([[FIDE]]). Beyond its cultural reach—spanning tens of millions of players and more than 60 million games played daily—chess has served as a foundational model in mathematical [[Game theory|game theory]] and artificial intelligence research.
+Descended from the ancient Indian game of chaturanga and shaped through Persian, Islamic, and medieval European traditions, chess evolved over centuries into a globally standardized competitive sport governed by the International Chess Federation ([[FIDE]]). Chess has also served as a model for research in [[Game theory|game theory]] and artificial intelligence.
 
 ## Rules and gameplay
 
@@ -100,7 +100,7 @@ Because chess contains no hidden information and no chance elements, mathematici
 
 ### Computer chess
 
-Mid-twentieth-century computing pioneers viewed chess as an ideal laboratory for exploring machine intelligence.[8] In 1947, before general-purpose electronic computers were widely available, [[Alan Turing]] designed one of the earliest theoretical chess programs and tested it by hand with paper and pencil, acting as the computer himself.[8] Shortly afterward, Claude Shannon analyzed two enduring frameworks for game-tree search: "Type A" strategies exploring all moves to a fixed depth and "Type B" strategies using domain knowledge to search promising branches more deeply.[8]
+Mid-twentieth-century computing pioneers viewed chess as an ideal laboratory for exploring machine intelligence.[8] Before general-purpose electronic computers were widely available, [[Alan Turing]] helped devise an early chess program and tested its instructions by hand.[8] Shortly afterward, Claude Shannon analyzed two enduring frameworks for game-tree search: "Type A" strategies exploring all moves to a fixed depth and "Type B" strategies using domain knowledge to search promising branches more deeply.[8]
 
 Decades of algorithmic and hardware progress culminated in IBM's custom chess supercomputer Deep Blue.[9] After losing a six-game match to reigning world champion Garry Kasparov in Philadelphia in February 1996, an upgraded Deep Blue defeated Kasparov in a May 1997 rematch in New York City, becoming the first computer system to beat a reigning world chess champion in a match under standard tournament time controls.[9] Following the match, Deep Blue was retired to the Smithsonian Institution while IBM applied its parallel-computing lessons to broader supercomputing initiatives.[9]
 

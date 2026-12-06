@@ -1,7 +1,7 @@
 ---
 title: "Portuguese Water Dog"
 slug: "portuguese-water-dog"
-summary: "A robust, water-loving Portuguese working breed historically employed by Algarve fishermen to herd fish and retrieve gear, rescued from near-extinction in the 1930s and pivotal in canine skeletal and coat genetics research."
+summary: "A Portuguese working dog breed historically employed by Algarve fishermen to herd fish and retrieve gear, rescued from near-extinction in the 1930s and pivotal in canine skeletal and coat genetics research."
 category: "Science & Nature"
 subcategory: "Biology & Genetics"
 quality: "Chronicle"
@@ -57,7 +57,7 @@ After modern fishing methods reduced the need for maritime working dogs, the Por
 
 ## History
 
-Historical hypotheses trace the ancestors of the Portuguese Water Dog either to ancient coastal Iberian working dogs shaped by Roman, Visigothic, and Moorish influences, or to early herding and water-dog lineages migrating westward across Eurasia and North Africa into the Iberian Peninsula.[3] Whatever its earliest ancestry, the breed became deeply embedded in Portuguese coastal fishing communities—particularly in the southern Algarve region—where the dogs herded fish into nets, retrieved lost tackle and broken rigging from rough surf, and carried messages between boats and shore.[2][3]
+Historical hypotheses trace the ancestors of the Portuguese Water Dog either to ancient coastal Iberian working dogs shaped by Roman, Visigothic, and Moorish influences, or to early herding and water-dog lineages migrating westward across Eurasia and North Africa into the Iberian Peninsula.[3] Whatever its earliest ancestry, the breed worked alongside fishermen in Portuguese coastal communities—particularly in the southern Algarve region—where the dogs herded fish into nets, retrieved lost tackle and broken rigging from rough surf, and carried messages between boats and shore.[2][3]
 
 As fishing fleets modernized, the breed declined sharply.[3] In the 1930s, Portuguese shipping magnate Vasco Bensaude launched a conservation search across the Algarve, acquiring working dogs directly from fishermen—most notably a foundation male named Leão, who became the archetype for Bensaude's Algarbiorum Kennel and the modern breed standard.[3] Bensaude bred the dogs for nearly three decades until his death in 1957, after which associates safeguarded the bloodlines.[3]
 

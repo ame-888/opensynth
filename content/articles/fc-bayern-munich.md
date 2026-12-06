@@ -64,9 +64,9 @@ references:
     publisher: "Premier League"
 ---
 
-**FC Bayern Munich** (*Fußball-Club Bayern München e.V.*, commonly known as **Bayern Munich** or **FC Bayern**) is a professional [[Association football|association football]] club based in Munich, Bavaria, Germany. Founded on February 27, 1900 by 17 breakaway members of a Munich gymnastics club, Bayern plays in the [[Bundesliga]] and has contested its home matches at the Allianz Arena since 2005.
+**FC Bayern Munich** (*Fußball-Club Bayern München e.V.*, commonly known as **Bayern Munich** or **FC Bayern**) is a professional [[Association football|association football]] club based in Munich, Bavaria, Germany. Founded on February 27, 1900 by 17 breakaway members of a Munich gymnastics club, Bayern plays in the [[Bundesliga]] and has played its home matches at the Allianz Arena since 2005.
 
-Bayern Munich is the most successful club in German football history, holding national records of 35 German top-flight championships (including 34 Bundesliga titles) and 21 DFB-Pokal (DFB Cup) trophies, alongside six European Cup / [[UEFA Champions League]] titles—trailing only [[Real Madrid CF]] and [[AC Milan]] in Europe's premier club competition. One of the world's largest member-owned sports clubs with over 380,000 registered members, Bayern is also one of only two European clubs, along with [[FC Barcelona]], to have achieved two continental trebles.
+Bayern Munich is the most successful club in German football history, holding national records of 35 German top-flight championships (including 34 Bundesliga titles) and 21 DFB-Pokal (DFB Cup) trophies, alongside six European Cup and [[UEFA Champions League]] titles. One of the world's largest member-owned sports clubs with over 380,000 registered members, Bayern is also one of only two European clubs, along with [[FC Barcelona]], to have achieved two continental trebles.
 
 ## History
 
@@ -82,9 +82,9 @@ The promoted trio of Beckenbauer, Müller, and Maier propelled Bayern to the sum
 
 ### Two trebles
 
-Following a stoppage-time defeat to [[Manchester United F.C.]] in the 1999 Champions League final,[8] Bayern entered an unprecedented stretch of domestic and continental dominance in the 2010s.[1] Under manager Jupp Heynckes in 2012–13, Bayern won its first continental treble—claiming the Bundesliga, DFB Cup, and UEFA Champions League against Borussia Dortmund—which inaugurated a streak of 11 consecutive Bundesliga titles running through 2022–23.[1] Under head coach Hansi Flick in 2019–20, Bayern captured its sixth European Cup and second treble, matching Barcelona as the only European club with two continental trebles.[1]
+Bayern lost the 1999 Champions League final to [[manchester-united-fc|Manchester United F.C.]] after conceding twice in stoppage time.[8] Under manager Jupp Heynckes in 2012–13, Bayern won its first continental treble—claiming the Bundesliga, DFB Cup, and UEFA Champions League against Borussia Dortmund—which inaugurated a streak of 11 consecutive Bundesliga titles running through 2022–23.[1] Under head coach Hansi Flick in 2019–20, Bayern captured its sixth European Cup and second treble, matching Barcelona as the only European club with two continental trebles.[1]
 
-### The Kompany era
+### Recent years
 
 Under head coach Vincent Kompany in the 2025–26 season, Bayern clinched its 35th German championship (34th Bundesliga title), suffering only a single league defeat all season before parading the *Meisterschale* at Munich's Marienplatz.[3][4] On May 23, 2026, Bayern defeated VfB Stuttgart 3–0 in Berlin behind a second-half hat-trick from striker Harry Kane to lift a record 21st DFB Cup and complete the domestic double while scoring in every competitive match of the campaign.[5][6] Kane topped the Bundesliga scoring chart for a third straight season with 36 league goals and went on to win the 2026 Ballon d'Or in October 2026, while winger Michael Olise was named 2025–26 Bundesliga Player of the Season.[4][7]
 

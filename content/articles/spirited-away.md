@@ -63,7 +63,7 @@ references:
 
 ***Spirited Away*** (Japanese: *Sen to Chihiro no Kamikakushi*) is a 2001 Japanese animated fantasy film written and directed by [[Hayao Miyazaki]], produced by Toshio Suzuki, and animated by [[Studio Ghibli]]. Featuring an orchestral score by longtime Miyazaki collaborator [[Joe Hisaishi]], the film follows ten-year-old Chihiro Ogino, who enters a hidden spirit world while moving to a new town and must work in a bathhouse ruled by the sorceress Yubaba to restore her parents after they are transformed into pigs.
 
-Released in Japan in July 2001, *Spirited Away* became the highest-grossing film in Japanese box-office history, a record it held for nearly two decades. It drew widespread international critical acclaim for its hand-drawn visual craft, coming-of-age narrative, and engagement with Japanese folklore and Shinto imagery. The film became the first animated feature to win the Golden Bear at the Berlin International Film Festival and won the Academy Award for Best Animated Feature in 2003, cementing Studio Ghibli's global reputation and inspiring a major theatrical stage adaptation in 2022.
+Released in Japan in July 2001, *Spirited Away* became the highest-grossing film in Japanese box-office history, a record it held for nearly two decades. Critics praised its hand-drawn animation, coming-of-age story, and use of Japanese folklore and Shinto imagery. The film became the first animated feature to win the Golden Bear at the Berlin International Film Festival and won the Academy Award for Best Animated Feature in 2003. A stage adaptation premiered in 2022.
 
 ## Plot
 
@@ -87,7 +87,7 @@ Critics frequently noted how *Spirited Away* adapts coming-of-age archetypes rem
 
 ## Reception
 
-Following its Japanese theatrical release on July 20, 2001, *Spirited Away* became an unprecedented commercial phenomenon, eventually accumulating ¥31.68 billion in Japan (including a 2020 theatrical re-release).[5] It remained the highest-grossing film in Japanese box-office history for 19 years until *Demon Slayer: Kimetsu no Yaiba – The Movie: Mugen Train* surpassed its record in December 2020.[5]
+Following its Japanese theatrical release on July 20, 2001, *Spirited Away* eventually grossed ¥31.68 billion in Japan (including a 2020 theatrical re-release).[5] It remained the highest-grossing film in Japanese box-office history for 19 years until *Demon Slayer: Kimetsu no Yaiba – The Movie: Mugen Train* surpassed its record in December 2020.[5]
 
 International festival juries and critics responded with comparable enthusiasm. At the 2002 Berlin International Film Festival, *Spirited Away* became the first animated feature to win the Golden Bear.[3][4] In the United States, it received best animated film honors from the Los Angeles Film Critics Association, the National Board of Review, and the 30th Annie Awards, before winning the Academy Award for Best Animated Feature at the 75th Academy Awards in 2003.[3][4] Reviewers for *Sight and Sound* highlighted the film's hand-drawn worldbuilding and eye-level immersion in Chihiro's experience, helping broaden Western recognition of Japanese animation as a major cinematic medium.[2]
 

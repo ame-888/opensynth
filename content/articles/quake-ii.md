@@ -43,7 +43,7 @@ references:
     publisher: "NVIDIA"
 ---
 
-***Quake II*** is a 1997 first-person shooter by id Software. The studio published the original source under the GNU General Public License, and documentation for the 2023 rerelease describes changes to the interface used by modifications.
+***Quake II*** is a 1997 first-person shooter by id Software. The studio published the original source under the GNU General Public License, and the 2023 rerelease changed the interface used by game modifications.
 
 ## The source release
 
@@ -53,6 +53,6 @@ The public source release documents the original game's code at version 3.19. Th
 
 NVIDIA released *Quake II RTX* in June 2019. The edition applies path-traced lighting to the 1997 game and builds on Christoph Schied's Q2VKPT branch of the open-source engine. Its renderer adds dynamic lighting and reflections on surfaces such as water and glass. The original id Software game data remains separately licensed.[3][4]
 
-## The 2023 rerelease
+## 2023 rerelease
 
 The rerelease combined the game modules and changed the interface between the server and the game code. It also introduced a small client-side game module that lets modifications change some behavior that was previously fixed in the client. The game's internal logic was adjusted to run at 40 updates per second, up from 10 in the original. The developers explain that older modifications can require changes to work with the new interface.[2]

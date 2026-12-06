@@ -58,7 +58,7 @@ references:
 
 **Iceland** is a Nordic island nation in the North Atlantic Ocean situated just south of the Arctic Circle. Spanning roughly 103,000 square kilometers with a population of nearly 395,000, it is among Europe's most sparsely populated sovereign states, with the majority of residents living in and around the southwestern capital of [[Reykjavík]].
 
-Geologically young and exceptionally active, Iceland sits directly atop the Mid-Atlantic Ridge, where the divergence of the North American and Eurasian tectonic plates drives volcanic eruptions, rift canyons, and abundant geothermal reservoirs. Historically anchored by the founding of the [[Althing]] open-air parliament at Þingvellir in 930, modern Iceland combines a parliamentary republic and diversified service, fisheries, and tourism economy with an electricity and heating system supplied almost entirely by hydropower and geothermal energy.
+Iceland lies on the Mid-Atlantic Ridge, where the divergence of the North American and Eurasian tectonic plates drives volcanic eruptions, rift canyons, and abundant geothermal reservoirs. Iceland is a parliamentary republic whose legislature, the [[Althing]], traces its origins to an assembly founded at Þingvellir in 930. Hydropower and geothermal energy supply nearly all its electricity, and geothermal heat is widely used in buildings.
 
 ## Geography and geology
 

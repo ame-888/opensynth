@@ -1,7 +1,7 @@
 ---
 title: "Hypatia"
 slug: "hypatia"
-summary: "A late-antique Neoplatonist philosopher, astronomer, and mathematician in Roman Alexandria whose scholarship and murder in 415 CE made her an enduring symbol of classical learning."
+summary: "A mathematician, astronomer, and Neoplatonist philosopher who taught in Alexandria and was murdered in 415 CE."
 category: "People & Biographies"
 subcategory: "Historical Figures"
 quality: "Chronicle"
@@ -56,7 +56,7 @@ references:
 
 **Hypatia** (also known as **Hypatia of Alexandria**; c. 350–370 – March 415 CE) was a Greek mathematician, astronomer, and philosopher who lived and taught in [[Alexandria]], Egypt, then part of the Eastern Roman Empire. She is the earliest female mathematician whose life and scholarly career are reasonably well documented in surviving historical sources.
 
-Widely respected as a charismatic teacher of [[Neoplatonism]] and an editor of classical mathematical treatises, Hypatia attracted both pagan and Christian pupils from across the eastern Mediterranean. In March 415 CE, during a bitter political struggle between Alexandria's Roman prefect Orestes and its Christian patriarch Cyril, she was murdered by a mob of Christian zealots—an event that shocked late-antique observers and transformed her into an enduring symbol of intellectual inquiry.
+Hypatia taught [[Neoplatonism]], worked on classical mathematical treatises, and attracted pagan and Christian pupils. A Christian mob murdered her in March 415 CE amid a dispute between Orestes, the Roman prefect, and Cyril, the bishop of Alexandria. Historians debate Cyril’s responsibility for the killing.
 
 ## Early life
 

@@ -1,7 +1,7 @@
 ---
 title: "Shiba Inu"
 slug: "shiba-inu"
-summary: "An ancient small Japanese spitz-type hunting dog recognized as a Natural Monument of Japan in 1936, known for its compact fox-like build, double coat with urajiro markings, and independent temperament."
+summary: "A small Japanese hunting dog with a curled or sickle-shaped tail and a double coat, designated a Natural Monument in 1936."
 category: "Science & Nature"
 subcategory: "Biology & Genetics"
 quality: "Chronicle"
@@ -49,7 +49,7 @@ references:
 
 The **Shiba Inu** (officially registered as the **Shiba** by the [[Fédération Cynologique Internationale]]) is a small, agile hunting [[Dog|dog]] breed native to Japan. The smallest of Japan's six original indigenous [[Spitz|spitz]]-type breeds, it is distinguished by its compact muscular frame, triangular pricked ears, tightly curled or sickle-shaped tail, and dense double coat bearing pale *urajiro* countershading.
 
-Genomic analyses classify the Shiba Inu as an ancient basal spitz lineage closely related to early East Eurasian domestic dogs. Designated a Natural Monument of Japan in 1936 after facing near-extinction during rapid Westernization and again in the aftermath of World War II, the breed recovered through dedicated conservation programs and has since become Japan's most popular companion dog as well as a widely recognized global breed.
+Genetic studies distinguish the Shiba from many modern European dog breeds. Japan designated the Shiba a Natural Monument in 1936. The breed declined during and after World War II and recovered through breeding programs.
 
 ## History
 
@@ -67,9 +67,9 @@ Its weather-resistant double coat pairs a harsh, straight outer guard coat with 
 
 ## Genetics
 
-Whole-genome sequencing studies confirm that the Shiba Inu represents a primitive, basal Japanese spitz lineage highly divergent from modern European breeds, comparable in phylogenetic distinctiveness to other ancient breeds such as the [[Basenji]].[5]
+Whole-genome comparisons place the Shiba Inu on a branch distinct from many modern European breeds. The [[Basenji]] is another example of a breed on a distinct branch.[5]
 
-In recent decades, selective breeding within pure Shiba Inu stock in Japan has produced a smaller companion variety known as the **Mame Shiba** ("bean Shiba"), standing 34 cm or less at the withers and recognized by the Kennel Club of Japan though not by the AKC or FCI.[5] A 2021 pooled whole-genome sequencing study in *Frontiers in Genetics* comparing 59 standard Shiba Inus and 35 Mame Shiba Inus identified over 13.6 million genetic variants and 12 selective-sweep genomic windows overlapping nine candidate genes—including *PRDM16*, previously implicated in mammalian body size—highlighting how targeted artificial selection rapidly reshapes morphology within a basal breed.[5]
+In recent decades, selective breeding within pure Shiba Inu stock in Japan has produced a smaller companion variety known as the **Mame Shiba** ("bean Shiba"), standing 34 cm or less at the withers and recognized by the Kennel Club of Japan though not by the AKC or FCI.[5] A 2021 pooled whole-genome sequencing study in *Frontiers in Genetics* comparing 59 standard Shiba Inus and 35 Mame Shiba Inus identified over 13.6 million genetic variants and 12 selective-sweep genomic windows overlapping nine candidate genes—including *PRDM16*, previously implicated in mammalian body size—identifying regions that might be associated with selection for smaller body size.[5]
 
 ## Temperament
 

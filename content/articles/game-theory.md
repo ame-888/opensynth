@@ -57,7 +57,7 @@ references:
     publisher: "Nature (Maynard Smith & Price)"
 ---
 
-**Game theory** is a branch of applied mathematics concerned with the analysis of strategic interaction, in which the outcome for each participant depends not only on their own actions but also on the choices made by other agents. Unlike single-agent optimization problems against a passive environment, games require each player to anticipate the incentives, information, and responses of counterparts who are simultaneously doing the same.
+**Game theory** is a branch of applied mathematics that studies strategic interactions, in which each participant's outcome depends on the choices of others as well as their own. A model specifies what the participants know, what they can do, and how their choices affect the outcome.
 
 Formalized as a general mathematical discipline by John von Neumann and Oskar Morgenstern in 1944 and transformed by John Forbes Nash Jr.'s equilibrium theory in 1950, game theory has become a foundational framework across economics, political science, computer science, philosophy, and evolutionary biology. Its theoretical advances have been recognized with multiple Nobel Memorial Prizes in Economic Sciences, including awards in 1994 and 2005.
 
@@ -69,7 +69,7 @@ Informal analyses of strategic competition appeared in economic thought during t
 
 The field coalesced as a unified discipline in 1944, when von Neumann and economist Oskar Morgenstern published *Theory of Games and Economic Behavior* through Princeton University Press.[1][2] Their treatise introduced axiomatic expected utility theory, formalized extensive-form and normal-form games, and analyzed cooperative coalitions, arguing that economic behavior resembled multi-player games rather than the mechanics of a disinterested physical system.[1][2]
 
-### Non-cooperative turn
+### Non-cooperative games
 
 Early game theory focused largely on strictly competitive zero-sum settings or cooperative games where players could sign binding agreements.[1][4] In a landmark 1950 paper in the *Proceedings of the National Academy of Sciences* and his Princeton doctoral dissertation, John F. Nash Jr. shifted the discipline toward non-cooperative games—situations involving mixed motives of conflict and shared interest without enforceable contracts.[3][4] Nash defined an equilibrium concept applicable to any finite number of players and proved using fixed-point methods that every finite game has at least one such equilibrium in mixed strategies.[3][4]
 

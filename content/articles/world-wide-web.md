@@ -63,9 +63,9 @@ references:
     publisher: "Internet Engineering Task Force"
 ---
 
-The **World Wide Web** (commonly abbreviated as **WWW** or simply **the Web**) is a global information system operating over the Internet in which documents, multimedia resources, and interactive applications are identified by Uniform Resource Locators (URLs) and connected through hypertext links. Invented in 1989 by British computer scientist [[Tim Berners-Lee]] while working at [[CERN]], the European particle physics laboratory near Geneva, the Web merged existing computer networking with hypertext to create a universal publishing and retrieval space.
+The **World Wide Web** (commonly abbreviated as **WWW** or simply **the Web**) is a global information system operating over the Internet in which documents, multimedia resources, and interactive applications are identified by Uniform Resource Locators (URLs) and connected through hypertext links. Invented in 1989 by British computer scientist [[Tim Berners-Lee]] while working at [[CERN]], the European particle physics laboratory near Geneva, the Web merged existing computer networking with hypertext so users could publish and retrieve linked documents.
 
-Although frequently conflated with the Internet in everyday speech, the World Wide Web is an application layer built atop the Internet's underlying packet-switched protocols. Following CERN's decision to place the core Web software into the public domain in April 1993 and the rapid spread of graphical web browsers later that year, the Web grew from a scientific documentation tool into the primary public interface for global communication, commerce, publishing, and software delivery.
+The Web uses the Internet to transfer resources between browsers and servers. Following CERN's decision to place the core Web software into the public domain in April 1993 and the rapid spread of graphical web browsers later that year, the Web grew from a scientific documentation tool into a platform for communication, commerce, publishing, and software distribution.
 
 ## Origins
 

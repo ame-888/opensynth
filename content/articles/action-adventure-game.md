@@ -66,9 +66,9 @@ references:
     publisher: "The Strong National Museum of Play"
 ---
 
-An **action-adventure game** is a video game genre that combines the real-time physical challenges of action games—such as timing, combat, and spatial traversal—with the sustained exploration, inventory management, narrative progression, and puzzle solving associated with adventure games. Originating in late-1970s console adaptations of text adventures such as *[[Colossal Cave Adventure]]*, the genre spans both two-dimensional and three-dimensional perspectives across a wide spectrum of camera angles and subgenres.
+An **action-adventure game** is a video game genre that combines real-time challenges such as combat and navigating obstacles with exploration, puzzles, and other elements of adventure games. Originating in late-1970s console adaptations of text adventures such as *[[Colossal Cave Adventure]]*, the genre spans both two-dimensional and three-dimensional perspectives across a wide spectrum of camera angles and subgenres.
 
-The format solidified on home consoles during the mid-1980s with titles such as Nintendo's *[[The Legend of Zelda]]* and *Metroid*, which paired non-linear world exploration with item-gated progression. Over subsequent decades, action-adventure frameworks expanded into survival horror, 3D open-world sandboxes, Soulslikes, and side-scrolling [[Metroidvania]] games such as *[[Hollow Knight]]*.
+The genre took shape on home consoles in the mid-1980s with titles such as Nintendo's *[[The Legend of Zelda]]* and *Metroid*, which paired non-linear world exploration with item-gated progression. Later action-adventure games have included survival horror, 3D open-world games, Soulslikes, and side-scrolling [[Metroidvania]] games such as *[[Hollow Knight]]*.
 
 ## Definition
 
@@ -92,7 +92,7 @@ That same year, Nintendo released *Metroid* (1986), combining side-scrolling pla
 
 Although large publishers shifted heavily toward three-dimensional projects in the early 2000s, independent developers sustained and modernized 2D action-adventures through titles such as *Cave Story* (2004), *Guacamelee!* (2013), and Team Cherry's *Hollow Knight* (2017).[1][5] *Hollow Knight: Silksong* later won Best Action/Adventure Game at The Game Awards 2025.[6]
 
-## 3D and subgenres
+## 3D games
 
 The adoption of real-time polygonal 3D graphics in the mid-1990s diversified the genre into specialized branches defined by camera control, atmosphere, and spatial freedom.[1][7][8] In 1996, British studio Core Design released *Tomb Raider*, translating *Prince of Persia*-style precision acrobatics and archaeological puzzle solving into third-person 3D environments led by protagonist Lara Croft; original sales reached 7 million units ahead of its 2018 World Video Game Hall of Fame induction.[7] That same year, Capcom's *Resident Evil*, directed by Shinji Mikami, popularized **survival horror**, combining fixed camera angles, limited ammunition, and mansion puzzle unlocking—building on earlier experiments like *Alone in the Dark*—to surpass 5 million copies sold before entering the Hall of Fame in 2024.[1][8]
 

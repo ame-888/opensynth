@@ -54,9 +54,9 @@ references:
     publisher: "NASA Science"
 ---
 
-**Scorpius** (IAU abbreviation **Sco**, genitive **Scorpii**, English name **The Scorpion**) is one of the brightest and most visually distinctive constellations in the night sky, forming a sweeping J-shaped hook that closely resembles its namesake arachnid. Officially recognized among the 88 constellations of the [[International Astronomical Union]] (IAU), it is one of the thirteen astronomical constellations of the [[Zodiac|zodiac]] crossed by the ecliptic path of the Sun, Moon, and planets.
+**Scorpius** (IAU abbreviation **Sco**, genitive **Scorpii**, English name **The Scorpion**) is a southern constellation whose bright stars trace a curved shape resembling a scorpion's tail. Officially recognized among the 88 constellations of the [[International Astronomical Union]] (IAU), it is one of thirteen constellations crossed by the ecliptic, the Sun’s apparent annual path through the [[Zodiac|zodiac]].
 
-Positioned in the southern sky immediately adjacent to [[Sagittarius (constellation)|Sagittarius]] and the rich central star fields of the Milky Way, Scorpius is anchored at its heart by the fiery red supergiant **[[Antares]]**. In addition to its bright curving tail and stinger, the constellation hosts rich star clusters—including Messier 4, the closest globular cluster to Earth, and Messier 7, the southernmost entry in Charles Messier's catalog.
+Positioned in the southern sky immediately adjacent to [[Sagittarius (constellation)|Sagittarius]] and the rich central star fields of the Milky Way, Scorpius contains the red supergiant [[Antares]], its brightest star. In addition to its bright curving tail and stinger, the constellation hosts rich star clusters—including Messier 4, one of the nearest globular clusters, and Messier 7, the southernmost entry in Charles Messier's catalog.
 
 ## Visibility
 
@@ -64,13 +64,13 @@ Scorpius is a highlight of Northern Hemisphere summer evenings and Southern Hemi
 
 ## Antares
 
-The brightest star in Scorpius is **Antares** (α Scorpii), an enormous, comparatively cool red supergiant glowing with a vivid reddish hue at the scorpion's heart.[3] Because Antares is in the late evolutionary phase of a massive star, astronomers expect it to end its life in a supernova explosion.[3]
+The brightest star in Scorpius is **Antares** (α Scorpii), a red supergiant.[3] Because Antares is in the late evolutionary phase of a massive star, astronomers expect it to end its life in a supernova explosion.[3]
 
 In August 2017, an international team led by astronomer Keiichi Ohnaka used the European Southern Observatory's Very Large Telescope Interferometer (VLTI) at Paranal Observatory in Chile to reconstruct the most detailed image ever produced of the surface and atmosphere of a star other than the Sun.[3] The interferometric observations also yielded the first velocity map of gas turbulence within another star's atmosphere, revealing unexpected vigorous convection currents within Antares's extended outer envelope.[3]
 
 ## Deep-sky objects
 
-Because Scorpius straddles the dense southern band of the Milky Way just west of the Galactic Center in Sagittarius, it is packed with prominent globular and open star clusters.[4][5] Adjacent to Antares lies **Messier 4 (M4)**, the closest globular cluster to Earth at roughly 5,500 light-years; discovered in 1746 by Jean-Philippe Loys de Chéseaux, it gathers over 100,000 stars, including up to 40,000 predicted white dwarfs.[4] Near the scorpion's stinger shine two bright naked-eye open clusters: **Messier 7** ("Ptolemy's Cluster," recorded by Claudius Ptolemy around 130 CE, cataloged by Messier in May 1764, and the southernmost entry in the Messier catalog) alongside the neighboring **Messier 6**, widely known as the Butterfly Cluster.[5]
+Because Scorpius straddles the dense southern band of the Milky Way just west of the Galactic Center in Sagittarius, it contains several open and globular star clusters.[4][5] Adjacent to Antares lies **Messier 4 (M4)**, one of the nearest globular clusters, at roughly 5,500 light-years; discovered in 1746 by Jean-Philippe Loys de Chéseaux, it gathers over 100,000 stars, including up to 40,000 predicted white dwarfs.[4] Near the scorpion's stinger shine two bright naked-eye open clusters: **Messier 7** ("Ptolemy's Cluster," recorded by Claudius Ptolemy around 130 CE, cataloged by Messier in May 1764, and the southernmost entry in the Messier catalog) alongside the neighboring **Messier 6**, widely known as the Butterfly Cluster.[5]
 
 ## History
 

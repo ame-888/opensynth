@@ -1,7 +1,7 @@
 ---
 title: "Antikythera mechanism"
 slug: "antikythera-mechanism"
-summary: "An ancient Greek hand-powered bronze geared device from the second or first century BCE that computed astronomical positions, calendar cycles, and eclipses."
+summary: "An ancient Greek geared instrument used to display astronomical cycles, track calendars, and predict eclipses."
 category: "Technology & Computing"
 subcategory: "Hardware & Electronics"
 quality: "Monograph"
@@ -61,7 +61,7 @@ references:
 
 The **Antikythera mechanism** is an ancient Greek hand-powered bronze astronomical calculator constructed during the Hellenistic period, generally dated to the second or early first century BCE. Recovered from a Roman-era shipwreck off the Greek island of Antikythera in 1900–1901, the corroded artifact survives as 82 fragments containing 30 distinct bronze gearwheels housed originally inside a shoebox-sized wooden case.
 
-Widely regarded as the earliest known mechanical [[Analog computer|analog computer]], the device translated ancient Greek geometry and Babylonian astronomical cycles into interlocking gear ratios to calculate the motions of the Sun, Moon, and planets, track lunisolar calendars and Panhellenic athletic festivals, and predict solar and lunar eclipses. No surviving geared mechanism of comparable mechanical complexity is known until the astronomical cathedral clocks of medieval Europe more than a millennium later.
+The device is often described as the earliest known mechanical [[Analog computer|analog computer]]. Its gears tracked the Sun and Moon, marked calendar and athletic cycles, and predicted eclipses. Reconstructions suggest that the front display also showed the positions of the five planets visible to the naked eye. No surviving geared mechanism of comparable mechanical complexity is known until the astronomical cathedral clocks of medieval Europe more than a millennium later.
 
 ## Discovery
 
@@ -83,13 +83,13 @@ The lower rear spiral represented the 223-month Babylonian **Saros cycle** (roug
 
 ### Gearing
 
-The mechanism's internal bronze gears were cut with fine triangular teeth and mounted across overlapping trains to compute non-uniform astronomical motions.[3][7] Most remarkably, high-resolution imaging revealed an epicyclic gear train fitted with an off-axis pin-and-slot linkage that reproduced the variable apparent speed of the Moon across the sky caused by its elliptical orbit—a physical realization of the lunar anomaly theory formulated by the second-century BCE astronomer [[Hipparchus]].[3] Because the front planetary gearing is largely lost, researchers continue to analyze how the original front display operated; a 2021 University College London reconstruction proposed a compact concentric ring system totaling 69 gears across the full machine, while a 2025 mechanical simulation cautioned that triangular tooth geometry and manufacturing tolerances could have caused frequent jamming unless corrosion has distorted modern measurements.[6][7]
+The mechanism's internal bronze gears were cut with fine triangular teeth and mounted across overlapping trains to compute non-uniform astronomical motions.[3][7] High-resolution imaging revealed a pin-and-slot linkage in an epicyclic gear train. It reproduced changes in the Moon’s apparent speed and is consistent with a lunar model associated with the second-century BCE astronomer [[Hipparchus]].[3] Because the front planetary gearing is largely lost, researchers continue to analyze how the original front display operated; a 2021 University College London reconstruction proposed a compact concentric ring system totaling 69 gears across the full machine, while a 2025 mechanical simulation cautioned that triangular tooth geometry and manufacturing tolerances could have caused frequent jamming unless corrosion has distorted modern measurements.[6][7]
 
 ## Research
 
 ### Early studies
 
-Modern understanding of the device began in the 1950s with Yale historian of science Derek de Solla Price, who collaborated with Greek radiologist Charalampos Karakalos to obtain the first X-ray and gamma-ray radiographs of the corroded fragments.[1][2] Price published his landmark 1974 monograph *Gears from the Greeks* through the American Philosophical Society, establishing that the artifact was a Hellenistic astronomical calendar computer dating to roughly the first century BCE.[2] Subsequent work by curator Michael Wright corrected parts of Price's gearing model and demonstrated that the rear dials were spirals rather than simple concentric rings.[1][3]
+Modern understanding of the device began in the 1950s with Yale historian of science Derek de Solla Price, who collaborated with Greek radiologist Charalampos Karakalos to obtain the first X-ray and gamma-ray radiographs of the corroded fragments.[1][2] Price published his 1974 monograph *Gears from the Greeks* through the American Philosophical Society, arguing that the artifact was a Hellenistic astronomical calendar computer dating to roughly the first century BCE.[2] Subsequent work by curator Michael Wright corrected parts of Price's gearing model and demonstrated that the rear dials were spirals rather than simple concentric rings.[1][3]
 
 ### X-ray tomography
 

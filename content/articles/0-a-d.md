@@ -47,11 +47,11 @@ references:
 
 ## Civilizations
 
-Wildfire Games describes the project as a cross-platform real-time strategy game set in the ancient world. Civilization definitions specify what each side brings onto the map at the beginning of a match. In the Han definition shipped with Alpha 26, for example, a civil center is accompanied by civilian units and infantry spearmen. The same file specifies the faction's stone wall set and tracks used for peacetime music.[1][2]
+Wildfire Games describes the project as a cross-platform real-time strategy game set in the ancient world. Civilization definitions specify what each side brings onto the map at the beginning of a match. In the Han definition shipped with Alpha 26, for example, a civil center is accompanied by civilian units and infantry spearmen. The same file lists the faction's stone walls and music played in peacetime.[1][2]
 
 ## Match setup
 
-The in-game manual distinguishes single-player sandboxes and matches against computer-controlled opponents from online multiplayer. It also distinguishes three kinds of maps. Random maps are generated from scripts. Scenarios have preset civilizations, while skirmish maps have a fixed layout and let participants choose their civilizations. For a random map, the host can set parameters such as its size and the number of players.[4]
+The in-game manual distinguishes single-player sandboxes and matches against computer-controlled opponents from online multiplayer. It also distinguishes three kinds of maps. Random maps are generated from scripts. Scenarios have preset civilizations, while skirmish maps have a fixed layout and let participants choose their civilizations. For a random map, the host can choose its size and the number of players.[4]
 
 ## Development
 

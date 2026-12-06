@@ -79,9 +79,9 @@ references:
     publisher: "Fédération Cynologique Internationale"
 ---
 
-The **dog** (*Canis lupus familiaris*, or *Canis familiaris*) is a domesticated mammal of the family Canidae and the earliest animal species brought under human domestication. Descending from extinct Pleistocene populations of the gray wolf during interactions with hunter-gatherer societies, dogs adapted to live alongside human groups long before the emergence of settled agriculture.
+The **dog** (*Canis lupus familiaris*, or *Canis familiaris*) is a domesticated mammal of the family Canidae and generally considered the first animal domesticated by humans. Descending from extinct Pleistocene populations of the gray wolf during interactions with hunter-gatherer societies, dogs adapted to live alongside human groups long before the emergence of settled agriculture.
 
-Over millennia of natural adaptation and deliberate selective breeding, dogs have developed a broader range of body sizes, skull shapes, coat traits, and working behaviors than any other terrestrial mammal. Recognized worldwide across more than 350 formal breeds as well as large free-living village-dog populations, the species serves roles ranging from herding, hunting, scent detection, and assistance work to household companionship and biomedical aging research.
+Over millennia of natural adaptation and deliberate selective breeding, dogs have developed a wide range of body sizes, skull shapes, coats, and behaviors. Recognized worldwide across more than 350 formal breeds as well as large free-living village-dog populations, the species serves roles ranging from herding, hunting, scent detection, and assistance work to household companionship and biomedical aging research.
 
 ## Evolution and domestication
 

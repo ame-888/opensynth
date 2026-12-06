@@ -58,7 +58,7 @@ references:
     publisher: "arXiv (Tri Dao et al.)"
 ---
 
-The **Transformer** is a deep learning [[Neural network|neural network]] architecture introduced in 2017 that processes sequential data entirely through an [[Attention (machine learning)|attention mechanism]], dispensing with the recurrent and convolutional layers used by earlier sequence models. By allowing every element in an input sequence to directly attend to every other element in parallel, Transformers greatly improved both training efficiency on modern accelerators and the modeling of long-range dependencies.
+The **Transformer** is a deep learning [[Neural network|neural network]] architecture introduced in 2017 that processes sequential data using [[Attention (machine learning)|attention]] to relate tokens, in place of the recurrent or convolutional sequence operations used in earlier models. During training, attention can relate positions across the input in parallel. An attention mask can restrict which positions are visible, as when a model learns to predict the next token from earlier tokens.
 
 Originally proposed for neural machine translation in the paper "Attention Is All You Need," the architecture rapidly became the dominant foundation across natural language processing, computer vision, and scientific modeling. Scaled variants of the Transformer underpin modern [[Large language model|large language models]] as well as multimodal generative systems.
 
@@ -94,7 +94,7 @@ Encoder-only Transformers use unmasked bidirectional self-attention so every tok
 
 ### Decoder-only models
 
-Decoder-only Transformers apply causal masking so each token attends only to earlier tokens and is trained to predict the next token in a sequence. This autoregressive design proved highly amenable to massive scaling: in 2020, OpenAI's GPT-3 scaled a decoder-only Transformer to 175 billion parameters, demonstrating strong few-shot performance directly from natural-language prompts without task-specific gradient updates.[5] Decoder-only Transformers subsequently became the standard backbone for conversational large language models.
+Decoder-only Transformers apply causal masking so a token can attend to its own position and earlier positions, while the model predicts the next token. In 2020, OpenAI's GPT-3 used a decoder-only Transformer with 175 billion parameters, demonstrating strong few-shot performance directly from natural-language prompts without task-specific gradient updates.[5] Decoder-only Transformers subsequently became the standard backbone for conversational large language models.
 
 ## Beyond text and scaling
 

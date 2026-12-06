@@ -58,13 +58,13 @@ references:
 
 **AC Milan** (*Associazione Calcio Milan*, commonly known as **Milan** and nicknamed the *Rossoneri* for its red-and-black stripes) is a professional [[Association football|association football]] club based in Milan, Lombardy, Italy. Founded on December 16, 1899 as Milan Cricket and Foot-ball Club by English expatriate Herbert Kilpin alongside Alfred Edwards and a group of British and Italian associates, the club competes in [[Serie A]] and has played at the San Siro stadium since 1926.
 
-AC Milan is Italy's most successful club in European competition, having won seven European Cup / [[UEFA Champions League]] titles—second only to [[Real Madrid CF]] overall—alongside 19 Serie A championships. Across eras led by coaches Nereo Rocco, Arrigo Sacchi, Fabio Capello, and Carlo Ancelotti, the club helped shape modern tactical football and held the record for the most FIFA-recognized international club trophies from 2007 to 2014.
+AC Milan is Italy's most successful club in European competition, with seven European Cup and [[UEFA Champions League]] titles, second only to [[Real Madrid CF]], and 19 Serie A titles. Across eras led by coaches Nereo Rocco, Arrigo Sacchi, Fabio Capello, and Carlo Ancelotti, the club helped shape modern tactical football and held the record for the most FIFA-recognized international club trophies from 2007 to 2014.
 
 ## History
 
 ### Foundation
 
-Herbert Kilpin, a Nottingham native who moved to Italy for textile work in 1891, settled in Milan in 1898 and co-founded Milan Cricket and Foot-ball Club with Alfred Edwards on December 16, 1899.[1][2][3] Kilpin famously chose the club's red-and-black colors to symbolize "fire" and opponents' "fear," establishing the enduring *Rossoneri* ("red and blacks") and "Devils" identity.[1][3] Serving as player, promoter, and coach, Kilpin led Milan to its first Italian championship on May 5, 1901—beating Genoa 3–0—and added two more national titles in 1906 and 1907.[1][2][3]
+Herbert Kilpin, a Nottingham native who moved to Italy for textile work in 1891, settled in Milan in 1898 and co-founded Milan Cricket and Foot-ball Club with Alfred Edwards on December 16, 1899.[1][2][3] Kilpin chose the club's red-and-black colors to symbolize "fire" and opponents' "fear," giving rise to the nicknames *Rossoneri* ("red and blacks") and "Devils".[1][3] Serving as player, promoter, and coach, Kilpin led Milan to its first Italian championship on May 5, 1901—beating Genoa 3–0—and added two more national titles in 1906 and 1907.[1][2][3]
 
 ### The Rocco era
 
@@ -74,7 +74,7 @@ Under president Andrea Rizzoli and head coach Nereo Rocco, AC Milan became the f
 
 Under Silvio Berlusconi's presidency beginning in the late 1980s, AC Milan entered the most decorated period in its history.[1] Head coach Arrigo Sacchi introduced an influential high-pressing zonal tactical system anchored by Dutch trio Marco van Basten, Ruud Gullit, and Frank Rijkaard alongside Italian defenders Franco Baresi and Paolo Maldini.[1][4] Sacchi's Milan won consecutive European Cups in 1988–89 (at Camp Nou) and 1989–90 (in Vienna), plus two European Super Cups and two Intercontinental Cups; Milan players swept the top three places in the Ballon d'Or in both 1988 and 1989.[1][4]
 
-Fabio Capello succeeded Sacchi, winning four Serie A titles in five seasons and guiding Milan to three consecutive Champions League finals, including a fifth European triumph in 1993–94 in Athens captained by Mauro Tassotti.[1][4] In the 2000s, Carlo Ancelotti led Milan—captained by Paolo Maldini—to two further Champions League titles: in 2002–03 at Old Trafford (home of [[Manchester United F.C.]]) and on May 23, 2007 in Athens, where two goals from Filippo Inzaghi secured a 2–1 win over Liverpool.[4]
+Fabio Capello succeeded Sacchi, winning four Serie A titles in five seasons and guiding Milan to three consecutive Champions League finals, including a fifth European triumph in 1993–94 in Athens captained by Mauro Tassotti.[1][4] During the 2000s, Milan won two more Champions League titles under coach Carlo Ancelotti and captain Paolo Maldini. Milan won the 2003 final at Old Trafford, home of [[manchester-united-fc|Manchester United F.C.]], and beat Liverpool 2–1 in Athens in 2007 with two goals from Filippo Inzaghi.[4]
 
 ### Recent years
 

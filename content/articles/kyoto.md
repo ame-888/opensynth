@@ -54,7 +54,7 @@ references:
 
 **Kyoto** is the capital city of Kyoto Prefecture in west-central [[Honshu]], Japan. Founded in 794 as Heian-kyō, it served as the seat of Japan's imperial court for more than a millennium until the capital moved to [[Tokyo]] in the late nineteenth century.
 
-Situated in a mountain-ringed basin within the Kansai region, Kyoto is home to approximately 1.43 million residents and more than 2,000 Buddhist temples and Shinto shrines. Alongside its preserved architectural and cultural heritage, the city functions as a major academic, tourism, and high-technology industrial hub linked to Japan's Pacific corridor by the Tokaido [[Shinkansen]].
+Situated in a basin surrounded by mountains within the Kansai region, Kyoto is home to approximately 1.43 million residents and more than 2,000 Buddhist temples and Shinto shrines. Alongside its preserved architectural and cultural heritage, the city is a center for higher education, tourism, and high-technology manufacturing linked to Japan's Pacific corridor by the Tokaido [[Shinkansen]].
 
 ## Geography
 

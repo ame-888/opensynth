@@ -1,7 +1,7 @@
 ---
 title: "Borzoi"
 slug: "borzoi"
-summary: "A tall, silky-coated Russian sighthound formerly known as the Russian Wolfhound, developed by imperial estates to course wolves and game across the open steppe and rescued after the 1917 Russian Revolution via Western bloodlines."
+summary: "A tall Russian sighthound traditionally used to pursue wolves and other game in open country."
 category: "Science & Nature"
 subcategory: "Biology & Genetics"
 quality: "Chronicle"
@@ -51,9 +51,9 @@ references:
     publisher: "Frontiers in Veterinary Science"
 ---
 
-The **Borzoi** (Russian: *Russkaya Psovaya Borzaya*; historically known in English as the **Russian Wolfhound**) is a giant, silky-coated [[Sighthound|sighthound]] breed developed in Russia for high-speed visual pursuit across open terrain. Classified in Group 10 (Long-haired or fringed Sighthounds) by the [[Fédération Cynologique Internationale]], the Borzoi combines great stature and running power with a narrow, slightly convex head, deep narrow chest, arched loin, and flowing feathered coat.
+The **Borzoi** (Russian: *Russkaya Psovaya Borzaya*; historically known in English as the **Russian Wolfhound**) is a giant, silky-coated [[Sighthound|sighthound]] breed developed in Russia for high-speed visual pursuit across open terrain. Classified in Group 10 (Long-haired or fringed Sighthounds) by the [[Fédération Cynologique Internationale]], the Borzoi combines a tall frame suited to running with a narrow, slightly convex head, deep narrow chest, arched loin, and flowing feathered coat.
 
-Prized for centuries by Russian aristocracy to course hare, fox, boar, and wolves in coordinated estate hunts, the breed suffered catastrophic population losses following the 1861 emancipation of the serfs and the 1917 Russian Revolution. Preserved largely through earlier exports to Western Europe and the United States—most famously from Grand Duke Nicholas's Perchino kennels—the Borzoi became an icon of Art Deco design and was later reintroduced to Russia from overseas lines, remaining a distinctive [[Dog|dog]] breed in both conformation and lure-coursing sports.
+The Russian aristocracy kept Borzois to pursue hares, foxes, boars, and wolves. The breed declined in Russia following the emancipation of the serfs in 1861 and the 1917 Russian Revolution. Preserved largely through earlier exports to Western Europe and the United States—including dogs from Grand Duke Nicholas's Perchino kennels—the Borzoi became an icon of Art Deco design and was later reintroduced to Russia from overseas lines, remaining a distinctive [[Dog|dog]] breed in both conformation and lure-coursing sports.
 
 ## History
 
@@ -61,7 +61,7 @@ The Borzoi emerged in Russia from crosses between swift Middle Eastern sighthoun
 
 In traditional wolf coursing, packs of scent hounds flushed a wolf from wooded steppe groves while mounted hunters released teams of Borzoi to overtake the quarry at full gallop, bowl it over, and pin it by the neck just behind the ear until the rider arrived.[3] The pinnacle of imperial breeding was the Perchino estate kennel of Grand Duke Nicholas, which at its height housed roughly 130 adult Borzoi and 60 puppies organized by coat color alongside dozens of hounds, horses, and kennel staff.[3]
 
-Two political upheavals nearly erased the breed inside Russia.[3] First, the 1861 emancipation of the serfs dismantled the feudal estate economy that sustained large aristocratic kennels.[3] Later, during the 1917 revolution, Borzoi remaining on noble estates were widely dispersed or killed, bringing the breed close to extinction in its homeland.[3] Survival rested on hounds previously exported to Britain and the United States—notably American fancier Joseph Thomas's early 1900s acquisitions from Perchino and Woronzova kennels—whose descendants later supplied breeding stock back to Russia to re-establish the breed.[3] In Western Europe and North America, the Borzoi's sinuous silhouette also made it a favorite subject of Art Deco painters and sculptors.[3]
+The breed declined in Russia during two periods of political upheaval.[3] First, the 1861 emancipation of the serfs dismantled the feudal estate economy that sustained large aristocratic kennels.[3] Later, during the 1917 revolution, Borzoi remaining on noble estates were widely dispersed or killed, bringing the breed close to extinction in its homeland.[3] Survival rested on hounds previously exported to Britain and the United States—notably American fancier Joseph Thomas's early 1900s acquisitions from Perchino and Woronzova kennels—whose descendants were later used to rebuild the Russian population.[3] In Western Europe and North America, the Borzoi's sinuous silhouette also made it a favorite subject of Art Deco painters and sculptors.[3]
 
 ## Appearance
 

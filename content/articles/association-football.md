@@ -88,9 +88,9 @@ references:
     publisher: "Guide to Football"
 ---
 
-**Association football**, commonly referred to simply as **football** or **soccer**, is a team sport played between two sides of eleven players using a spherical ball on a rectangular grass or artificial pitch. Regulated internationally under the standardized Laws of the Game, players strive to maneuver the ball into the opposing team's goal primarily using their feet, head, and torso while outfield players are prohibited from intentionally handling the ball.
+**Association football**, commonly referred to simply as **football** or **soccer**, is a team sport played between two sides of eleven players using a spherical ball on a rectangular grass or artificial pitch. Regulated internationally under the standardized Laws of the Game, players try to score by moving the ball into the opposing team's goal. The laws restrict when a player may touch the ball with a hand or arm.
 
-Codified in England in 1863 by the newly formed Football Association, the game spread rapidly through global trade, migration, and international sporting federations to become the world's most widely played and watched sport. Competitions range from local amateur leagues and prestigious continental club tournaments to international men's and women's world championships organized every four years.
+Codified in England in 1863 by the newly formed Football Association, the game spread rapidly through global trade, migration, and international sporting federations to become the world's most widely played and watched sport. Competitions range from local amateur leagues and continental club tournaments to international men's and women's world championships organized every four years.
 
 ## Etymology
 
@@ -124,7 +124,7 @@ FIFA joined IFAB in 1913, establishing the modern joint rule-making structure la
 
 The pinnacle of international men's competition is the quadrennial [[FIFA World Cup]], launched in 1930 in Uruguay with thirteen nations and expanded incrementally to 16, 24, 32, and—for the 2026 edition across Canada, Mexico, and the United States—48 participating teams.[13][14] Across twenty-three editions through 2026, only eight European and South American nations have captured the trophy, led by Brazil with five titles ahead of Germany and Italy with four each, Argentina with three, and France, Uruguay, and 2026 champions Spain with two apiece, alongside England with one.[13]
 
-Women's international tournament football achieved global footing later, inaugurating the FIFA Women's World Cup in China in 1991 with twelve nations following advocacy led by figures such as Norwegian administrator Ellen Wille.[15] Growing to 32 teams for the 2023 tournament in Australia and New Zealand—with expansion to 48 teams approved for 2031—the competition has been led historically by the United States with four titles, alongside Germany with two and Norway, Japan, and 2023 winners Spain with one each.[15] At club level, domestic league pyramids feed premier continental tournaments, highlighted globally by Europe's [[UEFA Champions League]] and iconic historic clubs including [[AC Milan]], [[FC Barcelona]], [[FC Bayern Munich]], and [[Manchester United F.C.]].
+The first FIFA Women's World Cup was held in China in 1991 with twelve national teams. Norwegian football administrator Ellen Wille was among those who advocated for the tournament.[15] Growing to 32 teams for the 2023 tournament in Australia and New Zealand—with expansion to 48 teams approved for 2031—the competition has been led historically by the United States with four titles, alongside Germany with two and Norway, Japan, and 2023 winners Spain with one each.[15] At club level, domestic league results can qualify teams for continental competitions such as the [[UEFA Champions League]].
 
 ## Global reach
 

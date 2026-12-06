@@ -42,8 +42,8 @@ references:
 
 ## The descent
 
-The project describes Angband as a graphical adventure that can represent passages, inhabitants, and other features with text characters. The player's guide sets out two encounters on the route to victory. Sauron is found on dungeon level 99 and Morgoth on level 100. The guide advises treating early trips as expeditions for experience and useful equipment, since clearing every level of enemies is unnecessary.[1][2]
+The project describes Angband as a graphical adventure that can represent passages, inhabitants, and other features with text characters. The player's guide places Sauron on dungeon level 99 and Morgoth on level 100. The guide advises treating early trips as expeditions for experience and useful equipment, since clearing every level of enemies is unnecessary.[1][2]
 
 ## Magical devices
 
-Wands, rods, and other devices have different activation difficulties. Version 4.2.6 made failed activations retry automatically until the attempt succeeds or something interrupts it. The update also adjusted the relative difficulty of using items such as utility devices, elemental rings, wands, and rods. It included changes to the Borg, an automated player maintained alongside the game.[3]
+Wands, rods, and other devices have different activation difficulties. Version 4.2.6 made failed activations retry automatically until the attempt succeeds or something interrupts it. The update also adjusted the relative difficulty of using items such as utility devices, elemental rings, wands, and rods. The same release updated the Borg, an automated player maintained alongside the game.[3]

@@ -54,9 +54,9 @@ references:
     publisher: "HowLongToBeat"
 ---
 
-***Mogeko Castle*** (Japanese: モゲコキャッスル, *Mogeko Kyassuru*) is a Japanese freeware surreal [[Psychological horror|psychological horror]] and adventure video game created by independent artist and developer [[Deep-Sea Prisoner]] (Japanese: 海底囚人, *Kaitei Shūjin*, also known as Funamusea). Originally released on April 1, 2012, in [[RPG Maker|RPG Maker 2000]], the game was rebuilt in RPG Maker VX Ace in 2014 and subsequently distributed internationally through official Japanese freeware portals, itch.io, and community translations.
+***Mogeko Castle*** (Japanese: モゲコキャッスル, *Mogeko Kyassuru*) is a Japanese freeware surreal [[Psychological horror|psychological horror]] and adventure video game created by independent artist and developer [[Deep-Sea Prisoner]] (Japanese: 海底囚人, *Kaitei Shūjin*, also known as Funamusea). Originally released on April 1, 2012, in [[RPG Maker|RPG Maker 2000]], the game was remade in RPG Maker VX Ace in 2014 and later made available through community translations.
 
-Follow-up versions describe the game humorously as a "prosciutto adventure," following ordinary high school student Yonaka Kurai after she falls asleep on her train ride home and awakens inside a bizarre castle inhabited by hostile, prosciutto-obsessed creatures called Mogekos. Notable for pairing stylized 2D anime artwork and absurd comedy with graphic violence and dark mature themes, *Mogeko Castle* became one of the best-known entries in the early-2010s wave of Japanese RPG Maker horror titles.
+The story follows high school student Yonaka Kurai, who falls asleep on a train and wakes up near a castle inhabited by hostile creatures called Mogekos. The game uses stylized 2D artwork and combines absurd comedy with graphic violence. It is part of a wave of Japanese RPG Maker horror games from the early 2010s.
 
 ## Story
 

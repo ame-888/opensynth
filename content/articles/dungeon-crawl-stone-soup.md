@@ -43,7 +43,7 @@ references:
 
 ## Character choices
 
-Characters are differentiated by their skills, species, and backgrounds. Deities form another part of the character system, making allegiance one of the choices available during a game. The project distributes a graphical interface with tiles and a console interface, and supporters also maintain servers for browser or terminal play.[1][2]
+Characters are differentiated by their skills, species, and backgrounds. Deities form another part of the character system, making allegiance one of the choices available during a game. The project distributes a graphical interface with tiles and a console interface, and community servers also support browser and terminal play.[1][2]
 
 ## Dungeon exploration
 

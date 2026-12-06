@@ -69,7 +69,7 @@ Over roughly a decade, the artistic competition surrounding these intros separat
 
 ## Art and craft
 
-Unlike pre-rendered digital video, a demo is an executable program that computes its graphics, geometry, lighting, and soundtrack dynamically on the target machine at playback.[1][5] Productions are typically built by small collaborative teams combining at least a programmer ("coder"), a visual artist ("graphician") skilled in pixel art or 3D modeling, and a composer working with sound chips, [[Chiptune|chiptune]] synthesis, or tracker software—a step-sequencer style of composition deeply tied to scene culture.[1][2]
+Unlike pre-rendered digital video, a demo is an executable program that renders graphics as it runs, synchronized with its soundtrack.[1][5] Productions are typically built by small collaborative teams combining at least a programmer ("coder"), a visual artist ("graphician") skilled in pixel art or 3D modeling, and a composer working with sound chips, [[Chiptune|chiptune]] synthesis, or tracker software—a form of music sequencing widely used in the scene.[1][2]
 
 Self-imposed technical constraint is a defining creative impulse of the demoscene.[1] Alongside open-ended demos for modern computers and "oldskool" productions targeting vintage hardware such as the Commodore 64 or Amiga 500, sceners specialize in **size-coding**: crafting complete audiovisual works within rigid file-size limits such as 64 kilobytes, 4 kilobytes (4,096 bytes), or even 1 kilobyte.[1][5] Achieving rich visual worlds and synchronized music inside a few thousand bytes requires procedural generation, compact mathematics, and aggressive code optimization.[1][5]
 

@@ -56,9 +56,9 @@ references:
     publisher: "PubMed (National Library of Medicine)"
 ---
 
-**Stoicism** is a school of Hellenistic philosophy founded in Athens around 300 BCE by [[Zeno of Citium]]. Named after the *Stoa Poikile* ("Painted Porch"), a public colonnade in the Athenian Agora where its early adherents gathered, the school developed a unified philosophical system integrating logic, physics, and ethics. Its central ethical thesis holds that moral virtue is the sole true good and is both necessary and sufficient for *eudaimonia*, a state of rational human flourishing.
+**Stoicism** is a school of Hellenistic philosophy founded in Athens around 300 BCE by [[Zeno of Citium]]. Named after the *Stoa Poikile* ("Painted Porch"), a public colonnade in the Athenian Agora where its early adherents gathered, the school developed a unified philosophical system integrating logic, physics, and ethics. Stoic ethics holds that virtue is the sole good and is sufficient for *eudaimonia*, a state of rational human flourishing.
 
-Over roughly five centuries of active institutional life, Stoicism expanded from Hellenistic Greece into the Roman Republic and Empire, where statesmen, former slaves, and emperors alike drew on its practical guidance. Its surviving Imperial-era writings—most notably those of Seneca the Younger, [[Epictetus]], and the Roman emperor [[Marcus Aurelius]]—shaped early Christian ethics, early modern philosophy, and twentieth-century psychotherapies such as cognitive behavioral therapy.
+Stoicism spread from Hellenistic Greece to the Roman Republic and Empire. Its surviving Imperial-era writings—most notably those of Seneca the Younger, [[Epictetus]], and the Roman emperor [[Marcus Aurelius]]—shaped early Christian ethics, early modern philosophy, and twentieth-century psychotherapies such as cognitive behavioral therapy.
 
 ## History
 
@@ -72,7 +72,7 @@ During the second and first centuries BCE, a phase often labeled the Middle Stoa
 
 In the Roman Imperial period, surviving Stoic literature shifted predominantly toward ethical instruction and self-examination.[1][3] Lucius Annaeus Seneca (4 BCE–65 CE), a Roman statesman and advisor to the emperor Nero, wrote philosophical essays, treatises on natural philosophy, and *Moral Letters to Lucilius* exploring anger, clemency, grief, and the conduct of public life.[1][3]
 
-Epictetus (c. 50–135 CE), born into slavery before gaining his freedom and teaching philosophy in Rome and later Nicopolis after Emperor Domitian expelled philosophers in 93 CE, focused sharply on distinguishing what lies within a person's moral agency from external circumstances.[1][4] His lectures, transcribed by his student Arrian in the *Discourses* and condensed in the *Enchiridion*, deeply influenced Marcus Aurelius, who ruled as Roman emperor from 161 to 180 CE.[1][5] Marcus Aurelius composed private philosophical notes during military campaigns along the Danube frontier; published posthumously as the *Meditations*, they remain one of the most widely read texts of ancient philosophy.[5]
+Epictetus (c. 50–135 CE), born into slavery before gaining his freedom and teaching philosophy in Rome and later Nicopolis after Emperor Domitian expelled philosophers in 93 CE, focused sharply on distinguishing what lies within a person's moral agency from external circumstances.[1][4] His lectures, transcribed by his student Arrian in the *Discourses* and condensed in the *Enchiridion*, influenced Marcus Aurelius, who ruled as Roman emperor from 161 to 180 CE.[1][5] Marcus Aurelius composed private philosophical notes during military campaigns along the Danube frontier; preserved as the *Meditations*, they remain one of the most widely read texts of ancient philosophy.[5]
 
 ## Philosophical system
 

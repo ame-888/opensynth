@@ -38,7 +38,7 @@ references:
     publisher: "Flare project"
 ---
 
-***Flare*** is a fantasy action role-playing game built on the FLARE engine. The game includes the Empyrean Campaign, which is packaged as a module with a dependency on a shared fantasy content pack.
+***Flare*** is a fantasy action role-playing game built on the FLARE engine. The game includes the Empyrean Campaign, which uses the shared FantasyCore content pack.
 
 ## Campaign modules
 

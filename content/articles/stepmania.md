@@ -42,7 +42,7 @@ references:
 
 ## Step charts
 
-In the game's SSC format, the song entry records its title, artist, and music file. Timing fields specify tempo changes and the offset relative to the music. The same file can carry chart-specific information, including the type of steps and the difficulty. Keeping chart data separate from the sound recording allows the same recording to be used with different step sequences.[1][2]
+In the game's SSC format, the song entry records its title, artist, and music file. Timing fields specify tempo changes and the offset relative to the music. The same file can carry chart-specific information, including the type of steps and the difficulty. Separate charts can pair different step sequences with the same recording.[1][2]
 
 ## Themes and interfaces
 

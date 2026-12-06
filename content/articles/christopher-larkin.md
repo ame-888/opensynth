@@ -1,7 +1,7 @@
 ---
 title: "Christopher Larkin"
 slug: "christopher-larkin"
-summary: "Christopher Larkin is an Australian composer and sound designer known for his classical-influenced scores for video games, film, and television, including Hollow Knight and Hollow Knight: Silksong."
+summary: "An Australian composer and sound designer whose video game scores include Hollow Knight and Hollow Knight: Silksong."
 category: "People & Biographies"
 subcategory: "Artists & Creators"
 quality: "Monograph"
@@ -91,7 +91,7 @@ references:
     publisher: "APRA AMCOS"
 ---
 
-**Christopher Larkin** is an Australian composer and sound designer based in Adelaide, South Australia, working across video games, film, and television. Combining classical composition training with synthesizers and adaptive game audio techniques, he is best known for scoring [[Team Cherry]]'s [[Action-adventure game|action-adventure]] title *[[Hollow Knight]]* (2017) and its sequel *[[Hollow Knight: Silksong]]* (2025).
+**Christopher Larkin** is an Australian composer and sound designer based in Adelaide, South Australia, working across video games, film, and television. His game scores include [[Team Cherry]]'s [[Action-adventure game|action-adventure]] title *[[Hollow Knight]]* (2017) and its sequel *[[Hollow Knight: Silksong]]* (2025).
 
 Earlier in his career, Larkin composed for Australian animated series, short films, and documentary features while writing interactive music and sound effects for indie puzzle and arcade games such as *Expand*, *Pac-Man 256*, *Outfolded*, and *TOHU*. His scores have earned awards and nominations from the APRA/AGSC Screen Music Awards, the South Australian Screen Awards, and The Game Awards.
 
@@ -115,7 +115,7 @@ Drawing inspiration from Studio Ghibli composer Joe Hisaishi—particularly pian
 
 Larkin returned to score Team Cherry's sequel *Hollow Knight: Silksong*, releasing its 53-track digital soundtrack in September 2025.[14] At The Game Awards 2025, Larkin was nominated for Best Score and Music for *Silksong*, while the game won Best Action/Adventure.[15]
 
-## Style and honors
+## Style and awards
 
 Larkin emphasizes maintaining a classically trained compositional foundation while leveraging modern synthesis, sampling, and digital audio processing to craft mood-driven soundscapes closely aligned with visual direction.[2] Speaking as a keynote presenter at APRA AMCOS's High Score conference in Melbourne in 2023, he advocated working within deliberate tool constraints to encourage speed and timbral invention:[16]
 

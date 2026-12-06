@@ -38,7 +38,7 @@ references:
     publisher: "OpenRA project"
 ---
 
-***OpenRA*** is an open-source real-time strategy engine that comes with playable reimaginings of *Command & Conquer: Red Alert*, *Command & Conquer: Tiberian Dawn*, and *Dune 2000*.
+***OpenRA*** is an open-source real-time strategy engine distributed with playable adaptations of *Command & Conquer: Red Alert*, *Command & Conquer: Tiberian Dawn*, and *Dune 2000*.
 
 ## Included games
 

@@ -97,7 +97,7 @@ references:
 
 **Emmanuelle Charpentier** (born December 11, 1968) is a French microbiologist, geneticist, and biochemist known for elucidating RNA-guided bacterial immunity and co-developing [[CRISPR-Cas9]] genome editing. Educated in Paris before holding research positions across the United States, Austria, Sweden, and Germany, she founded and directs the Max Planck Unit for the Science of Pathogens in Berlin.
 
-During research on the human bacterial pathogen *[[Streptococcus pyogenes]]* at the University of Vienna and Umeå University, Charpentier identified trans-activating CRISPR RNA (`tracrRNA`) and showed how it partners with host RNase III and the endonuclease [[Cas9]] to cleave viral DNA. In 2012, working with American biochemist [[Jennifer Doudna]], she demonstrated that the complex could be simplified and programmed with an engineered single-guide RNA to cut any target DNA sequence, work for which the two scientists received the 2020 [[Nobel Prize in Chemistry]].
+During research on the human bacterial pathogen *[[Streptococcus pyogenes]]* at the University of Vienna and Umeå University, Charpentier identified trans-activating CRISPR RNA (`tracrRNA`) and showed how it partners with host RNase III and the endonuclease [[Cas9]] to cleave viral DNA. In 2012, working with American biochemist [[Jennifer Doudna]], she demonstrated that the complex could be simplified and programmed with an engineered single-guide RNA to cut selected DNA sequences, work for which the two scientists received the 2020 [[Nobel Prize in Chemistry]].
 
 ## Early life
 

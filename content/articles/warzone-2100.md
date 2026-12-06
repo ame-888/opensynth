@@ -39,11 +39,11 @@ references:
     publisher: "Warzone 2100 Project"
 ---
 
-***Warzone 2100*** is a 1999 real-time strategy game developed by Pumpkin Studios. Its campaign features bases that persist between missions, and its vehicle design system lets players assemble units for different roles.
+***Warzone 2100*** is a real-time strategy game developed by Pumpkin Studios and released in 1999. Its campaign features bases that persist between missions, and its vehicle design system lets players assemble units for different roles.
 
 ## Campaign and skirmish
 
-The single-player campaign alternates between work at persistent bases and missions away from them. The technology tree supports the vehicle design system, so the equipment a player has researched affects which combinations are available. Outside the story campaign, the community-maintained version supports offline skirmishes against computer opponents and online matches with either teams or independent sides.[1]
+The single-player campaign alternates between work at persistent bases and missions away from them. Research unlocks equipment that players can use in vehicle designs. Outside the story campaign, the community-maintained version supports offline skirmishes against computer opponents and online matches with either teams or independent sides.[1]
 
 ## Units and resources
 

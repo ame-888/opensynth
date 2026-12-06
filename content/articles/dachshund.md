@@ -1,7 +1,7 @@
 ---
 title: "Dachshund"
 slug: "dachshund"
-summary: "A short-legged, elongated German hunting dog originally bred to pursue badgers underground, recognized in three coat varieties and three sizes and widely studied in canine genetics for FGF4-mediated chondrodystrophy."
+summary: "A short-legged German hunting dog bred to pursue burrowing animals, with smooth, long-haired, and wire-haired varieties."
 category: "Science & Nature"
 subcategory: "Biology & Genetics"
 quality: "Chronicle"
@@ -54,7 +54,7 @@ references:
     publisher: "PLOS One"
 ---
 
-The **Dachshund** (German for "badger dog," also known in German as the **Teckel** or **Dackel**) is a scent-hunting [[Dog|dog]] breed developed in Germany with a distinctly elongated torso and short, muscular legs. Bred specifically to enter narrow underground dens and confront badgers and other burrowing prey, the Dachshund is the sole breed placed in its own dedicated group (Group 4) by the [[Fédération Cynologique Internationale]].
+The **Dachshund** (German for "badger dog," also known in German as the **Teckel** or **Dackel**) is a scent-hunting [[Dog|dog]] breed developed in Germany with an elongated body and short, muscular legs. Bred specifically to enter narrow underground dens and confront badgers and other burrowing prey, the Dachshund is the only breed that the [[Fédération Cynologique Internationale]] places in Group 4.
 
 Recognized in three coat varieties—smooth-haired, long-haired, and wire-haired—and in up to three size classes depending on the registry, the Dachshund is also a central subject in veterinary genetics. Its signature low-slung conformation is driven by two expressed *FGF4* retrogenes that produce disproportionate limb shortening and [[Chondrodystrophy|chondrodystrophy]], conferring both specialized burrowing anatomy and a well-documented predisposition to intervertebral disc disease.
 

@@ -42,7 +42,7 @@ references:
 
 ## Settlement economy
 
-The basic tutorial begins at a headquarters that houses workers, soldiers, and supplies. Materials such as logs and granite serve as construction inputs, so the tutorial asks the player to establish a lumberjack's hut close to trees. The site then needs a road connecting its flag to the headquarters. Once connected, the building joins the settlement's network for moving goods.[2]
+The basic tutorial begins at a headquarters that houses workers, soldiers, and supplies. Materials such as logs and granite serve as construction inputs, so the tutorial asks the player to establish a lumberjack's hut close to trees. The site then needs a road connecting its flag to the headquarters. Once the road is in place, goods can move between the building and the rest of the settlement.[2]
 
 ## Campaigns and multiplayer
 

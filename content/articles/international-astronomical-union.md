@@ -81,9 +81,9 @@ references:
     publisher: "Astronomical Society of India"
 ---
 
-The **International Astronomical Union** (**IAU**; French: *Union astronomique internationale*, UAI) is an international nongovernmental scientific organization dedicated to advancing astronomy through research cooperation, communication, education, and development. Founded in 1919 and headquartered in Paris, it serves as the primary global federation connecting national astronomical academies and thousands of individual professional astronomers.
+The **International Astronomical Union** (**IAU**; French: *Union astronomique internationale*, UAI) is an international nongovernmental scientific organization dedicated to advancing astronomy through research cooperation, communication, education, and development. Founded in 1919 and headquartered in Paris, it brings together national astronomical organizations and individual astronomers.
 
-Within the scientific community and public discourse alike, the union is widely recognized as the authoritative body for assigning official designations and proper names to celestial objects and planetary surface features, standardizing the boundaries of the constellations, and establishing formal astrophysical definitions. Its triennial General Assembly gathers researchers, educators, and policymakers from dozens of countries to coordinate international projects and ratify scientific resolutions.
+The union assigns names and designations to celestial objects and planetary features. It sets constellation boundaries and adopts definitions for terms in astronomy. Its triennial General Assembly gathers researchers, educators, and policymakers from dozens of countries to coordinate international projects and ratify scientific resolutions.
 
 ## History
 
@@ -105,7 +105,7 @@ One of the IAU's core mandates since 1919 has been maintaining unambiguous, glob
 
 ### Constellations
 
-At its inaugural 1922 General Assembly in Rome, the union agreed upon a definitive canonical list of 88 constellations with standardized Latin names and three-letter abbreviations.[3] Star atlases of the era still drew irregular, inconsistent borders between figures and allowed border stars to belong to two constellations simultaneously, as traced back to Ptolemy's *Almagest*.[3] At the 1925 General Assembly in Cambridge, Belgian astronomer Eugène Joseph Delporte and colleague Louis Casteels proposed replacing meandering outlines with uniform geometric lines.[3]
+At the 1922 General Assembly in Rome, the union adopted a list of 88 constellations with Latin names and three-letter abbreviations.[3] Star atlases of the era still drew irregular, inconsistent borders between figures and allowed border stars to belong to two constellations simultaneously, as traced back to Ptolemy's *Almagest*.[3] At the 1925 General Assembly in Cambridge, Belgian astronomer Eugène Joseph Delporte and colleague Louis Casteels proposed replacing meandering outlines with uniform geometric lines.[3]
 
 Delporte mapped the northern borders along lines of right ascension and parallels of declination for the 1875 astronomical epoch, ensuring that previously named variable stars remained within their traditional constellations and ending dual assignments—assigning Beta Tauri (El Nath) solely to [[Taurus (constellation)|Taurus]] rather than sharing it with Auriga, and separating Serpens into head and tail segments split by Ophiuchus while preserving it as a single constellation.[3] Approved at the 1928 Leiden assembly alongside harmonized southern boundaries adapted from Benjamin Apthorp Gould's *Uranometria Argentina*, the official system appeared in 1930 in *Délimitation Scientifique des Constellations* and *Atlas Céleste*, fixing permanent boundaries across sky regions from northern formations like [[Ursa Major]] and [[Orion (constellation)|Orion]] to southern groupings such as [[Canis Major]] and [[Crux]].[3]
 

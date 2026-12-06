@@ -1,7 +1,7 @@
 ---
 title: "Border Collie"
 slug: "border-collie"
-summary: "A British herding dog breed developed in the Anglo-Scottish borderlands, renowned for its intense stalking 'eye,' endurance in managing sheep flocks, and exceptional cognitive capacity in canine word-learning research."
+summary: "A herding dog from the Anglo-Scottish border region, studied for its ability to learn names for objects."
 category: "Science & Nature"
 subcategory: "Biology & Genetics"
 quality: "Chronicle"
@@ -51,9 +51,9 @@ references:
     publisher: "Scientific Reports"
 ---
 
-The **Border Collie** is a medium-sized British [[Herding dog|herding dog]] breed developed along the rugged border country between Scotland and England to gather and control large flocks of sheep. Classified in Group 1 (Sheepdogs and Cattle Dogs) by the [[Fédération Cynologique Internationale]], the breed is recognized worldwide for its stealthy crouching gait, intense visual focus known as "the eye," and responsiveness to long-distance whistle and hand commands.
+The **Border Collie** is a medium-sized British [[Herding dog|herding dog]] breed developed along the border region between Scotland and England to gather and control large flocks of sheep. Classified in Group 1 (Sheepdogs and Cattle Dogs) by the [[Fédération Cynologique Internationale]], the breed is recognized worldwide for its stealthy crouching gait, intense visual focus known as "the eye," and responsiveness to long-distance whistle and hand commands.
 
-Selected for centuries primarily for working ability rather than uniform appearance, the Border Collie displays wide variation in coat length and color while maintaining extraordinary stamina and trainability. In behavioral science and canine genomics, the breed serves as a leading model for studying both the neurological genetics of herding behavior and exceptional object-word learning in domestic [[Dog|dogs]].
+Selected for centuries primarily for working ability rather than uniform appearance, the Border Collie displays wide variation in coat length and color and is bred for stamina and responsiveness to commands. In behavioral science and canine genomics, researchers have studied the breed to investigate the genetics of herding and how [[Dog|dogs]] learn the names of objects.
 
 ## History
 

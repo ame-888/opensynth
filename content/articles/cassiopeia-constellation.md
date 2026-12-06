@@ -1,7 +1,7 @@
 ---
 title: "Cassiopeia (constellation)"
 slug: "cassiopeia-constellation"
-summary: "A prominent northern circumpolar constellation distinguished by a five-star W- or M-shaped asterism, embedded in the Milky Way and home to Tycho's Supernova and the Cassiopeia A remnant."
+summary: "A northern constellation containing a five-star pattern shaped like a W and the Cassiopeia A and Tycho supernova remnants."
 category: "Science & Nature"
 subcategory: "Physics & Astronomy"
 quality: "Primer"
@@ -51,9 +51,9 @@ references:
     publisher: "NASA Science"
 ---
 
-**Cassiopeia** (IAU abbreviation **Cas**, genitive **Cassiopeiae**, English name **The Queen**) is a conspicuous constellation of the northern sky, immediately recognizable by a zigzag row of five bright stars forming an irregular **W** or **M** depending on its orientation around the north celestial pole. Formally standardized among the 88 constellations of the [[International Astronomical Union]] (IAU), it sits directly opposite [[Ursa Major]] across [[Ursa Minor]] and Polaris.
+**Cassiopeia** (IAU abbreviation **Cas**, genitive **Cassiopeiae**, English name **The Queen**) is a northern constellation identified by a zigzag row of five bright stars forming an irregular **W** or **M** depending on its orientation around the north celestial pole. Formally standardized among the 88 constellations of the [[International Astronomical Union]] (IAU), it sits directly opposite [[Ursa Major]] across [[Ursa Minor]] and Polaris.
 
-Lying almost completely within the band of the [[Milky Way]], Cassiopeia faces outward toward the galaxy's outer reaches—the opposite direction from the Galactic Center in [[Sagittarius (constellation)|Sagittarius]]. The constellation occupies a landmark place in observational astrophysics because it contains two of the most intensively studied [[Supernova remnant|supernova remnants]] in the Milky Way: **Tycho's Supernova Remnant** (from the historic 1572 explosion) and **Cassiopeia A**.
+Cassiopeia lies along the band of the [[Milky Way]], away from the Galactic Center in [[Sagittarius (constellation)|Sagittarius]]. It contains two well-studied [[Supernova remnant|supernova remnants]] in the Milky Way: **Tycho's Supernova Remnant** (from the historic 1572 explosion) and **Cassiopeia A**.
 
 ## Appearance
 
@@ -63,11 +63,11 @@ Including a sixth fainter nearby star transforms the familiar five-star zigzag i
 
 ## Supernovae
 
-Cassiopeia hosts two iconic remnants of Galactic supernovae that have reshaped astronomy from the Renaissance to the space-telescope era.[3][4][5] Roughly 13,000 light-years away lies **Tycho's Supernova Remnant** (SN 1572), observed in 1572 as a brilliant "new star" closely studied by Danish astronomer Tycho Brahe and overturning the classical doctrine of an unchanging celestial sphere.[3]
+Cassiopeia contains the remnants of two supernovae in the Milky Way.[3][4][5] Roughly 13,000 light-years away lies **Tycho's Supernova Remnant** (SN 1572), observed in 1572 as a brilliant "new star" closely studied by Danish astronomer Tycho Brahe and overturning the classical doctrine of an unchanging celestial sphere.[3]
 
 ### Cassiopeia A
 
-Located approximately 11,000 light-years from Earth, **Cassiopeia A** (Cas A) is one of the youngest known supernova remnants in the Milky Way, marking the expanding, shredded debris shell of a massive star's core-collapse explosion.[4][5] Because shock waves heat its expanding ejecta to millions of degrees, Cas A shines vividly in X-ray wavelengths.[4]
+Located approximately 11,000 light-years from Earth, **Cassiopeia A** (Cas A) is one of the youngest known supernova remnants in the Milky Way, marking the expanding debris of a massive star that collapsed and exploded.[4][5] Because shock waves heat its expanding ejecta to millions of degrees, Cas A shines vividly in X-ray wavelengths.[4]
 
 Observations by NASA's Chandra X-ray Observatory have mapped the spatial distribution of heavy elements forged during the explosion—including silicon, sulfur, calcium, and iron—bounded by a jagged outer blast wave.[4] Coordinated multi-observatory campaigns combining the James Webb Space Telescope, Chandra, Hubble, and Spitzer have continued to dissect the remnant's dusty filaments and central neutron star to trace how supernovae seed future generations of stars and planets.[4][5]
 
