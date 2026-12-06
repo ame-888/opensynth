@@ -36,3 +36,11 @@ Different chips provide different musical resources. Common examples include squ
 ## Composition
 
 A music tracker organizes notes and effects into rows grouped as patterns. The tracks can correspond to channels available on the target device, with separate controls for pitch, volume and other effects. Modern trackers can present a similar workflow for several emulated chips.[1][2]
+
+## Sound channels
+
+A chip with only a few independent voices gives a composer choices about which one plays a bass line, a melody or percussion. An effect can change the pitch, waveform or volume over the duration of a note. Noise channels can supply drum-like sounds. Chips named in the Furnace documentation differ in their available waveforms and controls, so the same composition may require different arrangements on two devices.[1]
+
+## Trackers and hardware
+
+Trackers store patterns of notes and effect commands arranged by channel. An order of patterns determines their sequence in the completed piece. Reusing a pattern can simplify changes to repeated material. Software emulation allows composers to work with sound systems they do not physically own, while arrangements aimed at a particular machine can preserve its constraints and the audible results of working within them.[1][2]

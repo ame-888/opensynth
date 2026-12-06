@@ -11,7 +11,7 @@ tags:
   - "Parkour"
   - "Level Design"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Parkour arena shooter"
@@ -43,3 +43,11 @@ Movement abilities include boosts and dashes alongside wall running. Game modes 
 ## Engine change
 
 The 2.0 release, also called *Jupiter Edition*, switched the project from Cube 2 to the Tesseract engine. Its release notes describe changes to the renderer such as real-time lighting and shadows, volumetric lighting, and reflections on water. The new pipeline also changed how maps and models were lit, in addition to expanding the visual effects available to map makers.[2]
+
+## Movement choices
+
+Wall running and dashing change how a player crosses a map and can open routes between platforms that are difficult to reach with ordinary movement. Rule variations can alter how those abilities are used during a match. A map author can take the movement system into account when placing routes and when deciding whether to include large spaces or constricted passages.[1]
+
+## Map collaboration
+
+Players can edit a map inside the game and see the results in the same environment used to play it. Networked editing lets more than one person make changes. An engine change has consequences for those authors as well as players, because lights, water and models can appear differently after the renderer is updated. The 2.0 release illustrates such a shift in the tools available to build and present levels.[1][2]

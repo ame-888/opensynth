@@ -11,7 +11,7 @@ tags:
   - "Ancient History"
   - "Open Source"
   - "Game Editors"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Historical real-time strategy game"
@@ -56,3 +56,11 @@ The in-game manual distinguishes single-player sandboxes and matches against com
 ## Development
 
 The team published Alpha 26 under the name *Zhuangzi* in September 2022. The game's introductory documentation describes it as a work in progress and provides separate starting points for playing and building maps. The game runs through the Pyrogenesis executable, while Atlas can be opened separately to edit a scenario.[1][3]
+
+## Match progression
+
+Units can collect resources and bring them to a suitable building. Resources pay for units, buildings and research. Settlements can advance through phases that make new structures and choices available. The timing of that progression matters because investing in production and investing in an army draw on the same resource supply. Civilizations also have their own available units and buildings, giving choices about where to build and how to defend a new settlement different consequences.[1][2][4]
+
+## The editor
+
+Atlas lets a designer change the terrain, place objects and set up a scenario before testing it. That serves a different purpose from a random map script, which can produce a new layout from the same settings. A scenario can put players into an intentionally specified situation, while a skirmish layout can act as a common setting for matches with several civilization choices.[1][4]

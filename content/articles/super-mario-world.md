@@ -11,7 +11,7 @@ tags:
   - "Platformers"
   - "Super Nintendo"
   - "Super Mario"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Platform video game"
@@ -41,3 +41,11 @@ Mario jumps across pits and platforms, encounters enemies and collects items tha
 ## Releases and modifications
 
 Nintendo published releases for Japan, North America and Europe. Later editions appeared with *Super Mario All-Stars* and through reissue services. The game's editable levels became the basis of fan modifications, including [[Kaizo Mario World]].[1][2]
+
+## The world map
+
+Stages occupy locations on a map. Finishing one can open routes to another, and some stages have alternate exits that reveal different paths. This makes the world map a record of discoveries as well as a way to move between stages. Additional exploration can lead the player back to a level because progress through it can have more than one result.[2][3]
+
+## Movement and objects
+
+Power-ups change the actions available to Mario. Riding Yoshi changes how he moves and how certain opponents and objects can be handled. The effects extend beyond individual encounters because a power-up or mount can affect which part of a level is reachable. The reimplementation used by fan developers records the relationship between those movement rules and the level data that places platforms, enemies and exits.[2][3]

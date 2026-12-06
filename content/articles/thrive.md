@@ -11,7 +11,7 @@ tags:
   - "Evolution"
   - "Open Source"
   - "Game Development"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Evolution simulation game"
@@ -39,3 +39,11 @@ The microbe and multicellular stages share some systems, including the environme
 ## Development
 
 The project uses Godot for its scenes and C# for its main game code. Simulation parameters are maintained separately, in data files and code constants. The development team described version 1.9.0 as the last release planned before the 2.0 milestone for the multicellular stage.[1][2]
+
+## Organisms and surroundings
+
+The player’s organism interacts with environmental conditions represented by the simulation. The characteristics of a particular area influence how a cell can function there, so changes to tolerances affect both what organisms can do and which designs are practical. In the multicellular stage the composition of a colony adds another level of choice, with different cell types contributing to how the overall organism functions.[1][2]
+
+## Systems shared across stages
+
+The project builds later stages alongside systems first introduced in the microbe stage. Certain environmental settings can operate across stages, while changes in the number and roles of cells call for additional simulation rules. The update before the multicellular milestone reworked shared tolerances and introduced more choices specific to coordinated groups of cells. Its release notes show how work on one stage can affect another.[1][2]

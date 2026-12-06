@@ -11,7 +11,7 @@ tags:
   - "Game Jams"
   - "Browser Games"
   - "Modding"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Rhythm game"
@@ -52,3 +52,11 @@ During a song, the game reads a chart and assigns its notes to the opponent or t
 ## Chart editing
 
 Song charts and their metadata can be edited inside the game. The 0.8.6 notes describe changes to the Chart Editor, including the addition of album and sticker-pack metadata fields and more predictable ordering when the editor exports chart data. The same release addressed the naming of exported vocal tracks. The developers maintain separate documentation for people who want to create modifications.[1][2]
+
+## Scoring a chart
+
+A song’s chart determines the lane and time assigned to individual notes and which side of the duel responds to them. The game judges a player’s input by how closely it matches the expected time. A sustained note also asks the player to hold an input beyond its initial press. Missing notes can end the song early when the character’s health runs out, so the meter reflects continuity through the pattern as well as success on isolated notes.[3]
+
+## Modding
+
+A custom song requires a chart in addition to recordings and relevant artwork. The chart editor gives a creator a way to adjust note positions and determine which performer receives a phrase. The open project code and the separate guidance for modifications allow users to work on new material independently of the main project’s releases.[1][2]

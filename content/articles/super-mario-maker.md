@@ -42,3 +42,11 @@ The editor makes platforms, obstacles and enemies available as building pieces. 
 ## Later versions
 
 Nintendo released *Super Mario Maker for Nintendo 3DS*, which included its own set of courses. *Super Mario Maker 2* followed for [[Nintendo Switch]] in 2019 and expanded the tools and course parts available to players.[2][3]
+
+## Editing and testing
+
+A designer can place parts, start play from inside the editor and switch back to change the arrangement. This gives a quick way to check whether a jump, an enemy placement or a sequence of platforms behaves as intended. Game styles influence how the course looks and which behaviors are available. The same idea can consequently take a different form when a designer chooses a different set of conventions.[1]
+
+## Built and shared courses
+
+Nintendo supplied ready-made courses in addition to its editing tools. The Wii U release also made player-made levels available through online sharing. The Nintendo 3DS version retained course creation while offering a different set of distribution features. The Switch sequel expanded its editor and introduced additional ways to build and play courses, carrying the separation between creating a level and playing it across platforms.[1][2][3]

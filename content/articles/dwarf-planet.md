@@ -10,7 +10,7 @@ tags:
   - "Astronomy"
   - "Solar System"
   - "Planetary Classification"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Solar System body"
@@ -39,3 +39,11 @@ A dwarf planet is distinct from a satellite because it orbits the Sun directly. 
 ## Examples
 
 [[Pluto]] and Eris belong to the population of distant bodies beyond Neptune, while Ceres is in the main asteroid belt. Their different locations illustrate that the classification describes an object's physical and orbital properties rather than its distance from the Sun.[1][2]
+
+## Orbital definition
+
+Under the International Astronomical Union’s definition, a dwarf planet orbits the Sun and has enough mass for its gravity to give it a nearly round shape. It has not cleared its orbital neighborhood and is not a satellite. The orbital condition concerns whether a body dominates the zone around its orbit. Gross shape alone cannot establish which category a round body belongs to.[1][2]
+
+## Pluto and Ceres
+
+The discovery of Pluto in 1930 preceded the discovery of many other objects orbiting beyond Neptune. Later finds made it harder to treat Pluto as the only body of its kind. Ceres illustrates a different setting. It orbits in the asteroid belt between Mars and Jupiter, where it also shares a region with many smaller objects. The same formal category can therefore include bodies from widely separated parts of the Solar System.[1][2]

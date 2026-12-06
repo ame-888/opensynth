@@ -11,7 +11,7 @@ tags:
   - "Submarine Games"
   - "Cooperative Games"
   - "Survival Horror"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/FakeFishGames/Barotrauma/blob/d0f6921309e3e172ca9e6113bea8335d5bd35324/Barotrauma/BarotraumaClient/Icon.bmp
@@ -42,3 +42,11 @@ Much of a crew's work takes place inside the vessel. Its equipment includes stat
 ## Submarine editor
 
 The submarine editor lets players arrange structures and equipment, connect devices with wiring, and try the resulting vessel in a test mode. The developer publishes the game's source under a separate end-user license and maintains instructions for people who want to make modifications.[1][2]
+
+## Crew roles
+
+A submarine’s systems make different tasks visible to different people. Crew members can navigate, repair damaged equipment, move supplies or monitor the vessel. An incident can require work in several compartments at once, since breaches and equipment failures affect other tasks. Computer-controlled crew can be ordered to take over some duties when there are too few human participants to operate the stations.[1][2]
+
+## Campaign and construction
+
+Campaign missions take place between settlements under Europa’s ice. The journey and its outcome influence what resources and crew will be available for the next trip. Vessel design changes the conditions during a mission. A builder can map out how crew reach compartments, which devices they can operate and how those devices are connected. The editor supports testing the design as a functional vessel instead of viewing it only as a drawing.[1][2]

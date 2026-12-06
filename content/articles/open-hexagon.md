@@ -11,7 +11,7 @@ tags:
   - "Arcade Games"
   - "Rhythm Games"
   - "Modding"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/vittorioromeo/SSVOpenHexagon/blob/1e2cba71242ab149d548abdb54d3bceb92c33922/art/headercapsule.png
@@ -46,3 +46,11 @@ The challenge consists of staying clear of incoming wall patterns for as long as
 ## Development
 
 Romeo published desktop builds early in the project's development. Version 1.92b, a July 2013 release, offered Windows and Linux binaries. The later project documentation credits Terry Cavanagh as the creator of the game that inspired it and identifies community contributions to the game's source and testing.[1][2]
+
+## Pattern reading
+
+As a wall moves toward the center, the player has to identify which direction remains open and reach it before contact. A sequence can require choosing the next gap while still moving out of the previous one. Rotation changes the visual position of gaps relative to the display without removing the need to move around the same arena. These combined demands explain why the levels can be difficult even though the player has few controls.[1][3]
+
+## Custom levels
+
+Level authors can set properties of the arena and write scripts that introduce patterns. The separation makes the same arrangement of walls behave differently if the surrounding motion or level speed is changed. A collection of patterns can also be reorganized to make a distinct stage. The project’s documentation makes these features available to contributors alongside the original levels.[1][3]

@@ -36,3 +36,11 @@ A contract specifies the underlying asset, quantity and delivery or settlement t
 ## Uses
 
 A producer can use futures to reduce uncertainty about the price it will receive, while a buyer can use them to reduce uncertainty about a future cost. Contracts also exist for currencies and financial instruments. A trader who is not hedging an underlying exposure can use futures to take on the risk of price changes.[1][2]
+
+## Matching an exposure
+
+An organization can use a futures position to offset a change in the cash price it expects to face later. For example, a change that reduces expected proceeds from selling a physical commodity can increase the value of a corresponding position. The protection depends on how closely the contract resembles the underlying exposure in quantity, timing and price behavior. A mismatch leaves some exposure even when both positions move in the intended direction.[1][2]
+
+## Settlement
+
+The terms of a contract specify what happens when it expires. Some contracts provide for delivery of a commodity, and others specify a financial settlement. Participants can also offset a position on the exchange before expiry. The standardization that permits offsetting makes a futures contract different from an agreement individually negotiated to match every feature of a particular transaction.[1][2]

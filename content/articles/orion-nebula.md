@@ -10,7 +10,7 @@ tags:
   - "Astronomy"
   - "Nebulae"
   - "Star Formation"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Emission nebula"
@@ -40,3 +40,11 @@ The bright visible nebula is part of a larger complex of clouds of gas and dust.
 ## Star formation
 
 Observations reveal numerous young stars embedded around the nebula. Some are surrounded by disks of gas and dust. Their presence makes the region useful for studying the early stages of stellar and planetary formation.[1]
+
+## Ionized gas
+
+Ultraviolet radiation from hot young stars ionizes gas in part of the cloud. Light is emitted when electrons recombine with ions or when excited atoms and ions change energy levels. The observed spectrum enables astronomers to identify elements and infer conditions in the gas. A bright emission nebula can occupy the exposed portion of a larger cloud, whose cold material does not glow in the same way in visible light.[1][2]
+
+## Young stars
+
+The Orion region is close enough for telescopes to distinguish individual young stars and material around them. Some stars are surrounded by disks. Radiation from the more massive young stars can also affect nearby gas and disks, so the surrounding environment influences the development of individual systems. Infrared observations provide a view of sites still partly hidden by dust and can reveal populations that are less conspicuous in visible images.[1][2]

@@ -11,7 +11,7 @@ tags:
   - "Art Games"
   - "Experimental Games"
   - "Pixel Art"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/jasonrohrer/Passage/blob/2f713f261dc907f6feda106ebbee0464eeab791d/gameSource/iPhone/screenShot.png
@@ -42,3 +42,11 @@ Players can travel through a maze, look for treasure chests, and choose whether 
 ## Development
 
 Rohrer created *Passage* for Gamma256 and released its first version in November 2007. An update later that month added a chiptune soundtrack. In his accompanying statement, Rohrer described the game as a memento mori and explained how the movement of the character across the display was meant to suggest time passing.[1][2]
+
+## Image and time
+
+The display gives the player a long, narrow view of the scene. At the start the character stands toward one side, with the unexplored path ahead occupying most of the image. The character gradually moves across the view over the course of play. The view of what lies ahead diminishes as the visible portion of previously crossed terrain increases. Rohrer described this visual shift as a way to express the changing relationship between memory and possibility over a lifetime.[1]
+
+## Two routes
+
+A player can spend time progressing through open space or exploring the more enclosed maze in search of treasure. The companion affects navigation because the pair takes up more space than a person alone. Rohrer used this spatial constraint to give the decision to travel together a consequence for the routes the player could take. The ends of both routes come from the same passage of time.[1]

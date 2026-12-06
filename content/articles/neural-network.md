@@ -10,7 +10,7 @@ tags:
   - "Artificial Intelligence"
   - "Machine Learning"
   - "Neural Networks"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Machine learning model"
@@ -36,3 +36,11 @@ A network may organize its operations into successive layers. Linear layers comb
 ## Training
 
 Training commonly involves defining a measure of error and calculating how it changes as the model's parameters change. Backpropagation computes those derivatives through the network. An optimization procedure can then adjust the parameters with the aim of reducing the error.[1][2]
+
+## Composition
+
+Each layer provides values to another part of the model. A layer can first combine its inputs numerically, then apply an activation function. The nonlinear function allows the composition of layers to express relationships that a sequence of linear operations alone would not. In a classification model, the final values may represent scores for alternative classes.[1]
+
+## Training and prediction
+
+During training, a loss quantifies how a model’s outputs differ from the training objective. Automatic differentiation tracks the operations used to compute that loss and gives derivatives with respect to parameters. An optimizer uses them to decide how to update the network. Prediction uses the resulting parameter values to process an input, and does not require a label or a parameter update for each output it produces.[1][2]

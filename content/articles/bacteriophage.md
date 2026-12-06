@@ -10,7 +10,7 @@ tags:
   - "Microbiology"
   - "Viruses"
   - "Bacteria"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Virus"
@@ -36,3 +36,11 @@ A phage particle contains genetic material within a protein shell. Many familiar
 ## Life cycles
 
 Some infections end with release of new particles when the host cell breaks open. In other infections, viral genetic material persists in the host lineage, which can continue dividing before active viral reproduction resumes.[2]
+
+## Diversity
+
+Bacteriophages are a diverse collection of viruses associated with bacteria. Some have a protein head and a tail, while other forms have different structures. Their genetic material is enclosed in a protective coat. The bacteria with which a phage is associated are part of the context needed to describe it, since a phage can interact with a limited set of hosts.[1][2]
+
+## Ecological role
+
+Phages occur where bacterial communities are found. Their interactions can affect which bacteria persist in an environment and how material moves through a community. Some infections end with the destruction of a cell, releasing substances that can become available to other organisms. Other associations can persist through divisions of the host cell. These different outcomes help explain why a bacterial community and its viruses can change together over time.[1][2]

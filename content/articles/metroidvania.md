@@ -32,3 +32,11 @@ Players can encounter obstacles before they have the means to pass them. Later a
 ## Examples
 
 The design appears in games with different forms of movement and combat. *SteamWorld Dig 2* pairs exploration with mining, *Rusted Moss* emphasizes a grappling hook and *Monster Sanctuary* adds collecting and battling creatures.[1]
+
+## Routes and abilities
+
+A player often sees an inaccessible ledge or passage before learning which ability makes it reachable. A new movement skill has a local use in the area where it is acquired and a broader use in the rest of the map. Returning to an earlier junction can lead into a different region or turn a longer trip into a shortcut. That gives earlier locations a continuing role after their first visit.[1]
+
+## Variations
+
+The underlying relationship between equipment and access can support markedly different main activities. Mining in *SteamWorld Dig 2* changes how the player creates a route. The grappling hook in *Rusted Moss* makes movement itself a sustained challenge. In *Monster Sanctuary* the player develops a collection of creatures alongside the exploration. The examples give the label a common spatial meaning while allowing different mechanics and settings.[1]

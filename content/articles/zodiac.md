@@ -10,7 +10,7 @@ tags:
   - "Celestial Coordinates"
   - "Astronomy"
   - "Solar System"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Region of the sky"
@@ -39,3 +39,11 @@ The band extends roughly nine degrees to either side of the ecliptic. The Sun ad
 ## Constellations and signs
 
 Traditional astrology divides the ecliptic into twelve signs. Constellations, as used in modern astronomy, are bounded regions of unequal size. The ecliptic also crosses Ophiuchus, a region outside the traditional set of twelve zodiac signs.[1][2]
+
+## The ecliptic
+
+During the year, the Sun appears to move eastward against the field of distant stars. Its apparent path is the ecliptic, which corresponds to the projection of Earth’s orbital plane on the sky. The Moon and visible planets usually remain near it because their orbital planes differ relatively little from Earth’s. This gives the band around the ecliptic a practical role in locating and describing the moving bodies of the Solar System.[1]
+
+## Signs and constellations
+
+The traditional zodiac signs partition a circle into twelve equal sections. Astronomical constellations instead have boundaries enclosing regions of unequal width. The Sun’s path also crosses Ophiuchus, a constellation without a traditional zodiac sign. Precession shifts the position of the equinoxes with respect to the stars over time, affecting how a division tied to the seasons lines up with the modern constellations.[1][2]

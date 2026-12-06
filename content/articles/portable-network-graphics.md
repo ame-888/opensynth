@@ -28,3 +28,15 @@ A PNG datastream begins with a fixed signature followed by chunks. The image hea
 ## Pixels and frames
 
 PNG applies reversible filtering to the pixel data before compression. Decoding restores the original pixel values, including opacity when an alpha channel is present. The third edition of the W3C specification also describes animated PNG, which adds chunks for frame data and playback control.[1]
+
+## Color and transparency
+
+Indexed-color PNG stores numbers that refer to entries in a color palette. A truecolor image stores red, green and blue samples for each pixel, and a grayscale image stores intensity samples. Transparency can come from a full alpha channel or from a chunk that supplies transparency values for palette entries or identifies a transparent sample value. Color-related chunks can identify the intended color space and help decoders display images consistently.[1]
+
+## Filtering and decoding
+
+Each scanline can use a filter chosen from a small set of reversible predictors. The filter transforms byte values relative to neighboring bytes to give the compressor more predictable data. A decoder reverses both compression and filtering to recover the samples. The Adam7 interlace option transmits pixels in a sequence of passes, enabling a decoder to show a coarse representation before it receives all the image data.[1]
+
+## Compatibility
+
+The specification distinguishes critical chunks, which a decoder needs to interpret the image, from ancillary chunks, which add information that some decoders can ignore. This allows software to show an image even when it does not recognize every optional feature. In an animated PNG, the default image can also serve as a still representation for software that only handles ordinary PNG images.[1]

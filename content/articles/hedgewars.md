@@ -11,7 +11,7 @@ tags:
   - "Turn-Based Strategy"
   - "Artillery Games"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/hedgewars/hw/blob/078e15ae38d3c05438205c19cd56102ede5a0856/frontend-qt6/res/HedgewarsTitle.png
@@ -42,3 +42,11 @@ A team can contain up to eight hedgehogs. Each turn has a time limit during whic
 ## Campaigns and rules
 
 The game includes campaigns such as *A Classic Fairytale* and *A Space Adventure* alongside ordinary matches. The project also documents rule variations that change parts of a match, including wind and turn timing. Some rules and tools affect which routes remain open as a map changes during play.[1][2]
+
+## Terrain and timing
+
+Destructible terrain makes played turns affect what later turns can accomplish. Altering a platform can open a route to a new position or expose a team member who was sheltered. The timer matters because moving to a position uses time that could otherwise go toward the action taken there. Equipment for movement and changes in the environment can therefore be as important to a turn as the final attack.[1][2]
+
+## Types of matches
+
+A competitive match can be configured with different rules and maps. Campaign missions allow the same mechanics to appear in prescribed situations, where a designer can determine the terrain, equipment and sequence of objectives. The contrast in setup influences whether a player has to improvise against another team or work out a route through a scripted challenge.[1][2]

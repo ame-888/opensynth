@@ -32,3 +32,11 @@ A work can use a limited point of view to leave the audience uncertain about a c
 ## Video games
 
 Games can develop these effects through the information available to the player and the actions the player can take. *Doki Doki Literature Club Plus!* begins in the setting of a school literature club, while *MADiSON* uses a first-person view and confinement to frame its horror.[1]
+
+## Perspective
+
+A limited viewpoint can make the audience share a character’s inability to interpret events. Gaps in testimony, changes in a familiar setting and conflicting clues can create several explanations that remain possible for part of the story. Sustaining that uncertainty takes a different narrative form from presenting a threat as soon as characters encounter it. Viewpoint can remain important even after the story makes some details clear.[1]
+
+## Interactivity
+
+In a game, uncertainty can concern which actions are possible as well as what has happened. A view confined to a room or shown from one character’s perspective restricts the player’s knowledge of the setting. A familiar premise can establish expectations that later events complicate. The literature-club setting of *Doki Doki Literature Club Plus!* and the first-person confinement in *MADiSON* exemplify two ways to use these constraints.[1]

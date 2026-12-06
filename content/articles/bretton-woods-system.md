@@ -32,3 +32,15 @@ Delegates from 44 countries met in Bretton Woods, New Hampshire, to design rules
 ## Exchange rates
 
 Participating countries established par values for their currencies. The United States undertook to convert dollars held by foreign monetary authorities into gold at 35 dollars per troy ounce. The system came under pressure as dollar holdings abroad grew relative to US gold reserves. The United States suspended gold convertibility in 1971, and major currencies moved to floating exchange rates by 1973.[1]
+
+## Adjustment rules
+
+A country could propose changing its exchange-rate parity when it faced a fundamental imbalance. The arrangement was intended to give governments some room to address persistent pressures while discouraging frequent competitive devaluations. Countries could maintain certain controls on movements of capital, preserving scope to pursue domestic policies alongside fixed exchange rates. The International Monetary Fund offered a source of financing for members experiencing external payment difficulties.[1][2]
+
+## Gold convertibility
+
+The system required enough dollar reserves to support trade and payments. As foreign holdings of dollars grew, governments became concerned that the United States could have difficulty redeeming them all for gold at the agreed price. The number of dollars abroad and the size of the US gold stock therefore affected confidence in the dollar’s official value. The suspension of redemption in 1971 severed that link, and attempts to negotiate new fixed parities gave way to floating rates among the major currencies.[1]
+
+## Institutions afterward
+
+The end of the exchange-rate arrangement did not dissolve the institutions founded at Bretton Woods. The IMF continued to provide financing to member countries, monitor economic and financial conditions and offer policy advice. The distinction between the fixed-rate system and the organizations created at the conference explains why the Bretton Woods name is used for both a historical monetary arrangement and institutions that outlasted it.[1][2]

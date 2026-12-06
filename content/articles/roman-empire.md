@@ -10,7 +10,7 @@ tags:
   - "Roman History"
   - "Mediterranean"
   - "Ancient States"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Ancient state"
@@ -41,3 +41,15 @@ Octavian defeated his rivals in the civil wars and received the title Augustus i
 ## Provinces and division
 
 Taxation, trade and provincial administration linked the capital to widely separated regions. In late antiquity imperial power shifted eastward, with Constantinople becoming a major capital. Roman government continued there after imperial rule had broken down in the West.[2][3]
+
+## Imperial government
+
+Augustus established a form of government later called the principate. Its forms borrowed from institutions of the republic, but access to major commands and the loyalty of the army concentrated power in the emperor’s position. Provinces were administered in different ways. Local officials and elites continued to carry out many functions under imperial oversight.[1][2]
+
+## Mediterranean economy
+
+Ships and roads moved grain, pottery and other goods across long distances. Taxes and military spending linked provincial economies to the work of government. Infrastructure could serve commercial and military purposes at the same time. Regional specialization and the movement of goods did not produce a uniform economy, and provinces varied in the kinds of wealth and labor on which they depended.[2]
+
+## Later empire
+
+The rise of Constantinople as an imperial center reflected the economic and strategic importance of the eastern provinces. Rule was at times divided among emperors responsible for different regions. When imperial rule ended in the West in the fifth century, government in the East continued under Roman institutions. The division therefore marks a change in the history of the state that differed from one region to another.[3]

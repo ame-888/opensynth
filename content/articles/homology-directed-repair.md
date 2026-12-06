@@ -36,3 +36,11 @@ When both strands of a DNA molecule break, the cell can use an intact matching r
 ## Relationship to other pathways
 
 Cells can also join broken ends through [[Non-homologous end joining|non-homologous end joining]]. These processes address the same form of damage through different mechanisms. Which process occurs depends on the context of the break and the cell's repair machinery.[1][2]
+
+## Use of a template
+
+Homology-directed repair restores information around some breaks in DNA by using a substantially matching sequence. A copy of the chromosome made during the cell cycle can provide such a sequence. The existence of a matching copy helps explain how the cell can compare information across a damaged region and recover sequence that is no longer present on the broken molecule.[1][2]
+
+## Relationship to other repair
+
+Cells can also repair breaks through pathways that join ends without copying a matching template. The availability of an undamaged template is one of the conditions relevant to which kind of repair occurs. Researchers distinguish the repair processes because they can have different consequences for the sequence near the break. Homology-directed processes are also relevant to understanding how chromosomes keep their integrity during growth and cell division.[1][2]

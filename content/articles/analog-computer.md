@@ -36,3 +36,11 @@ A mechanical device can represent a value by the angle of a shaft or pointer. Ge
 ## Astronomical example
 
 The [[Antikythera mechanism]] used gears and dials to represent several astronomical and calendrical cycles. With a change of the input, different outputs advance according to their gearing, showing relationships among cycles such as months and years.[1][2]
+
+## Physical relationships
+
+An analog calculation uses a correspondence between a measurable quantity and a value of interest. A larger angle or displacement can represent a larger physical amount in the problem. Components connected to that input cause another quantity to change in a known way. If one shaft turns at a fixed ratio to another one, for example, the output can represent scaling of the variable assigned to the first.[1]
+
+## Several outputs
+
+A single adjustment can change several linked quantities at once. In the Antikythera mechanism, separate gear trains and dials represented different cycles. The user could compare their positions as the model advanced. The example illustrates a benefit of a continuous physical model: relationships can be visible together during a change. Its interpretation still depends on how the scales have been chosen and how closely the mechanism represents the astronomical periods of interest.[1][2]

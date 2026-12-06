@@ -11,7 +11,7 @@ tags:
   - "Cooperative Games"
   - "Time Trials"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Cooperative racing game"
@@ -43,3 +43,15 @@ The server tracks separate states for starting and finishing a course. Its team 
 ## Distribution
 
 The project describes DDNet as its own version of DDRace. It maintains game and server code in its public repository and distributes playable builds through its website and Steam.[1]
+
+## Cooperative obstacles
+
+DDRace maps build courses around the interactions inherited from *Teeworlds*, including precise jumping and hooking. The actions of one teammate can affect another’s position, so a group can solve a sequence by moving in coordination. The route is timed as a race, while some parts of a map reward cooperation that would make little sense in a race of entirely independent runners.[1][2]
+
+## Recording finishes
+
+The server needs to work out who participated in a run and whether every required member completed it. The start and finish markers operate within a continuous multiplayer match, so they maintain information about a team’s run alongside the states of individual players. Separating those states lets a server apply different rules to a run credited to an individual and a completion recorded for a group.[2]
+
+## Maps and releases
+
+The project organizes its playable distribution around client and server software and the courses hosted on servers. The open development repository supplies the shared code, while new or revised maps can change what skills a server’s races test. Different courses can therefore offer different experiences with the same movement and team mechanics.[1]

@@ -10,7 +10,7 @@ tags:
   - "Japanese History"
   - "Imperial Court"
   - "Japanese Literature"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Japanese historical period"
@@ -36,3 +36,15 @@ The Fujiwara family gained influence through marriage ties with the imperial fam
 ## Rise of warrior families
 
 Provincial warriors acquired power through local landholding, government service and military alliances. The struggle between the Taira and Minamoto families culminated in the Minamoto victory in 1185, after which warrior government developed at Kamakura.[1][2]
+
+## The imperial capital
+
+Heian-kyō supplied a planned setting for the court and its institutions. Officials and aristocratic families developed extensive ties around appointments, marriage and land. The Fujiwara became especially influential by marrying into the imperial house and acting as regents. That influence shows how a family could shape government while emperors continued to hold the throne.[1][2]
+
+## Literary practices
+
+Writing at court included formal records, poetry and prose. Writers such as Murasaki Shikibu used the spoken and written conventions of aristocratic relationships as part of their descriptions of court life. Literature surviving from this setting offers evidence of readers’ interests and of the material culture of the society that sustained their work.[1]
+
+## Provincial power
+
+Warrior families developed bases in the provinces through service and control of land. Their rivalries increasingly influenced politics at the capital. The conflict that ended with Minamoto victory in 1185 changed where military and political decisions were made. Institutions associated with the court continued even as military government developed outside it.[1][2]

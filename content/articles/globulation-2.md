@@ -11,7 +11,7 @@ tags:
   - "Real-Time Strategy"
   - "Colony Games"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/Globulation2/glob2-marketing/blob/58aa42a0a40728b36da5871ee8755fd3079d34dc/assets/storefront/captures/desktop/web-1920/01-hero-marchland-colony-under-raid-1920x1080.jpg
@@ -41,3 +41,11 @@ Instead of directing each unit individually, players place buildings and establi
 ## Development
 
 The project distributes the game for computers, mobile devices, and browsers. Its update notes document efforts to preserve compatibility across those platforms. The 0.11.9.3 release, for example, reduced the memory cost of higher-resolution graphics by changing how the game stores copies of sprites and background terrain.[1][2]
+
+## Allocation of work
+
+The colony needs globs to deliver resources, carry out construction and supply buildings. A player can set how much labor a building can receive and influence which job the colony works on first. The agents then select and move to tasks on their own. A worker traveling or completing one task is not immediately available for another, so the arrangement of the colony can influence whether the initial priorities are realized quickly.[1]
+
+## Strategy and interface
+
+The interface expresses actions as orders to the colony instead of a sequence of instructions to each worker. Players can guide where globs explore or attack while leaving individual movement to the simulation. The developer uses the same type of indirect control for different platforms while adapting technical aspects such as the way graphics are managed on systems with different resource limits.[1][2]

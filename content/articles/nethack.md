@@ -11,7 +11,7 @@ tags:
   - "Dungeon Crawlers"
   - "Game History"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Roguelike dungeon crawler"
@@ -43,3 +43,11 @@ The guidebook describes the goal as retrieving the Amulet of Yendor and escaping
 ## Version 5.0
 
 The development team identifies *Hack* and *Rogue* as predecessors of NetHack and describes 5.0 as a continuation of the 3.6 line. The update changed both the build process and when some data files are read. Lua text replaced earlier build-time processing of dungeon and level descriptions and quest text, moving their processing into the game while it runs.[2]
+
+## Character and inventory
+
+The selected role affects which equipment and powers are available at the beginning. In the dungeon, the player finds objects whose properties may need to be identified before their use is clear. Potions, scrolls, tools and food can affect survival in different ways. A useful action can depend on combining what the character knows about an object with what is happening on the current level.[1]
+
+## Routes through the dungeon
+
+The main route leads deeper, with additional branches and special levels offering their own encounters. The objective includes bringing the amulet back, so the direction of travel changes after it is obtained. Characters are lost when a run ends in death, giving discovery and retreat consequences across the rest of that game. Familiarity with the rules can carry into a new attempt even though the layout changes.[1][2]

@@ -36,3 +36,11 @@ Projects store information about locations, characters and behavior. Games made 
 ## Compatibility
 
 The EasyRPG project develops a player that can interpret games produced with RPG Maker 2000 and 2003 on several platforms. Its work preserves a way to run games made for older versions of the tools.[1][2]
+
+## Maps and events
+
+A designer arranges a map from tiles and adds events to it. An event can represent a conversation, a change of location or logic triggered by the player’s actions. Project data records these choices for the game player to interpret when the map is visited. Readable game data therefore includes conditions and behavior in addition to the location of rooms, characters and scenery.[1][2]
+
+## Editor and interpreter
+
+An editor changes the stored description of a game. Its player loads the description and reproduces the resulting behavior, including conditions used by events and references to assets. A replacement player needs to reproduce those details to run existing projects faithfully. EasyRPG documents differences among the older releases it supports, which is important because compatibility with one edition does not establish compatibility with the entire family.[1][2]

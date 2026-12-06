@@ -11,7 +11,7 @@ tags:
   - "Shoot 'em Ups"
   - "Bullet Hell"
   - "Fangames"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/taisei-project/taisei/blob/88924bb24631f04ffb337e4c04f4fc0a9b87908c/atlas/common_ui/menu/logo.webp
@@ -46,3 +46,11 @@ The player controls a character seen from above and fires while avoiding pattern
 ## Development
 
 The project distributes builds for Windows, macOS, Linux, and browsers with WebGL support. It is developed separately from the original *Touhou Project* series. The 1.4.6 release addressed problems in stage practice and made Vulkan the default renderer on Windows.[1][3]
+
+## Patterns and scoring
+
+A stage mixes regular enemies with bosses that use changing projectile patterns. The focus control trades speed for finer motion and changes the player’s shot, giving the same character distinct ways to handle broad gaps and confined space. Collecting power items raises the strength of the current attack. The playable characters differ in firing behavior, affecting which positions provide a useful angle of attack.[1][2]
+
+## Practice and presentation
+
+Stage practice and spell practice let players repeat different portions of a run. Repeating a full stage includes movement through ordinary encounters, whereas spell practice isolates a boss pattern. This structure lets a player learn an obstacle without repeating all the earlier stages. The project’s release notes cover improvements to these modes alongside technical work such as choosing a different graphics backend by default.[1][2][3]

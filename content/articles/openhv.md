@@ -11,7 +11,7 @@ tags:
   - "Real-Time Strategy"
   - "Science Fiction"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/OpenHV/OpenHV/blob/cefcfa7ea58b8ca612ff54a405f13242bae48240/mods/hv/bits/ui/logo.png
@@ -42,3 +42,11 @@ Opponents can play over a local network or the internet. A skirmish mode provide
 ## Maps
 
 The integrated editor lets players make maps within the rules of the game. The developers maintain distinct game data for the project's units and settings on top of the shared OpenRA engine. Updates to the game can change terrain placement rules or unit behavior, independently of changes to that engine.[1][2]
+
+## Map and match
+
+A map defines the space in which players place bases and move units. Terrain affects where a structure can be placed and where a ground unit can move. Aircraft can bypass some ground constraints and give a different role to a transport unit. Replays retain a record of the actions in a game, allowing the same match to be examined after play.[1][2]
+
+## Project relationship
+
+OpenHV uses OpenRA’s engine with its own units, artwork and game rules. This lets the same underlying facilities support a game with a distinct setting and balance. Updates to transport behavior, terrain rules, or support powers can come from the OpenHV game module while improvements in editing and networking can be shared through the engine project.[1][2]

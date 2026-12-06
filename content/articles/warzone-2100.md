@@ -11,7 +11,7 @@ tags:
   - "Vehicle Design"
   - "Open Source"
   - "Game Preservation"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Real-time strategy game"
@@ -52,3 +52,11 @@ Custom units combine a body, propulsion system, and turret. Propulsion also affe
 ## Source release
 
 Eidos and Pumpkin Studios released the source code under the GNU General Public License in December 2004. The remaining music and video files followed later. The Warzone 2100 Project has maintained the game since the release and replaced proprietary technologies with open-source counterparts. Version 4.7.0 was distributed for Windows, macOS and Ubuntu alongside an archive containing the source and game data.[1][2]
+
+## Research and designs
+
+Unlocking a new component through research makes it available for designs when the necessary factory capacity exists. The player can choose combinations for a given role, pairing a propulsion type with a body and turret. A design can remain in use even after alternatives become available. Decisions about research, power and factory development consequently determine how quickly a new unit concept can be put into service.[1][3]
+
+## Persistent campaign
+
+A campaign can return the player to a base developed during an earlier mission. The time and materials spent expanding it can affect more than one scenario. Skirmishes and network matches offer independent contests with their own starting conditions. The community project’s continued development preserves these modes while changing the systems that support installation, rendering and compatibility on more recent operating systems.[1][2]

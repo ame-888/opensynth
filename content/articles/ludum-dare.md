@@ -10,7 +10,7 @@ tags:
   - "Video Games"
   - "Game Jams"
   - "Independent Games"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Game jam"
@@ -36,3 +36,11 @@ The event site runs on software developed for Ludum Dare and later named Jammer 
 ## Entries
 
 A jam entry can become the starting point for a more extensive project. *Friday Night Funkin'*, a rhythm game built with HaxeFlixel for Ludum Dare 47, later became available as a web game and as downloadable builds.[2]
+
+## Event format
+
+A Ludum Dare event assembles many short projects in one period, giving each entry a page through which players can find the game and read its description. A jam build can show how a small set of mechanics works even when it has a short play time or little content. The shared event site makes projects discoverable together while allowing developers to distribute them separately.[1]
+
+## Continued development
+
+Some authors return to a project after the event. *Friday Night Funkin’* illustrates the difference between a jam submission and a longer-lived project. Its developers retained the rhythm-duel format while continuing to publish versions and releasing builds on several systems. The original context helps explain why records of the project list an event submission as well as later releases.[1][2]

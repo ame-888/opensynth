@@ -11,7 +11,7 @@ tags:
   - "Empire Building"
   - "Open Source"
   - "Modding"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Empire-building strategy game"
@@ -51,3 +51,11 @@ Version 3.1 rebalanced the civ2civ3 ruleset and gave authors more options for wr
 Freeciv separates the client interface from the server that runs a game. Version 3.1 added Qt 6 and GTK 4 clients. Many older saved games can be loaded in 3.1, but 3.0 and 3.1 clients and servers cannot be mixed in multiplayer.[2]
 
 Freeciv-web connects the Freeciv server to a browser client. The web project provides a two-dimensional isometric view and a three-dimensional WebGL view. The server is distributed under the GNU General Public License and the web client under the GNU Affero General Public License.[3]
+
+## From settlement to empire
+
+Cities compete for territory and put surrounding resources to use. New technologies can change what a city can construct and which actions units can perform. The turn structure lets a player plan the relationship between exploration, growth and defense, and changes in the rules can shift the importance of each. The available rulesets therefore offer more than a different set of graphics for the same strategy.[1][2]
+
+## Multiple interfaces
+
+The server maintains the state of the match, while a client presents the map and choices to the player. Players can use different supported desktop interfaces with the same server-side rules. Freeciv-web makes a similar separation with a browser client. Client availability, protocol compatibility and the ability to load rules and saved games are related but distinct concerns when moving a match between versions.[1][2][3]

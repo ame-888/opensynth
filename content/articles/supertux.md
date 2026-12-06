@@ -11,7 +11,7 @@ tags:
   - "Open Source"
   - "Game Editors"
   - "Linux Games"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Side-scrolling platform game"
@@ -43,3 +43,11 @@ The story begins with Tux and Penny on the Antarctic ice. Tux loses consciousnes
 ## Level design
 
 Version 0.7.0 revised the levels and story in the main campaign, *Revenge in Redmond*, and the first bonus island. New movement options included crawling, sliding down slopes, and rolling rocks. The update also added local multiplayer and reworked the level editor.[2]
+
+## Movement and routes
+
+The campaign organizes stages into worlds that Tux visits in his search for Penny. Terrain can put a route above or below an enemy or require the player to arrive with enough room to jump. The ways of interacting with obstacles expanded in later versions. Crawling and sliding, for example, let level designers ask for movement through spaces different from those built around standing and jumping.[1][2]
+
+## Community levels
+
+The level editor gives players access to elements used in the campaign. A designer can assemble a course, adjust where enemies and objects appear and try the results in play. Updates to the editor and rules can affect both the supplied levels and those made separately by users. The 0.7.0 release combined work on new movement options with revisions to the original campaign and editing tools.[1][2]

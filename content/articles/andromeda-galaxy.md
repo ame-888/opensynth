@@ -10,7 +10,7 @@ tags:
   - "Astronomy"
   - "Galaxies"
   - "Local Group"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Spiral galaxy"
@@ -40,3 +40,11 @@ Andromeda displays the disk, central concentration of stars and spiral structure
 ## Distance
 
 In the 1920s, Edwin Hubble identified Cepheid variables in Andromeda. The relationship between their pulsation period and luminosity let him estimate the distance from their apparent brightness. The measurements placed the object outside the Milky Way and helped establish its status as a separate galaxy.[3]
+
+## Distance
+
+Edwin Hubble identified Cepheid variable stars in Andromeda during the 1920s. The relationship between a Cepheid’s period and luminosity gives a way to estimate its distance from its brightness as seen from Earth. The distance Hubble obtained placed Andromeda far outside the Milky Way, helping establish that some objects then called spiral nebulae were independent galaxies. Later calibrations revised the estimate, while retaining the conclusion about its great distance.[2][3]
+
+## Structure
+
+Andromeda is a spiral galaxy with a central bulge and an inclined disk. The tilt changes how its structures appear from Earth because large parts of the disk are seen in projection. The galaxy contains older stars in its bulge and younger populations in parts of its disk. As a large spiral near the Milky Way, it gives astronomers a view of a system resembling the broad shape of our galaxy from the outside.[1][2]

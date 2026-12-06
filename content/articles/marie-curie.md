@@ -33,3 +33,15 @@ Born Maria Skłodowska in Warsaw, Curie moved to Paris to study science at the S
 ## Nobel prizes
 
 Curie shared the 1903 physics prize with Pierre Curie and Henri Becquerel for research on radiation. She received the 1911 chemistry prize for work that included the discovery of polonium and radium and the isolation of radium. In her chemistry Nobel lecture, she described how measurements of radioactivity could guide chemical analysis.[1][2]
+
+## Measurements and separation
+
+Curie measured the electrical conductivity of air exposed to radiation as a way of comparing samples. Uranium minerals such as pitchblende were more active than the uranium they contained could account for. She and Pierre Curie followed the activity through successive chemical separations, looking for fractions whose activity increased as other constituents were removed. Their work associated polonium with a fraction resembling bismuth and radium with one resembling barium.[1][2]
+
+## Laboratory and teaching
+
+After Pierre Curie died in 1906, Marie Curie took over his teaching position at the Sorbonne. She continued research and directed laboratory work on radioactivity. During the First World War, she helped organize mobile and fixed X-ray services for medical use. This wartime work applied another branch of radiation research to locating injuries in patients.[1]
+
+## Chemical significance
+
+In her 1911 lecture, Curie discussed radioactivity as a property through which elements could be identified in very small quantities. The work joined a physical measurement with a chemical problem. Activity indicated where to look, while isolation and measurement of properties such as atomic weight helped establish the identity of the new element.[2]

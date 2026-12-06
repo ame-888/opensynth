@@ -11,7 +11,7 @@ tags:
   - "Roguelikes"
   - "Dungeon Management"
   - "Strategy Games"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/miki151/keeperrl/blob/95d2be4e97db2243210a71918e36a533ad94dcd1/data_free/ui/logo4small.png
@@ -49,3 +49,11 @@ The campaign places the keeper's base on a map alongside opponents and potential
 ## Release
 
 The project distributes the game through Steam and itch.io and publishes its source code and campaign data separately. The repository describes how to build the client on desktop systems. Its public release history includes the 1.0 series and subsequent fixes, including a release dated May 31, 2024.[1][4]
+
+## Campaign map
+
+A keeper establishes a base at one site while other factions occupy places around it. The map can place opponents at different levels of importance for a campaign. Assigning a faction as an ally instead of an enemy changes the available surroundings without changing the fact that it has its own settlement. This allows campaign authors to configure a run by changing relationships as well as sites.[1][2][3]
+
+## Management and exploration
+
+The management side concerns the activity of a dungeon and its inhabitants. The exploration side exposes individual characters to locations and encounters outside that base. The map gives those activities a shared frame, since the resources and occupants available at the base influence what a player can attempt elsewhere. The project’s public campaign definitions record the enemy categories and example sites used to build those conditions.[1][2][3]

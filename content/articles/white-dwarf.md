@@ -10,7 +10,7 @@ tags:
   - "Astronomy"
   - "Stellar Remnants"
   - "Stellar Evolution"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Stellar remnant"
@@ -36,3 +36,11 @@ A white dwarf can hold a mass comparable to the Sun's in a volume comparable to 
 ## Binary systems
 
 In a binary system, a white dwarf can draw material from a companion. Hydrogen accumulated at the surface can produce a nova outburst. The activity of a white dwarf therefore depends in part on whether a nearby star continues to supply it with matter.[2]
+
+## Support and cooling
+
+A white dwarf is supported against gravity by electron degeneracy pressure. This pressure arises because electrons cannot all occupy the same quantum state. A white dwarf can remain stable as it cools, since that form of support persists at temperatures too low for nuclear fusion. Its luminosity decreases as stored heat escapes. Models of this cooling can help estimate the time since the star became a remnant.[1]
+
+## Binary systems
+
+A white dwarf in a close binary can receive matter from its companion. Accumulated material can undergo a surface outburst, producing a nova without necessarily destroying the white dwarf. Under other circumstances involving white dwarfs in binary systems, a thermonuclear explosion can disrupt the star and produce a Type Ia supernova. The distinction concerns the extent of the burning and the fate of the stellar remnant.[2]

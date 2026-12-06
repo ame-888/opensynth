@@ -32,3 +32,13 @@ An object is enclosed by braces and contains pairs of string names and values. A
 ## Interoperability
 
 RFC 8259 specifies UTF-8 for JSON exchanged between systems outside a closed ecosystem and recommends that each object use unique names. Duplicate names can produce inconsistent results because parsers differ in how they handle them. The ECMA-404 standard defines the syntax while leaving applications to agree on what the values represent.[1][2]
+
+## Text representation
+
+Strings are delimited by double quotation marks. A backslash introduces escape sequences for characters such as a quotation mark inside a string or a line break. Numbers are written in decimal form and may include a fraction or an exponent. The grammar excludes values such as infinity and NaN. Comments and trailing commas fall outside the standard JSON grammar, even though some tools accept extensions.[1][2]
+
+## Parsing and exchange
+
+The format is independent of the internal types used by a particular programming language. Two implementations can parse the same number using different levels of precision, especially outside the range that common binary floating-point representations handle exactly. RFC 8259 also describes complications when text contains escaped code units that do not form a valid Unicode character. Successful transmission of the bytes and agreement on the meaning of their decoded values are separate concerns.[1][2]
+
+The syntax describes what can appear in a JSON text. A separate application-level agreement can specify, for example, which members an object must contain and which kinds of values each member can have. In web exchanges, the registered media type for JSON is *application/json*.[1][2]

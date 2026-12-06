@@ -29,3 +29,13 @@ The Albula line, opened in 1904, crosses mountainous terrain between Thusis and 
 ## Railway engineering
 
 The routes use tunnels, galleries, bridges and viaducts to negotiate steep terrain. UNESCO’s inventory lists 42 tunnels and covered galleries along the Albula line and 13 along the Bernina line. UNESCO inscribed the combined railway property and its associated alpine landscapes on the World Heritage List in 2008.[1]
+
+## Two mountain crossings
+
+The heritage property covers two lines that cross different parts of the Alps. The Albula route is about 67 kilometers long and the Bernina route about 61 kilometers. South of the Engadin, the Bernina railway extends the connection across the Swiss–Italian border to Tirano. This gives the two linked routes the character of a regional connection as well as a pair of mountain crossings.[1]
+
+## Railway landscape
+
+The World Heritage property includes structures and a surrounding landscape in which the operation of the railway can be understood. Viaducts and bridges carry trains across the valleys, while tunnels and covered galleries make it possible to maintain an alignment through constricted areas. The distribution of these works differs between the two lines. UNESCO records considerably more bridges and viaducts on the Albula section, reflecting the concentration of engineering works along its route.[1]
+
+The conservation area includes the surrounding terrain and extends across the connected railway structures. Stations, settlements, engineering works and the terrain through which they pass help show the effects of a dependable connection between local communities that had been relatively isolated during part of the year.[1]

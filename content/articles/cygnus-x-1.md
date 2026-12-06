@@ -10,7 +10,7 @@ tags:
   - "Astronomy"
   - "Black Holes"
   - "X-ray Binaries"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "X-ray binary"
@@ -32,3 +32,11 @@ The visible companion is an O-type star. Periodic Doppler shifts in its spectrum
 ## X-rays
 
 The system's X-rays vary rapidly, indicating emission from a compact region. Gas from the visible star can move toward the black hole, where it heats up and radiates before crossing the event horizon.[1]
+
+## Binary measurements
+
+The optically visible star in the system orbits a companion whose presence can be inferred from the motion of the visible component. Changes in spectral lines give its speed toward and away from Earth. Combined with the orbital period and estimates of the properties of the visible star and the orbit, those observations constrain the mass of the unseen companion. Evidence for a black hole comes from finding that the compact companion is too massive to be a neutron star.[1]
+
+## Accretion
+
+Matter from the companion supplies gas near the black hole. Gas that approaches a compact object can become hot enough to emit X-rays because orbital and gravitational energy are converted to heat during accretion. Astronomers observe radiation from material around the object. The short timescale of some changes in the X-ray emission helps place a limit on the size of the region producing it.[1]

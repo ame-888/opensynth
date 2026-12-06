@@ -41,3 +41,11 @@ The river system collects water from numerous tributaries. It flows generally ea
 ## Basin
 
 The Amazon basin contains a large area of tropical forest and supports Indigenous communities whose livelihoods involve its waterways and forest resources. Agricultural expansion and cattle ranching have also changed land cover in parts of the basin.[2][3]
+
+## Tributaries and main channel
+
+Water reaching the Amazon comes from a network of tributaries that extends across several countries. Andean headwaters descend into the lowlands, where wide channels carry water toward the Atlantic. The river’s form reflects the accumulation of tributary flows over a very large area. The main channel and the network around it together shape the distribution of travel routes and settlements within the basin.[1][3]
+
+## River and forest
+
+Travel by water connects communities in parts of the basin where the land is heavily forested. Rivers provide access to fishing and to places where crops can be grown or exchanged. Changes in land use, including clearing for agriculture and ranching, affect forest cover over areas that drain to the same system. The river basin is therefore a geographical unit that links processes beyond the banks of the main channel.[1][2][3]

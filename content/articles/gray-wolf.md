@@ -36,3 +36,11 @@ Gray wolves vary in color, including gray and white forms. Named regional forms 
 ## Social behavior
 
 Wolves can live in packs in which members cooperate. Social behavior contributes to activities such as defending territory and caring for young, and relationships within the group influence how individuals share risks and resources.[1][2]
+
+## Social groups
+
+A gray wolf pack often consists of breeding adults and their offspring from more than one year. Members can travel and raise young together. Some wolves leave their natal groups and may form or join others. The organization can change with food availability, territory and the survival of individuals. These changes alter a pack’s size and membership over time.[1][2]
+
+## Behavior and environment
+
+Behavior can be understood at more than one level. Immediate responses to other wolves or prey help explain what an individual does, while survival and reproduction explain some of the circumstances in which such behavior persists. Cooperation can help a pack rear offspring and use space or food resources. Individuals also live outside packs during periods of dispersal, showing the importance of considering life stage when describing social behavior.[1][2]

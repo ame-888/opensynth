@@ -45,3 +45,11 @@ The continent extends from north of the equator to the high southern latitudes. 
 ## History
 
 Indigenous societies developed in the Andes and other regions before European conquest. The Inca Empire incorporated several Andean societies. Spanish and Portuguese expansion changed political boundaries, patterns of settlement and systems of labor.[2][3][4]
+
+## Physical regions
+
+The Andes form a long western mountain belt. Farther east, the Amazon drainage covers a large equatorial region, while other parts of the continent include plateaus, grasslands and uplands. These features divide the continent into regions with different patterns of transport and settlement. Routes between a coastal area and an interior basin may cross substantial changes in elevation or vegetation.[1][2]
+
+## Peoples and governments
+
+States and communities developed independently in different regions before European contact. The Inca connected several Andean populations under an imperial system, while many other communities had different kinds of political organization. European colonization introduced new political boundaries and systems of work, with Portuguese settlement dominant in what became Brazil and Spanish rule over other large areas. Independence produced different national histories from these colonial relationships.[2][3][4]

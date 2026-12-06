@@ -32,3 +32,15 @@ The standard board has nineteen horizontal and nineteen vertical lines. Players 
 ## Scoring
 
 Play usually ends when both players pass consecutively. The players resolve which groups left on the board are dead, then score the position according to the rules in use. Scoring systems can count enclosed empty intersections and prisoners, or count each player’s stones on the board along with the empty intersections they control.[1][2]
+
+## Groups and liberties
+
+Stones of the same color form a group when they touch along the lines of the grid. A move that joins groups lets them share their liberties, while a move in a narrow space can expose stones to capture. At the board’s edge, an intersection has fewer neighbors. The position of a group affects both how easily it can be surrounded and how much space it can enclose.[1][2]
+
+## Life and death
+
+One decisive shape is a group with two separate internal spaces, or eyes. The opponent cannot fill either eye on its own while the other remains a liberty, so a group with two secure eyes can survive enclosure. Players work out whether threatened groups can live while competing elsewhere on the board. When both pass, the players can usually agree which surviving groups could still be captured and remove those groups for scoring.[2]
+
+## Handicap play
+
+The rules can accommodate players of different experience by giving Black several stones at the start. These stones are placed on the board before White’s first move. Handicap games retain the same placement and capture rules while changing the opening position. Smaller boards are also used to learn how stones connect and how play ends before moving to the standard size.[1][2]

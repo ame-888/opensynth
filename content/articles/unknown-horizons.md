@@ -11,7 +11,7 @@ tags:
   - "City Builders"
   - "Real-Time Strategy"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/unknown-horizons/unknown-horizons/blob/26ca3075d41649efc3a919730b6d935ec57ef39e/development/combat_ai/documentation/gfx/uh_logo.png
@@ -42,3 +42,11 @@ The player starts with a small community and develops an economy capable of supp
 ## Development
 
 Unknown Horizons uses the FIFE engine. The project distributes releases for desktop operating systems and maintains its simulation and game data separately from the engine. The changelog records updates to the warehouse, the display of production lines using several resources, and the compatibility of saved games with newer releases.[1][2]
+
+## Production chains
+
+A settlement needs goods produced by different buildings. Some producers use more than one resource, so an interruption at one part of the chain can reduce the output of another. Connections to storage and trading places affect where surplus can be kept or exchanged. Choosing which buildings to add is therefore also a choice about how their inputs will arrive and where the output will go.[1][2]
+
+## Balancing growth
+
+New inhabitants present opportunities for taxation but require goods and services. Improving supply can let a settlement grow into one that supports more specialized production. Trade can cover gaps in local supply or use goods produced in excess. The changelog’s changes to warehouse behavior and displays for multi-resource production give examples of the information the player needs to manage these relationships.[1][2]

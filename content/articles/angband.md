@@ -11,7 +11,7 @@ tags:
   - "Dungeon Crawlers"
   - "Fantasy"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Roguelike dungeon adventure"
@@ -47,3 +47,11 @@ The project describes Angband as a graphical adventure that can represent passag
 ## Magical devices
 
 Wands, rods, and other devices have different activation difficulties. Version 4.2.6 made failed activations retry automatically until the attempt succeeds or something interrupts it. The update also adjusted the relative difficulty of using items such as utility devices, elemental rings, wands, and rods. The same release updated the Borg, an automated player maintained alongside the game.[3]
+
+## Preparing a character
+
+The player selects a character’s race and class. These determine abilities such as fighting and spell use and can change the usefulness of equipment. A town above the dungeon gives access to shops and a place to store supplies. During an expedition the character can find improved equipment and return to town before making another descent. This cycle lets the player choose how far to travel before a fight or depleted supplies makes further exploration too risky.[1][2]
+
+## Changing levels
+
+Dungeon levels are generated for exploration, with monsters and treasure drawn from what can appear at that depth. Leaving an area does not require defeating every enemy, and the player can use movement and escape tools to avoid dangerous encounters. The accumulation of experience and equipment across multiple trips makes each descent a fresh decision about what risk the character is equipped to take.[1][2]

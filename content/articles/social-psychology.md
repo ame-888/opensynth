@@ -10,7 +10,7 @@ tags:
   - "Psychology"
   - "Social Behavior"
   - "Attitudes"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Field of psychology"
@@ -39,3 +39,11 @@ Group norms can affect what people say or do in public. Researchers distinguish 
 ## Attitudes
 
 An attitude is an evaluation of a person, idea or object. Social psychologists study how messages and sources affect attitudes, and how tensions between attitudes and actions can lead people to revise their judgments.[2]
+
+## Person and situation
+
+A central question is how to explain behavior that changes across settings. A group may supply information about what is expected or make an individual concerned about fitting in. Experiments can arrange the setting so that some participants encounter a group judgment and others do not. Comparing their responses offers a way to assess a particular element of social influence.[1][3]
+
+## Persuasion
+
+Attitude research examines how responses depend on factors such as the credibility of the source, the arguments in a message and the audience’s involvement in the issue. A message can receive close attention in one setting and a quicker judgment based on indirect cues in another. An observed change in what people say is also a different outcome from a demonstrated change in their behavior.[1][2]

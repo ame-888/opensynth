@@ -32,3 +32,15 @@ In Plutarch’s account, the Athenians preserved the ship associated with Theseu
 ## Two ships
 
 A later version associated with Thomas Hobbes adds a ship assembled from the removed planks. The continually repaired ship has an uninterrupted history of use, while the second has the original material. The case puts those grounds for identifying an object in tension because they point to separate ships.[2]
+
+## Persistence
+
+The puzzle concerns numerical identity, the relation a thing has to itself through time. Two vessels could have the same design and look indistinguishable while still being two different vessels. Conversely, a single vessel can be repainted and repaired while remaining the same object. The gradual replacement of all the material presses on how far ordinary judgments about repair can extend.[2]
+
+## Competing accounts
+
+One account emphasizes continuity of organization and history, which favors the repaired ship. Another emphasizes the material that originally composed it, which favors the reassembled ship. There is a difficulty in saying both are the original ship in the same sense. If each were numerically identical with the original, the transitivity of identity would make them identical with one another, although the example places them side by side.[2]
+
+## Parts and wholes
+
+Some analyses separate the object from the material that constitutes it at a particular time. On such a view, a ship can survive receiving new material because it is a thing organized and used in a specific way. The example still raises questions about what relationship the reassembled material bears to the original object and what kind of continuity is needed to establish identity.[2]

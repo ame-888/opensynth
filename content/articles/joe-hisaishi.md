@@ -32,3 +32,11 @@ Hisaishi’s collaboration with Miyazaki began with *Nausicaä of the Valley of 
 ## Concert works
 
 Hisaishi has presented his film music in concerts and arranged it for symphony orchestra. In 2023, Deutsche Grammophon announced *A Symphonic Celebration*, an album of arrangements from Miyazaki films recorded with the Royal Philharmonic Orchestra under Hisaishi’s direction.[2]
+
+## From screen to stage
+
+The collaboration with Miyazaki extended across films with different settings and dramatic needs. *My Neighbor Totoro*, *Princess Mononoke* and *Spirited Away* feature scores Hisaishi later revisited for orchestral performances. In the concert arrangements, themes written for particular scenes can be combined into longer movements. The change of format places the themes and their orchestration at the center of the performance.[1][2]
+
+## Recording project
+
+*A Symphonic Celebration* brought together music associated with several Miyazaki films. Hisaishi prepared the arrangements and conducted the Royal Philharmonic Orchestra for the recording. Deutsche Grammophon announced the project in March 2023 as part of its signing of the composer. The record continued his work adapting music for performances outside the films. It presents work from across the collaboration in a single program, including themes from films made years apart.[2]

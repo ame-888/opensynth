@@ -11,7 +11,7 @@ tags:
   - "Platformers"
   - "Gravity"
   - "Chiptune"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/TerryCavanagh/VVVVVV/blob/2a4e1c1b15576adf9c1e2944393a7842baba7be7/desktop_version/AppIcon.xcassets/AppIcon.appiconset/AppIcon.png
@@ -46,3 +46,11 @@ The player reverses gravity to move between floors and ceilings. Because each re
 ## Development
 
 Cavanagh credits Magnus Pålsson for the score and Bennett Foddy for naming the rooms. Updates brought the game to C++ and then to SDL2. Cavanagh later published the source code while the game continued to be sold commercially. The project documents separate conditions for redistributing a compiled version.[1]
+
+## Gravity and rooms
+
+The character can reverse gravity while standing on a surface. In a room with hazards above and below, the route can depend on steering during the traversal between surfaces. The reversal is a movement commitment, so the position from which it begins has consequences for the landing. Individual rooms use that simple rule to ask different questions about timing and direction.[1][3]
+
+## Additional levels
+
+The game’s editor gives authors tools for room connections, checkpoints, characters and hazards. A custom level can apply the same gravity rules to its own layout and sequence of scenes. Teleporters or gravity lines can also alter the movement available inside an area. Updates to editing and controls have allowed the project to preserve the original game while incorporating later work on community levels and platform support.[1][2][3]

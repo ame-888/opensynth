@@ -11,7 +11,7 @@ tags:
   - "3D Platformers"
   - "Game Jams"
   - "Collectibles"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/ExOK/Celeste64/blob/6edfe1ebd2a21a6134d7675a28e357891025407e/Content/Models/Sources/logo1.png
@@ -50,3 +50,11 @@ The player navigates three-dimensional terrain using jumps, dashes, and moves th
 ## Development
 
 The developers put together the game in less than two weeks and described it as comparable in scope to a game-jam project. They used Foster and SDL for rendering and input, TrenchBroom for level design, and FMOD for audio. The February 2024 release included builds for Windows, macOS, and Linux.[1][2]
+
+## Route finding
+
+The player controls Madeline across platforms and other surfaces that can be approached from different directions. A move that starts safely on one surface has to end at a position that can be reached while a jump or dash remains available. Wall contact can open a different line through a group of platforms. Strawberries provide visible objectives and help give the space structure, including places where a successful route needs more than one kind of movement.[1][3][4]
+
+## Anniversary project
+
+The developers released the game on itch.io for the sixth anniversary of *Celeste*. Its separate source repository records the implementation of movement and collectible behavior as well as versioned builds. The project used a general level editor and several supporting libraries, a production arrangement that let the developers assemble a small 3D game in a short time.[1][2][3][4]

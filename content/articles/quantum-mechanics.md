@@ -10,7 +10,7 @@ tags:
   - "Physics"
   - "Quantum Theory"
   - "Atomic Structure"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Physical theory"
@@ -36,3 +36,15 @@ Experiments on radiation, the photoelectric effect and atomic spectra exposed li
 ## Atomic structure
 
 A wave function describes the quantum state of an electron. Its squared magnitude gives a probability density for position measurements. Atomic orbitals express these distributions, and their allowed energies help explain the spectra emitted and absorbed by atoms.[2]
+
+## Light and matter
+
+The photoelectric effect helped establish that light exchanges energy in units related to its frequency. At the same time, experiments on matter showed phenomena such as diffraction that are associated with wave behavior. The success of both kinds of description led to a theory in which wave-like states and discrete measurement results are part of the same framework.[1][2]
+
+## States and measurements
+
+A quantum state provides the information used to calculate probabilities for measurements. For bound electrons, solutions to the quantum description give discrete energies. An atomic orbital describes a distribution associated with an electron state. This representation lets the electron have a range of possible measured positions while the atom has well-defined energy levels in its stationary states.[2]
+
+## Atomic spectra
+
+Transitions between energy levels can produce or absorb light at particular frequencies. The resulting lines provide an experimental way to test models of a given atom. The association between photon energy and frequency links observations of a spectrum to the energy difference between the relevant states, forming one of the earliest connections between the quantum description and measured properties of matter.[1][2]

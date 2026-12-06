@@ -10,7 +10,7 @@ tags:
   - "Medicine"
   - "Bacteria"
   - "Pharmacology"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Antimicrobial drug"
@@ -40,3 +40,15 @@ An antibiotic can affect a bacterial cell wall, protein synthesis or another pro
 ## Resistance
 
 Bacteria able to survive exposure can become more prevalent when a drug suppresses susceptible cells. [[Antimicrobial resistance|Resistance]] can limit treatment choices and makes appropriate use of antibiotics important in clinical care and public health.[2][3]
+
+## Targets
+
+Antibiotics act on processes that bacteria need. Some interfere with construction of the cell wall, while others interrupt protein synthesis or other cellular functions. Drugs can differ in which groups of bacteria they affect, even when they act on related processes. These differences underlie the distinction between drugs with a broad spectrum and those useful against a smaller range of organisms.[1][2]
+
+## Clinical use
+
+The choice of antibiotic can depend on which organism is causing an infection, where in the body the infection is occurring, and whether the organism is susceptible to a particular drug. Laboratory susceptibility results can help health professionals select treatment. Previous use of a medicine and local patterns of resistance also affect what a clinician expects to work.[2][3]
+
+## Resistance
+
+Bacterial populations can include variants with reduced susceptibility. Treatment suppresses susceptible bacteria, which can give resistant organisms an advantage. This relationship makes the usefulness of a drug a matter of public health as well as individual care. Programs to improve prescribing and monitor resistance help explain how an effective medicine can retain value beyond the initial discovery of its activity.[2][3]

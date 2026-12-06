@@ -11,7 +11,7 @@ tags:
   - "Mountains"
   - "Geography"
   - "Andean Civilizations"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Mountain range"
@@ -41,3 +41,11 @@ Elevation creates distinct environmental zones over short distances. Communities
 ## History
 
 The Andes were home to societies including the Chavín, Wari and Tiwanaku before the rise of the Inca Empire. The Inca expanded from the region around Cusco, maintaining roads and administrative centers across widely separated mountain and coastal territories. Those routes shaped the region encountered by Spanish conquerors in the sixteenth century.[1][2][3]
+
+## Vertical environments
+
+On some Andean slopes a community could reach several ecological zones over a short horizontal distance. Lower valleys and higher plateaus supported different crops and livestock. Farming terraces converted slopes into usable land, while networks of movement and exchange brought goods produced at different elevations together. These arrangements help explain how large settlements could function in places where nearby cultivable land was unevenly distributed.[1][2]
+
+## Connections and rule
+
+Andean states linked local centers across difficult terrain. The Inca road network gave administrators access to populations in highlands, valleys and coastal areas. After the Spanish conquest, existing settlements and routes remained significant, even as colonial authorities imposed new administrative and economic arrangements. The region’s history reflects enduring connections across altitude and distance alongside changes in the power that governed them.[2][3]

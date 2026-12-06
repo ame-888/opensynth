@@ -11,7 +11,7 @@ tags:
   - "Transport"
   - "Open Source"
   - "Modding"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Transport simulation game"
@@ -49,3 +49,11 @@ Players can run a transport network alone or with others. Vehicles follow orders
 The project aims to preserve the behavior of *Transport Tycoon Deluxe* while extending it. Its documentation distinguishes the game code from base sets of graphics, sound, and music. Players can use free base sets, and the game also supports using the corresponding original assets. The built-in content service provides a separate way to acquire extras such as scenarios and NewGRF add-ons, which can change the assortment or behavior of objects used in a game.[1]
 
 Early release notices record the development of the project in public. In September 2004, a post by Vurlix announced version 0.3.4 after an interruption in development. Later releases continued to offer original data compatibility alongside independently produced graphics, sound effects, and music.[1][3]
+
+## Transport networks
+
+Stations collect passengers and cargo, while vehicle orders tell each service where to go. A delivery can involve transferring goods through more than one station or mode. Shared infrastructure means that traffic from different services can affect one another. On a railway, the placement of signals and the layout of junctions can determine whether two trains can use a line at the same time.[1][2]
+
+## Extension compatibility
+
+Base sets supply the assets necessary to present the game, whereas NewGRF packages can add vehicle types or replace rules for objects such as industries. That distinction affects the contents of a game saved with particular add-ons. New releases can also fix issues in the underlying simulation, such as decisions by vehicles or events that must remain synchronized in multiplayer.[1][2]

@@ -10,7 +10,7 @@ tags:
   - "Microbiology"
   - "Bacteria"
   - "Gut Microbiota"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Bacterial species"
@@ -36,3 +36,11 @@ references:
 ## Clinical significance
 
 Some strains cause intestinal illness, and others can be involved in infections elsewhere in the body. The species name alone therefore provides limited information about the clinical significance of an isolate.[1][2]
+
+## Normal microbiota
+
+Many strains of *E. coli* live in the intestines without causing symptoms. In that setting they are part of a larger microbial community. A species name describes organisms with shared characteristics but does not establish that every strain has the same effects in a person. The importance of a finding depends on the strain, the site where it is found and its relationship to the surrounding microbiota.[1][2]
+
+## Site of infection
+
+A bacterium that normally lives in one part of the body can be associated with disease if it reaches another. *E. coli* associated with the intestinal microbiota can be involved in urinary tract infections. The distinction between colonization and infection matters because identifying an organism by name does not by itself show that it is responsible for symptoms.[1][2]

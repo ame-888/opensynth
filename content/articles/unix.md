@@ -10,7 +10,7 @@ tags:
   - "Operating Systems"
   - "Computer History"
   - "Software"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Operating system family"
@@ -36,3 +36,15 @@ The early system was small enough to contain a few dozen commands. Later researc
 ## Influence
 
 Unix conventions continued in descendants and in independently developed systems that offered similar interfaces. For example, [[GNU]] libraries implement standardized interfaces used in Unix-like systems, including systems built around the [[Linux]] kernel.[1][2]
+
+## Early development
+
+Unix originated at Bell Labs. Its early editions changed as developers moved it to additional machines and built out capabilities for general programming and text work. Rewriting substantial parts in C made it possible to move the operating system between computer architectures without rewriting as much of the implementation. The source history preserves distinct Bell Labs editions and development lines that grew out of them.[1]
+
+## Interfaces and utilities
+
+Files, processes and command-line utilities form part of the environment available to Unix programs. A program can receive input and produce output through standard streams, with a shell connecting the output of one command to the input of another. The system interfaces and library calls used by applications provide a different layer from the particular utilities a user invokes through the shell.[1][2]
+
+## Descendants
+
+The Berkeley Software Distribution developed its own additions to Unix and became a foundation for later systems. Other projects adopted Unix conventions while developing their own implementations. The term Unix can therefore be used in a historical discussion of related source trees or in a discussion of interfaces and behavior that survived across separate systems.[1][2]

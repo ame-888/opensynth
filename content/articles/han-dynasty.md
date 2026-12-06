@@ -10,7 +10,7 @@ tags:
   - "Chinese History"
   - "Dynasties"
   - "Silk Road"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Chinese dynasty"
@@ -37,3 +37,15 @@ Liu Bang founded the dynasty after the fall of the Qin. The earlier phase is kno
 ## Foreign relations
 
 Han rulers sought to secure their frontiers and manage relations with political confederations on the steppe. Diplomatic missions and expansion into Central Asia helped increase connections along routes later called the [[Silk Road]].[1][2]
+
+## Imperial administration
+
+Han rulers retained the Qin achievement of unifying a large area under central rule. Officials administered a system of provinces and districts alongside territories with other forms of authority, including kingdoms. The court came to associate service and education with Confucian learning, while keeping administrative arrangements dating back to consolidation under the Qin. Those institutions helped govern regions separated from the capital by considerable distances.[1]
+
+## Frontiers and trade
+
+Han policy toward the Xiongnu included diplomacy and campaigns. Relations with steppe confederations influenced movement into Central Asia, where the court sought allies and access to routes beyond its older borders. Trade carried goods between regions over chains of journeys, as well as through missions directly sponsored by rulers. Those relationships were important to the long-distance networks later designated as the Silk Road.[1][2]
+
+## Eastern Han
+
+The restoration at Luoyang followed Wang Mang’s attempt to establish a new dynasty. During the later period, powerful landholding families and disputes within the court influenced government. Rebellions and rival military authorities weakened central rule before the dynasty ended in 220 CE.[1]

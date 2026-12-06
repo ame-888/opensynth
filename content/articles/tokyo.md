@@ -41,3 +41,11 @@ Tokugawa Ieyasu established his government at Edo. The city grew in the followin
 ## Geography
 
 Tokyo lies near the head of Tokyo Bay. The capital is part of a much larger field of urban settlement around the bay, and nearby cities include Yokohama and Kawasaki. Together these places form the central part of the Kantō urban region.[1][3]
+
+## Edo and the shogunate
+
+Edo became a center for the Tokugawa government in the early seventeenth century. Political arrangements brought regional lords and their retainers into the city, where they required residences and goods. Merchants and artisans supplied an expanding urban population. The resulting city combined government compounds with districts serving commerce and everyday life.[2][3]
+
+## Capital and region
+
+The imperial government’s move during the [[Meiji Restoration]] linked the renamed city to a new system of national administration. Its position on Tokyo Bay kept the capital in contact with coastal shipping and the neighboring port of Yokohama. Later growth spread across municipal boundaries in the Kantō region. The city and nearby municipalities can therefore appear as distinct administrative places within one much larger urban area.[1][2][3]

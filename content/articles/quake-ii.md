@@ -11,7 +11,7 @@ tags:
   - "Multiplayer"
   - "Modding"
   - "Game Engines"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "First-person shooter"
@@ -56,3 +56,11 @@ NVIDIA released *Quake II RTX* in June 2019. The edition applies path-traced lig
 ## 2023 rerelease
 
 The rerelease combined the game modules and changed the interface between the server and the game code. It also introduced a small client-side game module that lets modifications change some behavior that was previously fixed in the client. The game's internal logic was adjusted to run at 40 updates per second, up from 10 in the original. The developers explain that older modifications can require changes to work with the new interface.[2]
+
+## Mod interface
+
+A game module supplies behavior that the engine needs to run a campaign or a multiplayer mode. The rerelease changed how the module and the server exchange information, while moving several related pieces of code into one module. Client-side control was also extended. Changes of this kind affect the work needed to move a modification from the older edition to the new one.[1][2]
+
+## Presentation
+
+The graphics work in *Quake II RTX* changes how scenes are lit while retaining the game’s underlying design. A path-traced renderer handles effects such as reflections and indirect light differently from the original. It is possible to update that layer separately from game logic, which explains why the RTX project and the 2023 rerelease have distinct technical goals and separate release histories.[2][3][4]

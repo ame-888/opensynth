@@ -11,7 +11,7 @@ tags:
   - "Procedural Generation"
   - "Open Source"
   - "Post-Apocalyptic Fiction"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Turn-based survival game"
@@ -43,3 +43,11 @@ Survivors search abandoned settlements for supplies, traveling on foot or using 
 ## World simulation
 
 The release named *Ito* added dormant zombies and tree canopies that could be climbed as a separate height level. It also gave major map features different visibility ranges, changing how far away a survivor could identify them. Alongside changes to the main game, the release extended several bundled modifications, including *Aftershock: Exoplanet* and *Mind over Matter*, which provide alternative settings or mechanics.[2]
+
+## Resources over time
+
+Food, water, first aid and travel affect how long a character can stay away from a safe location. Finding a vehicle expands the distance over which supplies can be searched for and carried, while its need for parts or fuel creates further demands. Equipment recovered from an abandoned location may help the character establish a shelter or make it easier to leave again. These connections make survival involve choosing between goals at different timescales.[1]
+
+## Spatial simulation
+
+The generated map records settlements and roads on a larger scale than the local tiles used to explore a building. Changes in visibility alter which places a player can plan to visit before arriving. Features at different heights also allow adjacent areas to have different routes through them. Bundled modifications can extend the same systems to a different setting, so a release can change both the shared simulation and how individual scenarios use it.[1][2]

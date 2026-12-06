@@ -40,3 +40,11 @@ Honshu lies south of Hokkaido and northeast of Kyushu. Shikoku lies across the S
 ## Cities
 
 [[Tokyo]] is on the eastern side of Honshu. [[Kyoto]] and Osaka are in the Kansai region farther west. Kyoto was the seat of the imperial court during the [[Heian period]], when the site was known as Heian-kyō.[1][2][3]
+
+## Plains and regions
+
+Mountainous terrain divides Honshu into a series of interior and coastal regions. Large settlements often occupy lowlands, including the Kantō Plain around Tokyo and areas around Osaka and Kyoto. The distribution of those places makes the island’s urban geography more concentrated in certain corridors and basins than its overall size might suggest.[1][2]
+
+## Political centers
+
+Different parts of the island have been centers of Japanese government in different periods. Kyoto served as an imperial capital for centuries. Edo, later Tokyo, became the seat of the Tokugawa shogunate and subsequently developed as the modern capital. The distance between them and the regions between them helped make travel and administration across Honshu relevant to successive governments.[1][2][3]

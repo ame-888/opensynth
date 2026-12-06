@@ -11,7 +11,7 @@ tags:
   - "Roguelikes"
   - "Dungeon Crawlers"
   - "Procedural Generation"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/tmewett/BrogueCE/blob/5bd3bd4dc4d231ea291f2d0cde38ab6afebda875/bin/assets/icon.png
@@ -42,3 +42,11 @@ The amulet is on the dungeon's twenty-sixth level. The player encounters creatur
 ## Development
 
 Community Edition continues the original *Brogue* and publishes its own releases. Its maintainers have updated the game's interaction with modern operating systems while retaining the original premise. Version 1.15.1 addressed errors involving the optional easy mode, including one that could activate it without the player's confirmation.[1][2]
+
+## Terrain and encounters
+
+A room can contain both dangers and resources the player can turn to advantage. A route around a creature can preserve health or supplies that would otherwise be spent fighting it. Hazards and terrain make the shape of a room matter, and equipment acquired on one level can change which approaches work on the next. Since the dungeon is generated anew, learning how the systems interact transfers between runs more reliably than memorizing a route.[1]
+
+## Maintaining an edition
+
+Community Edition packages the project for contemporary platforms and makes adjustments to the original rules and interface. Revisions to the interface have included configuration and changes to the choices that require confirmation. The release history documents those changes while preserving a main goal and progression familiar from *Brogue*.[1][2]

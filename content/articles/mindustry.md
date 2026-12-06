@@ -11,7 +11,7 @@ tags:
   - "Tower Defense"
   - "Real-Time Strategy"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Automation and tower-defense game"
@@ -47,3 +47,11 @@ Players place blocks to build factories and defenses. Conveyor blocks accept ite
 ## Game rules
 
 Matches can apply cost multipliers to units and blocks. These settings affect the resources needed to assemble an army or expand a base, so the same pieces can have different costs under different rules. The project distributes server builds alongside playable releases and documents separate desktop and Android builds.[1][2]
+
+## Supply lines
+
+Factories can link several stages of production. A conveyor must reach the next block, and its capacity limits how much material can reach it. Adding factories is useful only if the network can distribute their output. Defenses and units also draw on the supply system, making an interruption in transport relevant to more than one area of a base.[1][3]
+
+## Units and terrain
+
+A map’s land and water affect the space available for construction and movement. Units that need to reach a target must find a route around placed structures and natural obstacles. The same boundary can therefore matter both to designing the base and to how a fight proceeds. Cost settings and map conditions can move the balance of a match toward production or defense while retaining the underlying relationship between the two.[1][2]

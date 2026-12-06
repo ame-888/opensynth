@@ -10,7 +10,7 @@ tags:
   - "Agriculture"
   - "Evolution"
   - "Human-Animal Relations"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Biological process"
@@ -36,3 +36,15 @@ Communities began managing and cultivating different plants and animals in diffe
 ## Agriculture
 
 Domesticated plants and livestock made sustained farming possible in many regions. Stored food and more dependable production helped support larger settled communities, although the timing and course of the transition varied geographically.[1][2]
+
+## Long-term relationships
+
+Domestication developed through recurring interactions between people and other organisms. Early farmers could keep seed from plants with characteristics useful in cultivation. Communities also changed the places where plants grew and the conditions in which animals were kept. Over generations, these practices could change the traits found in the cultivated or managed populations.[1][2]
+
+## Agriculture and settlement
+
+The spread of farming involved changes in work, land use and the storage of food. Permanent settlements made it possible to invest in fields and structures used across seasons. Choices about which species to use depended on locally available organisms and knowledge. Farming did not appear as one uniform package everywhere, and communities could combine it with hunting, fishing or gathering.[1][2]
+
+## Population effects
+
+Domestic plants and animals provided resources that affected the number of people particular areas could support. Population increases could in turn intensify cultivation and management. These connections help explain why domestication is studied as an ecological and social development as well as a change in individual species.[1][2]

@@ -32,3 +32,11 @@ Saint-Domingue’s plantation economy depended on enslaved labor. In August 1791
 ## Independence
 
 A French expedition arrived in 1802 to reassert control and captured Louverture, who died in prison in France. Resistance continued under leaders including Jean-Jacques Dessalines. After the defeat of French forces in 1803, Dessalines and other leaders proclaimed Haiti’s independence at Gonaïves on January 1, 1804.[1][2]
+
+## Emancipation
+
+The uprising widened into a war involving competing imperial powers and factions within the colony. France’s 1794 abolition of slavery changed the position of fighters who had joined other powers against French rule. Louverture eventually allied with France and consolidated influence in the colony. His 1801 constitution affirmed emancipation and made him governor for life while maintaining a formal connection with France.[1]
+
+## The declaration
+
+The declaration records the military leadership meeting at Gonaïves on January 1, 1804 and resolves that Haiti would remain independent of France. The accompanying address presents independence as necessary to secure liberty after slavery. The document therefore records the act of separation and the reasons the leaders gave for it. Haiti’s emergence as an independent state made the revolution an exceptional outcome among the slave uprisings of the Atlantic world.[1][2]

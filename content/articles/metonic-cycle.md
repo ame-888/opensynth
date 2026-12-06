@@ -40,3 +40,15 @@ A month measured from one new moon to the next is about 29.53 days, while the tr
 ## Calendar use
 
 A lunisolar calendar can distribute seven additional months across 19 years to keep its months roughly aligned with the seasons. The Hebrew calendar uses such a cycle. A related calendar cycle is represented in reconstructions of the [[Antikythera mechanism]].[2][3]
+
+## Calendar adjustment
+
+The sequence of lunar phases defines a month of about 29.5 days. Twelve such months occupy fewer days than the year marked by the seasons. A calendar that aims to follow both needs occasional additional months. In the Metonic cycle, 235 lunar months span almost the same time as 19 solar years. This permits a repeating schedule of 12 ordinary years and seven years with a thirteenth month.[1][2]
+
+## Historical use
+
+The calendar calculation associated with the Athenian astronomer Meton formalized the near recurrence. The Hebrew calendar gives a surviving example in which years with extra months occupy specific positions in a cycle. A calendar can use this regular pattern without basing the date of every new month on a fresh observation of the Moon.[1][2]
+
+## Mechanical representation
+
+The Antikythera mechanism represented the Metonic period on a spiral dial. A pointer could indicate where an observer was in the long sequence of months. The display made it possible to read calendar relationships on a device whose components moved together, alongside other astronomical cycles represented on the mechanism.[3]

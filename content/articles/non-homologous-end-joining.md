@@ -36,3 +36,11 @@ A break can have ends that fit together or ends that require processing before t
 ## Other repair pathways
 
 [[Homology-directed repair]] can use a matching copy as a template. End joining relies instead on the ends themselves and on cellular proteins that reconnect them. The two processes are part of the range of mechanisms that maintain chromosomes after damage.[1][2]
+
+## Repair without a template
+
+The pathway joins broken DNA ends without requiring a corresponding intact template that spans the break. Its cellular role is to help keep chromosomes continuous after damage. DNA ends can present different structures, and repair does not necessarily reproduce exactly the sequence that was present before the break. An outcome can preserve most of the surrounding sequence while changing a small part near the join.[1][2]
+
+## Role in genome stability
+
+A break left unrepaired can interrupt genes or chromosome structure. Joining the ends can allow the cell to retain a continuous chromosome. Other repair pathways can use a matching copy of DNA if one is available. The distinction is useful when studying why tissue cells at different stages of growth can show different kinds of changes following damage, even when the original damage appears similar.[1][2]

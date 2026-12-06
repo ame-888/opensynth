@@ -10,7 +10,7 @@ tags:
   - "Molecular Biology"
   - "Genetics"
   - "Nucleic Acids"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Nucleic acid"
@@ -36,3 +36,11 @@ RNA consists of nucleotides connected by a sugar-phosphate backbone. Its sugar i
 ## Functions
 
 Messenger RNA carries information used to build proteins. Transfer RNA brings amino acids to the ribosome, and ribosomal RNA helps form the ribosome and catalyze peptide bond formation. Some viruses use RNA as their genetic material.[1][2]
+
+## Folding and interactions
+
+RNA molecules can form paired regions within the same strand. Other regions remain unpaired, giving the molecule a shape that can affect how it interacts with proteins and other nucleic acids. Those structures can be part of the molecule’s function. The same general chemical building blocks therefore support molecules that carry instructions, form parts of larger structures or help catalyze reactions.[1][2]
+
+## Translation
+
+In protein synthesis, messenger RNA gives the sequence interpreted by a ribosome. Transfer RNAs carry amino acids and recognize corresponding parts of the message. Ribosomal RNAs form important parts of the ribosome and take part in the formation of peptide bonds. The term RNA thus covers several distinct roles within the same cellular activity.[1][2]

@@ -11,7 +11,7 @@ tags:
   - "Real-Time Strategy"
   - "Robots"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/ZeroK-RTS/Zero-K/blob/f23270bc1b67d457799f19fef723fd623e65eb59/LuaUI/Images/ZK_logo_256.png
@@ -45,3 +45,11 @@ Units differ in their weapons and the targets they can engage. A rules module ad
 ## Development
 
 The game is maintained as a module with its own metadata and rules. The module repository is separate from its lobby and infrastructure. Players obtain a lobby to start the game, while developers can load the game module into the engine directly.[1][2]
+
+## Combat and terrain
+
+The game treats many projectiles as objects moving through the simulation. Terrain and positions can influence whether a shot reaches a target. Units also use different targeting rules according to their abilities. A detachment can therefore behave differently depending on the terrain and opponents, even when the player has issued the same general order. Unit automation lets some of those immediate choices be made inside the game’s rules.[1][3]
+
+## Engine and game
+
+The module supplies the content and rules for Zero-K. The lobby takes care of setting up a match or connecting participants, and the engine runs the simulation with that module. Development on the module can alter unit targeting or balance without requiring the same change in the lobby. The project maintains separate code for those roles so they can be worked on independently.[1][2][3]

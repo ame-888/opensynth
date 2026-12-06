@@ -33,3 +33,11 @@ The eclipse occurs when the Moon passes between the Sun and Earth and its centra
 ## Path of totality
 
 The path of totality traces the central shadow as it moves across Earth. During the eclipse of April 8, 2024, this path crossed Mexico, the United States and Canada. Places outside the path could see a partial eclipse where the wider shadow also passed.[2]
+
+## Visible changes
+
+In the minutes before totality, the visible Sun shrinks to a thin crescent. Mountains and valleys along the Moon’s edge can let individual points of light through, an effect known as Baily’s beads. As the photosphere disappears, the much dimmer corona becomes visible. A bright point of sunlight reappears as the Moon begins to uncover the photosphere, marking the end of totality.[1]
+
+## Timing
+
+The shadow keeps moving during the eclipse. The sequence at an individual site starts with a partial phase, reaches totality for a limited time if the site is inside the central shadow, and ends with another partial phase. Locations closer to the edge of the path can have a shorter total phase than nearby locations well inside it. For the April 2024 eclipse, NASA provided local timings and a map distinguishing the narrow total path from the wider region where a partial eclipse could be seen.[2]

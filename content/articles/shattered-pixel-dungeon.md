@@ -11,7 +11,7 @@ tags:
   - "Procedural Generation"
   - "Mobile Games"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Roguelike dungeon crawler"
@@ -43,3 +43,11 @@ Each generated dungeon contains opponents and items that can be collected and us
 ## Version 4.0
 
 The project maintains Android, iOS, and desktop releases and coordinates community translations.[1] Version 4.0 added a quest centered on a vault, six enchantments, and new artwork.[2]
+
+## Equipment and decisions
+
+Items recovered during exploration change what a character can do on later floors. Spending a resource to survive a current fight can affect the options available at a boss or when meeting a different kind of enemy. Randomized inventories and level layouts give the player different starting conditions for each of these decisions. Repeated play builds familiarity with the objects and their interactions.[1]
+
+## Independent development
+
+The project has introduced quests and item effects beyond those in the game it builds upon. The new vault quest and enchantments in the 4.0 series illustrate changes to the encounters a player can pursue and the equipment they can collect. Separate releases for mobile and desktop retain a shared set of rules while giving platform-specific interfaces room to develop.[1][2]

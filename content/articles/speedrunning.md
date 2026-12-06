@@ -10,7 +10,7 @@ tags:
   - "Video Games"
   - "Speedruns"
   - "Competition"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Competitive playing practice"
@@ -40,3 +40,11 @@ A game can have different categories for completing the whole game, collecting i
 ## Timing
 
 A run may be evaluated by elapsed real time or a time derived from the game. Runners can record intermediate times called splits to compare sections of a route. Timing tools such as LiveSplit display these splits during a run.[2][3]
+
+## Routes and categories
+
+A route specifies the sequence of actions and transitions used for a run. Discovery of a shortcut can make some steps unnecessary or shift the difficulty to another part of the game. Categories preserve comparisons among runs with shared conditions. Two leaderboards for one game can have distinct rules about which version is permitted, what completion requires, or which techniques count.[1][2]
+
+## Timing and results
+
+An overall result may use real time, an official timer inside the game or a rule that excludes certain intervals such as loading. Splits record how the run progresses and can help a player see where a time was gained or lost. Leaderboard records can associate a time with a category, player, version and other details needed to interpret the comparison. Timing tools assist the player, while the rules determine what a submitted time represents.[1][2][3]

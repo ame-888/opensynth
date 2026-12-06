@@ -11,7 +11,7 @@ tags:
   - "Settlement Building"
   - "Resource Management"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Settlement-building strategy game"
@@ -47,3 +47,11 @@ The basic tutorial begins at a headquarters that houses workers, soldiers, and s
 ## Campaigns and multiplayer
 
 Widelands offers single-player campaigns and a multiplayer mode. The team distributes the code under the GNU General Public License, with separate licenses used for some of the assets. The notes for version 1.3.1 explain that the update fixed a multiplayer synchronization problem and that clients running 1.3 and 1.3.1 could not join the same network game.[1][3]
+
+## Roads and goods
+
+Buildings connect to roads at flags and rely on carriers to move their goods along each section. A building may need input from one site and send its output to another, so adding a production site can create new traffic on existing roads. The network can influence how quickly a settlement can build structures, feed workers or support military expansion.[1][2]
+
+## Developing settlements
+
+Tribes have their own buildings and production networks. A new settlement begins with a headquarters and supplies, then develops sites for processing basic resources. Courses of play can differ between a campaign with fixed objectives and a multiplayer map in which groups compete for room and resources. Compatibility of network releases matters because the participants share the same running simulation.[1][2][3]

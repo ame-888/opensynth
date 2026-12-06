@@ -11,7 +11,7 @@ tags:
   - "Game Engines"
   - "Game Preservation"
   - "Science Fiction"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "First-person shooter"
@@ -57,3 +57,11 @@ Id Software made the nine-map opening episode, *Knee-Deep in the Dead*, availabl
 ## Source ports
 
 In a December 1997 note accompanying the release of the engine source, John Carmack explained that a third-party sound library prevented the team from releasing the DOS code, so the published version ran on [[Linux]]. The release required game data supplied separately. The Chocolate Doom project later used the engine code to reproduce the behavior of the original DOS game on newer systems, including compatibility with its configuration files.[1][3]
+
+## Layout and movement
+
+The player moves through maps whose doors, lifts and switches determine which areas are open. A key found in one part of a level can send the player back through previously visited rooms. Some routes reveal hidden pickups or rooms. The combinations of fast movement, locked paths and changes to the environment make the sequence of encounters depend on how the player navigates the map.[2][4]
+
+## Game data
+
+The engine loads levels, graphics, sounds and other game information from data archives commonly called WADs. Distributing data separately from the engine allowed later implementations to read the same original levels. It also let authors create additional maps and replacements for parts of the data. A port such as Chocolate Doom focuses on matching original behavior, which can matter for projects designed around the timing and limitations of the DOS release.[1][3][4]

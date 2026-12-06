@@ -10,7 +10,7 @@ tags:
   - "Law"
   - "Civil Liberties"
   - "Judicial Review"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Legal writ"
@@ -36,3 +36,11 @@ The procedure gives courts a way to examine whether a public authority has a law
 ## Constitutional protection
 
 The United States Constitution restricts suspension of the privilege of the writ to cases of rebellion or invasion when public safety requires it. The provision appears in Article I, in the section that limits federal legislative power.[1][2]
+
+## Scope of review
+
+A habeas proceeding can require the authority holding an individual to identify the legal basis for doing so. The court examines whether a law supports continued detention and whether relevant legal requirements have been met. That question may arise even before an ordinary trial, or after another court has already issued a judgment. The grounds and remedies available depend on the jurisdiction and stage of the proceeding.[1]
+
+## Suspension
+
+The United States Constitution’s suspension provision describes exceptional circumstances in which the privilege can be suspended. Its placement among limits on federal power shows that the legal protection has a structural role in addition to the importance of any individual case. Detention can thus raise questions both about the ordinary authority of the custodian and about whether rules governing access to judicial review have changed under an emergency provision.[1][2]

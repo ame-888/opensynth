@@ -11,7 +11,7 @@ tags:
   - "Turn-Based Strategy"
   - "4X Games"
   - "Space Games"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/freeorion/freeorion/blob/bae2e1640f2925aa5c739ddcc3b0b14f0561c609/default/data/art/logo.png
@@ -41,3 +41,11 @@ Empires establish themselves on planets, manage fleets, and encounter other powe
 ## Development
 
 The project distributes FreeOrion through its own releases and operating-system packages. It maintains both the simulation and data defining the game rules. The 0.5.1.2 release corrected an issue with a policy affecting planets and a fleet movement error that could occur when ships were moved to the same location.[1][2]
+
+## Empire planning
+
+The turn structure lets players decide which systems to explore, which planets to develop and where to move fleets. Different planets present different conditions for colonization and production. Research and policy affect which options are available across the empire, while fleet design and movement determine how that larger plan is carried out in particular systems.[1][2]
+
+## Data and rules
+
+The developers keep much of the ruleset in project data alongside the simulation code. An effect such as a policy bonus can act on particular categories of planet or empire. The game must maintain that distinction when a planet changes ownership or a fleet changes composition. Release notes that describe corrections to those cases show how the policy and movement systems depend on the continuing identity and ownership of individual objects.[1][2]

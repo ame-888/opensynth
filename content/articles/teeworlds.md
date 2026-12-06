@@ -11,7 +11,7 @@ tags:
   - "Multiplayer"
   - "Level Design"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Multiplayer arena game"
@@ -47,3 +47,11 @@ A match can include up to sixteen players. Players can choose modes with differe
 ## Releases
 
 The project distributes builds for several operating systems. Its 0.7.5 release was published in April 2020, and its documentation describes two build systems, CMake and bam.[1][2]
+
+## Arena movement
+
+The same set of movement controls serves several match types. A player can use jumps and a hook to cross gaps or change direction. In a team match, routes through the level affect whether a player can protect a position or carry a flag back. Map design can therefore change the demands of a familiar match format without changing its rules or objectives.[1]
+
+## Modifications
+
+Projects built on Teeworlds have used its movement and multiplayer infrastructure for goals that differ from those of the original arenas. DDRace and DDNet use courses and timed completion, with cooperation taking a larger role. Their relationship illustrates how a modification can preserve the feel of a character’s movement while changing what a server records as a successful game.[1][3]

@@ -10,7 +10,7 @@ tags:
   - "Astronomy"
   - "Stellar Evolution"
   - "Interstellar Medium"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Astronomical object"
@@ -43,3 +43,11 @@ An explosion launches material outward at high speed. As the expanding gas encou
 ## Compact objects
 
 Some remnants contain the compact core left by a massive star. The [[Crab Nebula]], for example, encloses a neutron star whose pulsed emission and energy output can be observed separately from the expanding material.[2][3]
+
+## Expansion
+
+Debris from an explosion drives a shock into surrounding gas. The shock heats that gas and can accelerate charged particles. As the debris sweeps up material, its expansion changes. Differences in the surrounding medium can change the shape of a remnant and make one part of its boundary brighter or more visible than another. This is one reason a remnant can preserve evidence about both the explosion and its surroundings.[1][2]
+
+## Observations
+
+Hot shocked gas can radiate in X-rays, while energetic particles moving through magnetic fields can emit radio waves. Optical images sometimes show filaments where material is dense or where shocks interact with clouds. A core-collapse explosion can leave a central neutron star or another compact object. In the Crab Nebula the central pulsar still supplies energy to part of the visible remnant, so the appearance includes emission associated with both expanding debris and the central source.[1][2][3]

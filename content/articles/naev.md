@@ -11,7 +11,7 @@ tags:
   - "Trading Games"
   - "Open Source"
   - "Science Fiction"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Space trading and combat game"
@@ -43,3 +43,11 @@ The project names the *Escape Velocity* series as one of its influences. The pla
 ## Extensions
 
 Naev has supported plugins since version 0.10.0, with a separate repository listing available add-ons. Updates can also change the existing game. The release notes for version 0.12.6, for example, describe a fix to point-defense weapons and changes to two Dvaered missions. That update was designed to retain compatibility with older saved games.[1][2]
+
+## Ships and travel
+
+The same vessel can be used for several kinds of activity, but its equipment affects what the pilot can do on a given trip. Cargo and mission planning give different reasons to visit a location, while combat places greater demands on weapons and defenses. An upgrade can support a specialty or open parts of the setting that were previously difficult to reach. This allows much of the player’s progression to take place through the ship.[1]
+
+## Missions and maintenance
+
+Story and individual contracts can be distributed as game data. A plugin can introduce material independently, while a release can revise official missions already in the game. Updates that keep older saves usable must account for characters who may be at different stages of those missions. The 0.12 series illustrates this through updates to mission behavior and to equipment that can be encountered across many activities.[1][2]

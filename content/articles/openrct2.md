@@ -11,7 +11,7 @@ tags:
   - "Theme Parks"
   - "Open Source"
   - "Game Preservation"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Amusement park management simulation"
@@ -43,3 +43,11 @@ A park can contain rides, shops, and other facilities. Scenarios set objectives 
 ## Reimplementation
 
 OpenRCT2's code is distributed separately from the original game data, which the project documentation tells players how to supply. The engine of *RollerCoaster Tycoon 2* drew on *Transport Tycoon*. The later *Transport Tycoon Deluxe* is the basis for *[[OpenTTD]]*. OpenRCT2 supports cooperative multiplayer and maintains server software that can run without a graphical interface. Version 0.5.7 addressed both custom object loading and bugs affecting this server mode, including a crash when loading a particular kind of terrain surface.[1][2]
+
+## Managing a park
+
+A scenario can make attendance, finances and construction matter at the same time. Rides serve visitors, while paths connect facilities and shape how people travel through the park. Construction choices can change the kinds of visitors a park attracts and the amount it can earn. In sandbox play, the removal of particular scenario constraints gives the same editor a different role for players chiefly interested in building and landscape design.[1]
+
+## Game objects
+
+Different rides and other scenery depend on the objects installed in a particular game. Custom objects add to those available choices. This separation makes compatibility relevant for saved parks and multiplayer sessions as well as for the base game. The project’s engine can load park information and unit behavior while keeping original visual assets or added objects as separate data.[1][2]

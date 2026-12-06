@@ -11,7 +11,7 @@ tags:
   - "Real-Time Strategy"
   - "Robots"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/beyond-all-reason/Beyond-All-Reason/blob/6ee89bd5c4224146ef362ae4c0a1c5deecfb150b/bitmaps/logo2.png
@@ -42,3 +42,11 @@ Commanders and construction units take part in building and maintaining armies. 
 ## Development
 
 Beyond All Reason has a separate lobby called Chobby. The lobby and launcher handle setup, while the game module provides the units and rules that run on Recoil. The developers maintain the two parts in separate repositories and document how they can be developed independently.[1]
+
+## Production decisions
+
+A match depends on ongoing flows of metal and energy as well as accumulated reserves. A commander can establish initial structures, and construction units can extend the base or assist other builders. Dividing those builders among tasks affects which projects finish first when demand for resources is high. Wrecks from earlier battles can become a source of metal, leaving control of a recently contested area relevant to later production.[1][2]
+
+## Shared play
+
+Orders and queue controls help players manage units with different roles in a large battle. Changes announced in the project’s changelog include adjustments to how commands are applied to areas and how the economic priority of a builder is treated. Because the public releases can update both these controls and the balance of units, the rules of a match are tied to its version.[1][2]

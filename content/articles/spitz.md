@@ -32,3 +32,11 @@ Breeds described as spitz vary considerably in size. The Samoyed has a heavy whi
 ## Classification
 
 Spitz is a type name applied to several breeds. The term can describe similar characteristics in dogs from different regions, even where they have separate breed names, histories and uses.[1]
+
+## Shared appearance
+
+Breeds described as spitz dogs often have pointed ears, substantial coats and tails carried over the back. Individual breeds vary in size and proportions, and the shared appearance spans dogs associated with very different tasks. The classification brings together breeds with these recurring features.[1]
+
+## Roles and groups
+
+Some spitz-type dogs are associated with activities such as sled work or hunting, while smaller examples have been kept mainly as companions. Names applied by organizations can reflect the way a breed is classified for shows or registration. In ordinary use the term can continue to refer to a recognizable type across several of those groups.[1]

@@ -40,3 +40,11 @@ The nebula lies near Alpha and Beta Crucis and can be seen without a telescope u
 ## Cultural significance
 
 In the sky traditions of several Aboriginal Australian cultures, the Coalsack forms the head of an emu. Other dark areas of the Milky Way trace the rest of the figure.[1]
+
+## Foreground dust
+
+The Coalsack appears dark because dust blocks light from stars and other material behind it. It lies along a bright part of the Milky Way, where the field of background stars makes the gap especially apparent. Edges in the pattern trace where the amount of obscuring dust changes across the line of sight. A dark patch under these circumstances can therefore reveal intervening matter in a direction that would otherwise look rich in stars.[1][2]
+
+## Wavelength
+
+Dust affects observations differently at different wavelengths. Visible light is readily absorbed and scattered, and in many dusty regions more infrared light can pass through. Dust can also radiate energy at longer wavelengths after absorbing light. Studying an obscuring cloud can thus involve looking both at what disappears from the visible background and at the longer-wavelength signal associated with the material itself.[2]

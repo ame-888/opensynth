@@ -11,7 +11,7 @@ tags:
   - "Factory Games"
   - "Automation"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/tobspr-games/shapez.io/blob/8a79de5255fb6756f3a1d26579b1e9bc36e0c811/res/logo.png
@@ -46,3 +46,11 @@ Machines cut, rotate, combine, and color pieces of shapes. Players arrange those
 ## Development
 
 The game was originally published under the name *shapez.io*, with a web version alongside a commercial desktop release. The developer later adopted the shorter name and moved its development efforts to *shapez 2*. The original repository points contributors to a community edition for further development of the first game.[1][2]
+
+## Building a production line
+
+A simple line can perform one operation on a stream of shapes. Requests at later goals can require separate processes for several parts before those parts are combined and delivered. The factory has to provide enough of each input to keep all stages moving. A player can revise a line to meet one target efficiently or construct a layout that makes parts usable in later combinations.[1][3]
+
+## Progression and editions
+
+The hub’s requests structure what the player learns about the operations. New targets change the shape that has to arrive, so completing a request can call for taking apart or adding to a working factory. The original project’s web and desktop forms were followed by continued work in a community edition and development of the separate *shapez 2* project.[1][2][3]

@@ -11,7 +11,7 @@ tags:
   - "Space Games"
   - "Multiplayer"
   - "Role-Playing Games"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/space-wizards/space-station-14/blob/f8b6579a11c7e29289333944047b2eb1c3580177/Resources/Textures/Logo/logo.png
@@ -50,3 +50,11 @@ The jobs give characters different duties, equipment, and access. Chief engineer
 ## Development
 
 The game's developers maintain Robust Toolbox separately from the playable content. Servers and clients load a content pack that supplies the rules, jobs, and items for a particular server, making it possible to operate servers with different content. The developers published a release build for their Wizden playtest in July 2026.[1][4]
+
+## Interdependent jobs
+
+The station’s activities are shared across the people playing on a server. Access rights and starting equipment give departments different tools for responding to an incident. An engineering job may involve facilities that the cargo department cannot enter, while cargo handles goods that other roles need. Because a player can see and interact with only part of the station at once, other players’ actions and communication shape the conditions under which a task is completed.[1][2][3]
+
+## Server content
+
+The content layer specifies the roles, equipment and interactions available during play. A server can use the project’s standard content or run a different pack with its own rules. The engine handles capabilities common to those packs, so a change to one role can be distributed as game data without being a change to the engine itself. Separate playtest releases give the project a way to try a particular combination publicly.[1][4]

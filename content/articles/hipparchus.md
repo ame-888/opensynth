@@ -10,7 +10,7 @@ tags:
   - "Ancient Greece"
   - "Astronomy"
   - "Star Catalogs"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Astronomer"
@@ -33,3 +33,11 @@ Born in Nicaea, Hipparchus established an observing site on Rhodes and compiled 
 ## Precession
 
 By comparing star positions with older records, Hipparchus detected a systematic change in the location of the celestial pole. The slow shift is now called axial precession. His observations also formed part of the evidence available to [[Ptolemy]] when compiling the *Almagest* centuries later.[1]
+
+## Measuring the sky
+
+Hipparchus compared observations of the positions of stars and points marking the seasons. He found a gradual shift in the position of the equinoxes relative to the stars. The shift, known as precession, is now understood as a change in the direction of Earth’s axis. Ancient observers could identify the effect through comparisons over long periods even without the modern physical account.[1]
+
+## Brightness and position
+
+A star catalog gives observers a systematic basis for comparing positions and brightness. In the classification associated with Hipparchus, the brightest stars were assigned to a first class and progressively fainter stars to higher-numbered classes. The later astronomical magnitude scale preserved that reversed direction. The work is known partly through accounts by later astronomers, including Ptolemy, whose surviving book continued the tradition of recording stellar positions and apparent magnitudes.[1]

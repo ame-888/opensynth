@@ -10,7 +10,7 @@ tags:
   - "Molecular Biology"
   - "Genetics"
   - "Nucleic Acids"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Nucleic acid"
@@ -36,3 +36,15 @@ The familiar double helix consists of two strands running in opposite directions
 ## Inheritance
 
 Complementary base pairing allows each separated strand to act as a template during replication. Repair systems correct many kinds of damage or copying errors. Changes that persist in the sequence can be passed to descendant cells.[1][2]
+
+## Information and copying
+
+A DNA molecule has two complementary strands. The order of bases can vary on one strand, while pairing rules give the matching order on the other. This relationship allows cells to copy DNA by using an existing strand as a template. It also helps explain how damage can be repaired in some cases, since the undamaged strand can retain information about the original sequence.[1][2]
+
+## Genes and other sequences
+
+Some portions of DNA carry information used to make RNA or proteins. Other sequences influence the timing or extent of activity in a region. Cells can use the same inherited sequence differently depending on the activities taking place in them. A sequence therefore has both a chemical form and a role that depends on the systems that read it.[1]
+
+## Change over time
+
+A change in sequence can arise during copying or after damage. Repair can correct some changes, while others persist and can be inherited when a cell divides. The consequence depends on where the change is and what that part of the genome does. This distinction is central to understanding why a difference in sequence may have a pronounced effect, a small effect or no readily detectable one.[1][2]

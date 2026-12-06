@@ -11,7 +11,7 @@ tags:
   - "Dwarf Planets"
   - "Kuiper Belt"
   - "Planetary Exploration"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Dwarf planet"
@@ -42,3 +42,15 @@ Tombaugh identified Pluto by comparing photographs taken several nights apart at
 ## Surface and moons
 
 New Horizons flew past Pluto in July 2015 and photographed nitrogen-ice plains, impact craters and mountains of water ice. Pluto's largest moon, Charon, is about half its diameter. The two objects keep the same sides facing each other as they orbit.[1]
+
+## Orbit and classification
+
+Pluto follows an eccentric orbit inclined relative to the plane of the major planets. For part of its orbit, its distance from the Sun is smaller than Neptune’s. Their orbital resonance keeps the two bodies from approaching closely. The large population of objects discovered in the same wider region helped prompt reconsideration of Pluto’s classification. It was designated a dwarf planet in 2006.[1][2]
+
+## Pluto and Charon
+
+Charon is large in relation to Pluto. The two bodies are tidally locked, so they keep the same sides facing each other as they orbit. The common center of mass lies outside Pluto’s surface. Four smaller moons also orbit the pair. The configuration provides an example of moons with very different sizes within one system.[1]
+
+## New Horizons
+
+NASA’s New Horizons spacecraft flew past Pluto in July 2015. Its images showed bright plains, darker regions and mountains of water ice. Its observations of the bright plain now called Sputnik Planitia indicated that volatile ices can move at temperatures where water ice behaves much like rock. The flyby gave astronomers surface detail unavailable from the earlier distant observations.[1]

@@ -11,7 +11,7 @@ tags:
   - "Game Engines"
   - "Game Preservation"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Real-time strategy game engine"
@@ -47,3 +47,11 @@ The project distributes its versions of the three Westwood games as modules. Eac
 ## Maps and multiplayer
 
 The project maintains a guide for multiplayer play and a separate guide to constructing maps. Players can use those tools to build scenarios within the rules of a supplied module. The November 2024 playtest introduced a revised editor with movable selections, movable map objects, a marker layer, and measuring tools. The same update added an in-game database to the *Tiberian Dawn* module, giving players a reference for units, structures, and technologies.[1][3]
+
+## Rules as data
+
+OpenRA uses a shared engine to interpret the map and content definitions supplied by each game. In the Red Alert module, the manifest supplies the paths to assets, scripts and rules. A module can add or change those files independently. The separation gives developers a way to make related games share facilities such as rendering and network play while supplying distinct production and unit rules.[1][2]
+
+## Editing and releases
+
+The map editor works with the objects and terrain available to the chosen game module. Tools for marking positions, measuring distances and moving groups of objects help authors revise an existing layout. Playtest builds offer an opportunity to try such changes before a general release. Because playable modules and the editor develop together, a version can add tools for authors as well as changes to the included matches.[1][3]

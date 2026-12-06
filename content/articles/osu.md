@@ -11,7 +11,7 @@ tags:
   - "Beatmaps"
   - "Online Play"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Rhythm game"
@@ -47,3 +47,11 @@ In the standard ruleset, hit circles are timed targets, sliders have separate sc
 ## The lazer client
 
 The developers distribute lazer as a successor to the stable client and have supported running the two alongside one another during development. The lazer release notes document updates beyond beatmap play. The November 17, 2026 build, for example, included changes to matchmaking and ranked play data, as well as the handling of hitsound volume settings.[1][3]
+
+## Timing and difficulty
+
+A beatmap gives each object a position and expected time. A circle may ask for a hit at a single instant, while a slider asks the player to follow an extended path. Movement between objects can affect difficulty even when there is enough time to hit each note by itself. Spinners add an input that depends on sustained rotation, so the standard ruleset combines different movement demands in the same song.[2]
+
+## Making beatmaps
+
+The editor lets a creator work on the timing and placement of objects. Technical settings such as circle size or slider parameters affect the demands of a pattern without changing the recording underneath it. Ranked play and community features use representations of the same maps as ordinary play. Changes in the client can therefore concern authors, people comparing results or players making a local attempt.[1][2][3]

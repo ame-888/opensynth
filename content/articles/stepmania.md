@@ -11,7 +11,7 @@ tags:
   - "Dance Games"
   - "Arcade Games"
   - "Game Editors"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Rhythm game and simulator"
@@ -47,3 +47,11 @@ In the game's SSC format, the song entry records its title, artist, and music fi
 ## Themes and interfaces
 
 StepMania's documentation includes an interface for writing themes in Lua. The notes for version 5.0.12 distinguish changes visible to players, such as how to pause or reach the options screen during song selection, from changes for theme authors. The release also restored loading profiles from USB drives.[1][3]
+
+## Audio and timing
+
+A chart synchronizes the movement of visual cues with a recording. It can express when the pulse changes and when stops occur. Accuracy is judged against the chart’s time information, so the music and chart must agree even when a track uses several tempos. Different steps for a song can share much of that timing while asking for different patterns of movement or different input layouts.[1][2]
+
+## Custom installations
+
+A theme provides screens and their behavior, which lets an installation present song selection, results and options in a different way. Separating theme information from the song collection allows changes to the interface without reauthoring charts. Profile support also matters in shared settings, where more than one player may use the same cabinet or installation and want to retain individual settings and results.[1][3]

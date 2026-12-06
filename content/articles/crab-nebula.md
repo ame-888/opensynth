@@ -10,7 +10,7 @@ tags:
   - "Astronomy"
   - "Pulsars"
   - "Supernova Remnants"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Supernova remnant"
@@ -37,3 +37,11 @@ Chinese observers recorded a new star in 1054. The object was visible even in da
 ## Pulsar
 
 The Crab Pulsar produces regular pulses as its radiation sweeps past Earth roughly 30 times per second. The surrounding nebula shines in part because it receives energy from the spinning neutron star.[2]
+
+## Historical event
+
+The Crab Nebula occupies the position of a star recorded by Chinese astronomers in 1054. The object was temporarily much brighter than ordinary stars in that region of sky. Identifying the historical record with the expanding nebula made it possible to associate a date with a supernova remnant. Changes in the positions of the filaments give an independent clue that the material has been expanding from a much smaller region.[1]
+
+## Central pulsar
+
+The explosion left a compact neutron star. Its regular pulses arise as the rotation of the star sweeps regions of emission through the observer’s line of sight. Over time the pulsar loses rotational energy. Part of that energy appears in particles and radiation that help power the surrounding nebula, which contains a diffuse component as well as visible filaments. The remnant can therefore be studied as the product of an explosion and a system still energized from within.[1][2]

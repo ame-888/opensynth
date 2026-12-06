@@ -10,7 +10,7 @@ tags:
   - "Astronomy"
   - "Stars"
   - "Red Supergiants"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Star"
@@ -37,3 +37,11 @@ Antares is listed among the twenty brightest stars of Earth's night sky by appar
 ## Brightness
 
 A star's apparent magnitude measures its brightness as seen from Earth. The distinction matters for Antares, whose large size and high luminosity make it prominent even though it is much farther away than nearby naked-eye stars such as [[Sirius]].[1][2]
+
+## Light and temperature
+
+Antares appears reddish because the temperature of its surface is low compared with that of blue and white stars. Its spectral features place it among stars of class M. Surface temperature and luminosity describe different properties. The cool surface of a supergiant can still emit a great deal of light in total because of its large area. Antares is conspicuous in the night sky even though it lies much farther away than several of the other bright stars seen from Earth.[1][2]
+
+## Position in the sky
+
+The star marks a prominent point in Scorpius. Since brightness in a sky chart depends on both distance and luminosity, the fact that Antares appears near the top of a list of bright stars tells little by itself about its radius. Astronomers use its spectrum, apparent brightness and distance together to distinguish a large cool star from a much smaller nearby star of a similar color.[1][2]

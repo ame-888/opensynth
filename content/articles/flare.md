@@ -11,7 +11,7 @@ tags:
   - "Fantasy"
   - "Open Source"
   - "Modding"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Fantasy action role-playing game"
@@ -47,3 +47,11 @@ Flare's repository separates the game from the engine that runs it. The Empyrean
 ## Items and events
 
 The developers publish changes to both the game and the engine. The 1.15 release notes introduced randomized item properties and controls for how many items a loot event can produce. The same update extended map events with conditions tied to particular tiles and options for specifying the level or attributes of spawned creatures.[3]
+
+## Campaign structure
+
+A campaign can organize its maps, items and encounters in its own data. It uses the engine’s shared tools for character movement, combat and events without having to reuse every story or setting from another campaign. The Empyrean Campaign depends on FantasyCore for base content, and its settings define how that dependency fits with the engine version that loads it.[1][2]
+
+## Character and map systems
+
+Changes to loot influence decisions about which equipment to keep and what to replace. A map event can depend on where the character is and can trigger a new encounter or provide items. Making those conditions configurable gives authors control over how a situation develops after the character enters an area. Changes published for version 1.15 illustrate how engine updates can increase the options available to campaign designers.[2][3]

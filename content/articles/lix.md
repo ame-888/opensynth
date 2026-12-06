@@ -11,7 +11,7 @@ tags:
   - "Puzzle Games"
   - "Level Editors"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/SimonN/LixD/blob/f1e805048fe439a4a0e9cc650c613713ababac8b/data/images/lix_logo.svg
@@ -42,3 +42,11 @@ Each puzzle gives the player a route to find and a set of skills that can help o
 ## Levels
 
 The game includes an editor for building and sharing puzzles. Its distribution contains multiple sets of community-made levels, including NepsterLix, which have been revised in subsequent releases. The code, sprites, graphic sets, and levels are released into the public domain, while some music tracks have separate licenses.[1][2]
+
+## Assigning skills
+
+A lix continues along a route according to rules about walking, climbing and falling. Skills let players intervene at particular moments, for example by building a path or clearing terrain. One assignment can change what later characters encounter. Because a level provides a limited set of skills, a successful route can require using some characters to prepare safe passage for a larger group.[1][2]
+
+## Competitive maps
+
+Multiplayer applies related movement rules to groups trying to save characters at the same time. A path made for one group can affect routes used by the others. Single-player puzzles instead can ask for a fixed number to reach an exit under a prescribed set of conditions. The editor lets contributors design for either style and distribute levels using the same game as a base.[1][2]

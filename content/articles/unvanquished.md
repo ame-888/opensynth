@@ -11,7 +11,7 @@ tags:
   - "Base Building"
   - "Multiplayer"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Team-based arena game"
@@ -47,3 +47,11 @@ Humans and aliens can build while the match is underway, combining arena combat 
 ## Development
 
 Unvanquished is divided among the game logic, the Dæmon engine, and the assets used by both. The project publishes the gameplay code separately, allowing contributors to change the rules while using the same engine. A public release line tracks playable versions, including the Beta 56 release published in March 2026.[1][2]
+
+## Building and control
+
+Team structures have roles in sustaining a base and making continued play possible. Placing a building uses resources under the team’s construction rules, which means its location and purpose affect the options of other builders. The two sides have different buildings, so holding a position and rebuilding after a loss can present different problems for human and alien players.[1][3]
+
+## Gameplay module
+
+The Dæmon engine provides facilities used by the client and server, while the game module defines details such as what structures cost and whether a placement is allowed. Separating the two allows changes to the rules to be reviewed as gameplay development. It also leaves room for shared engine and content work to be included together when the project makes a new public beta.[1][2][3]

@@ -33,3 +33,15 @@ Maathai helped start the Green Belt Movement in 1977 in response to concerns rai
 ## Peace prize
 
 The Norwegian Nobel Committee awarded Maathai the 2004 peace prize. In her Nobel lecture, she described how the movement’s work on environmental degradation led it to address governance and public participation, including communities’ ability to influence decisions about the resources they depended on.[1][2]
+
+## Community organization
+
+Tree planting required access to seeds, seedlings and knowledge about where trees could grow. Maathai described a program in which participants learned to raise seedlings and plant them in their communities. Trees could supply household resources as they matured and help stabilize soil. Because women had identified many of the local needs, the program gave them a role in deciding how its work would be carried out.[1]
+
+## Public land
+
+The movement’s activities broadened as participants encountered disputes over the use of forests and public spaces. Maathai associated the loss of common land with limited public influence over government decisions. Campaigns to protect land and demand civic participation grew partly from these disputes. Her Nobel lecture describes conservation and representative government as connected parts of this work.[1][2]
+
+## International recognition
+
+The Nobel Committee credited Maathai with bringing environmental concerns into discussion of peace and democracy. Its announcement emphasized that the work linked conditions in individual communities with wider patterns of resource use, conflict and government accountability. The recognition gave a higher profile to the organizing work begun with tree planting in Kenya.[1][2]

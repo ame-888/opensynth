@@ -11,7 +11,7 @@ tags:
   - "Dungeon Crawlers"
   - "Fantasy"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Roguelike dungeon crawler"
@@ -52,3 +52,11 @@ The main quest sends the player into the Dungeon to retrieve the Orb of Zot. The
 ## The Winds of Chaos
 
 Version 0.35.0, subtitled *Winds of Chaos*, introduced Gale Centaurs and two shapeshifting backgrounds, Mystics and Stalkers. It also revised Xom, one of the game's gods, and added a portal to an area called the Gulch. Its published list of changes groups updates across character options, places, and items, all of which can alter the choices available during a run.[2]
+
+## Branches and experience
+
+The dungeon has branches with different populations and terrain. Exploring them provides experience and opportunities to obtain equipment while exposing the character to different hazards. The skills the player chooses to train affect combat, spells and other actions. The value of a discovered weapon or spell book therefore depends in part on how the character has already developed.[1][3]
+
+## Terrain and retreat
+
+Tiles within sight show immediate threats, while explored tiles outside sight retain the player’s knowledge of the layout. Corridors can limit how many opponents reach the character at once. Moving toward stairs or toward a known path can be part of managing a difficult encounter. The maps and player interface give decisions about retreat a role alongside decisions about which attack or spell to use.[3]

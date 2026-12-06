@@ -36,3 +36,11 @@ When two words differ in just one sound and have different meanings, they form a
 ## Pronunciation
 
 A language can allow different physical pronunciations of the same sound category. The distinction between sound categories and their actual pronunciation lets phonology describe patterns of contrast alongside the measurements made in [[Phonetics|phonetics]].[1][2]
+
+## Predictable variations
+
+Speakers can realize one phoneme in more than one way. In many varieties of English, the first consonant of *pin* is accompanied by a stronger release of air than the corresponding sound after *s* in *spin*. The two uses can be treated as variants of /p/, since the context helps predict which pronunciation occurs. Such context-dependent variants are called allophones.[1][2]
+
+## Differences between languages
+
+Languages can use a physical difference between sounds to distinguish words in one system and treat it as a predictable variation in another. This is why analysis begins with evidence from the particular language. A transcription can record fine details of pronunciation or give just the contrasts relevant to identifying words. A pronunciation dictionary usually needs the latter level to represent a large vocabulary in a manageable form.[1][2]

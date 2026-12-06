@@ -11,7 +11,7 @@ tags:
   - "Space Simulation"
   - "Trading Games"
   - "Open Source"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   # Image source: https://github.com/pioneerspacesim/pioneer/blob/f47103a1a87e387786a6238aeb5e5cff99e94e41/application-icon/pngs/pioneer-256x256.png
@@ -41,3 +41,11 @@ Players pilot a spacecraft within a galaxy containing planetary systems and sett
 ## Missions and trade
 
 Trading involves carrying goods between places, while mission boards let factions and individuals offer paid work. A delivery contract can require both enough cargo space and a visit to the correct station. The September 2026 release added a way to load cargo for a mission after freeing space while already docked. It also introduced a shielded hold as an in-game option for smuggling.[1][2]
+
+## Approaching a destination
+
+To reach a planet or station, the player must consider orientation and velocity as well as distance. Different locations require planning an approach within the simulated system. The flight display supplies information about changes in motion, and the changing position of other objects also matters. This gives travel a sequence of pilot tasks between choosing a destination and completing a landing.[1][2]
+
+## Work and equipment
+
+Mission boards describe jobs attached to particular locations or contacts. A courier has to provide enough cargo room and arrive at the intended destination. A flight aimed at trading may have a different set of priorities from one undertaken for a particular faction. Game updates can affect those activities differently, as when the 2026 release revised handling of cargo while docked.[1][2]

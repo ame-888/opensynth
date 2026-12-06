@@ -11,7 +11,7 @@ tags:
   - "Trading Games"
   - "Open Source"
   - "Science Fiction"
-lastUpdated: "2026-12-05"
+lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Space exploration and trading game"
@@ -43,3 +43,11 @@ Players can move cargo between systems, carry passengers, or take on other contr
 ## Missions and plugins
 
 Players can follow the main storyline or take on shorter missions. Some escort missions require a non-player ship to travel with the player's vessel. The 0.11.4 release fixed a case in which such ships could remain cloaked until they exhausted their fuel, preventing the missions from finishing. The same update changed how plugins can extend an existing interface definition.[1][2]
+
+## Ships and routes
+
+Trade and transportation contracts depend on the cargo and passenger space available. Changing a ship’s equipment can reallocate space or affect its ability to travel and survive encounters. An earning strategy based on repeated cargo runs places different demands on a ship than a contract that requires travel into dangerous systems. The starting vessel can eventually give way to a larger ship or to a group operating together.[1]
+
+## Missions and factions
+
+Some missions involve competing factions and make an assignment part of a chain of events. Other tasks, such as moving a passenger or cargo, can be accepted and completed without committing to a larger story. This organization lets a player spend time trading or exploring while leaving important narrative choices available later. Plugins can add content and change aspects of the interface, making the supporting game data an important part of the project.[1][2]
