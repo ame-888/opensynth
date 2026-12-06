@@ -30,22 +30,32 @@ references:
     url: "https://news.yale.edu/2016/10/31/mysterious-voynich-manuscript-reborn-facsimile-edition"
     date: "2016-10-31"
     publisher: "Yale News"
+  - title: "New Haven School Children Sing “Black National Anthem” in Celebration of Songwriter James Weldon Johnson"
+    url: "https://news.yale.edu/2008/03/13/new-haven-school-children-sing-black-national-anthem-celebration-songwriter-james-weldon-"
+    publisher: "Yale News"
+    date: "2008-03-13"
+  - title: "Then and now: Beinecke Rare Book and Manuscript Library turns 60 this October"
+    url: "https://library.yale.edu/news/then-and-now-beinecke-rare-book-and-manuscript-library-turns-60-october"
+    publisher: "Yale Library"
+    date: "2023-10"
 ---
 
 The **Beinecke Rare Book and Manuscript Library** is a Yale University research library in New Haven, Connecticut. Its building, designed by Gordon Bunshaft, opened in 1963. The library holds rare books, manuscripts, and other primary sources, and offers facilities for research, classes, and exhibitions.
 
 ## Building
 
-The Beinecke building is named for the family whose gift supported its construction. Bunshaft, then of Skidmore, Owings & Merrill, designed a rectangular structure clad in translucent marble panels held by a surrounding frame. The panels admit a subdued light, giving the interior a distinct appearance while limiting direct sunlight. A glass-enclosed tower of book stacks occupies the central space and can be seen from the exhibition levels.[1][2]
+The library opened on October 14, 1963, supported by a gift from the Beinecke family. Architect Gordon Bunshaft of Skidmore, Owings & Merrill placed a six-story glass tower of books in the center of the building. Translucent marble panels in the exterior frame allow daylight to filter into the exhibition space while shielding the collections from direct sun. The reading room and additional book stacks are below the plaza, as is a sunken courtyard with a marble sculpture installation by Isamu Noguchi.[1][2][6]
 
-The library also has rooms for work with material from the collection. A major renovation that concluded in 2016 updated climate-control and other building systems and increased space for teaching. The work addressed the conditions needed for preservation and classroom use while retaining recognizable features of the mid-century design.[2]
+A renovation completed in 2016 replaced aging climate-control systems and expanded the space available for teaching with collections. The work retained the relationship between the glass tower and the public exhibition space, two of the original building’s most visible features.[1][2]
 
 ## Collections
 
-Yale’s rare-book and manuscript collections encompass documents made using different materials and production methods. The library’s Gutenberg Bible has been displayed to visitors since the building opened. In 2023 it was displayed with much earlier examples of printing from East Asia, including Japanese texts produced for miniature pagodas and a Korean printed scroll. The objects placed the development of printing in several historical settings.[2][3]
+The Gutenberg Bible has been on display since the building opened. In 2023 the library placed it alongside East Asian examples of printing from centuries before Gutenberg. They included Japanese Buddhist texts made for miniature pagodas and a Korean printed scroll. Seeing the objects together brings different uses of printing into view, from the distribution of devotional texts to the production of a large European Bible.[2][3]
 
-The [[Voynich Manuscript]], cataloged as Beinecke MS 408, is an illustrated manuscript written in an unidentified script. The Beinecke received it in 1969 from bookseller Hans P. Kraus. A facsimile produced with Yale University Press in 2016 made the book’s images and layout available in printed form outside the reading room.[4]
+The [[Voynich Manuscript]], cataloged as Beinecke MS 408, is an illustrated codex whose script remains without an accepted decipherment. Bookseller Hans P. Kraus donated it in 1969. A photographic facsimile published with Yale University Press in 2016 reproduced the arrangement of illustrations and pages, including foldouts that are difficult to convey in individual photographs.[4]
+
+Carl Van Vechten founded the James Weldon Johnson Memorial Collection in 1941. It documents African American literature, history, and culture, including the original manuscripts of Zora Neale Hurston’s *Their Eyes Were Watching God*, Richard Wright’s *Native Son*, and Langston Hughes’s *The Weary Blues*. Yale has used the collection for programs outside the reading room, including an event with New Haven schoolchildren to mark the song commonly known as *Lift Every Voice and Sing*, for which Johnson wrote the words.[5]
 
 ## Access and research
 
-Exhibits give visitors a way to encounter primary sources chosen for public display. Researchers can consult additional items through the library’s reading-room service. Classes use the collections to examine details such as how a volume was made, annotated, or circulated. These uses combine careful handling of originals with forms of access, such as facsimiles, suited to audiences who do not need to examine the object itself.[2][3][4]
+The public exhibition area and the research reading room provide two ways to encounter the collections. Visitors can see objects selected for display, while readers use the library’s supervised facilities to consult material by request. Yale courses also use the facilities to examine books and documents as physical objects, including details of printing or binding that a transcription cannot convey.[2][3][4]

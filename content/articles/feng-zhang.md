@@ -26,20 +26,26 @@ references:
     url: "https://mcgovern.mit.edu/2025/01/03/fengzhang_nationalmedaltechnology/"
     date: "2025-01-03"
     publisher: "MIT McGovern Institute for Brain Research"
+  - title: "Feng Zhang"
+    url: "https://lemelson.mit.edu/award-winners/feng-zhang"
+    publisher: "Lemelson-MIT Program"
+    date: "2017 prize profile"
 ---
 
 **Feng Zhang** is a biomedical researcher at the Massachusetts Institute of Technology and the Broad Institute of MIT and Harvard. He contributed to the development of optogenetics and led work adapting [[CRISPR-Cas9]] to edit genomes in mammalian cells.
 
 ## Education and neuroscience
 
-Zhang studied at Harvard and earned his doctorate at Stanford University. During his graduate work he contributed to optogenetics, a family of techniques that lets researchers study cells by controlling activity with light. Its neuroscience applications made it possible to relate the activity of particular groups of neurons to the behavior of larger circuits. Zhang joined MIT, where his appointments have included neuroscience and biological engineering.[1][2][3]
+Zhang was born in China and moved with his family to Iowa during childhood. He attended Theodore Roosevelt High School in Des Moines and participated in science fairs before studying chemistry and physics at Harvard. For his graduate work at Stanford, he joined Karl Deisseroth’s laboratory, where he helped develop optogenetics. In neuroscience, optogenetics lets researchers use light to control the activity of selected cells and observe the consequences for a circuit’s function.[1][2][4]
+
+After earning his doctorate in 2009, Zhang worked with [[George Church]] and Paola Arlotta as a Harvard Junior Fellow. He joined MIT’s faculty and the Broad Institute in 2011. His early appointments at MIT connected neuroscience with biological engineering, the fields that shaped his work on tools for studying cells.[1][2][3][4]
 
 ## Genome editing
 
-In 2013 Zhang and colleagues reported work showing that CRISPR-Cas9 could edit DNA in mammalian cells. The report was part of a period in which several research groups were extending discoveries about microbial CRISPR systems into tools for the study of genes. Zhang’s research group went on to investigate other CRISPR platforms and how such tools could be applied to questions in human biology.[1][2][3]
+Zhang and colleagues published a report in 2013 demonstrating that CRISPR-Cas9 could be used for genome editing in mammalian cells. The work followed advances in understanding the CRISPR systems that microbes use as defenses and in demonstrating the ability of Cas9 to cut DNA at specific sites. Several groups were pursuing the shift from those discoveries to tools that could be used in the cells of mammals and other organisms.[1][2][3]
 
-Zhang’s neuroscience and genome editing work arose from different experimental problems. Research on neural circuits sought ways to relate cell activity to brain function, while genome editing work gave researchers ways to examine the consequences of changes to genetic information. MIT’s accounts of his career emphasize the development of tools that other groups could use in their own work.[2][3]
+Zhang’s group subsequently studied a range of CRISPR proteins. Some of this research concerned proteins that act on RNA, a molecule involved in carrying and using genetic information. This widened the field’s questions from the alteration of genomic DNA to the study of molecules made from it.[2][3]
 
 ## Recognition
 
-Zhang was awarded the 2016 Tang Prize in Biopharmaceutical Science for contributions to the development of CRISPR-Cas9 genome editing. He received the 2018 Keio Medical Science Prize, and in January 2025 MIT announced that he had been awarded the 2024 United States National Medal of Technology and Innovation. The awards recognized work in genome editing and, in accounts of his wider career, the earlier development of tools for neuroscience.[1][2][3]
+The 2016 Tang Prize in Biopharmaceutical Science recognized Zhang’s contributions to the development of CRISPR-Cas9. He received the Lemelson-MIT Prize for invention in 2017 and the Keio Medical Science Prize in 2018. In January 2025, MIT announced that he had received the 2024 United States National Medal of Technology and Innovation, citing work on both optogenetics and genome editing.[1][2][3][4]

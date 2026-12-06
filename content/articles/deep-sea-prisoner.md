@@ -34,18 +34,26 @@ references:
     url: "https://funamusea.itch.io/wadanohara"
     date: "2022"
     publisher: "Funamusea on itch.io"
+  - title: "大海原と大海原（１）"
+    url: "https://www.kadokawa.co.jp/product/321509000249/"
+    publisher: "Kadokawa"
+    date: "2015-12-26"
 ---
 
 **Deep-Sea Prisoner**, also known as **Funamusea**, is a Japanese independent artist and game creator. The creator’s works include *[[Mogeko Castle]]*, *The Gray Garden*, and *Wadanohara and the Great Blue Sea*. They circulated as Japanese independent computer games and reached English-speaking players through translations by vgperson.
 
 ## Early games
 
-*Mogeko Castle* first appeared in 2012 and was remade in 2014. It follows Yonaka Kurai, a schoolgirl who takes a train and finds herself at a castle inhabited by creatures called Mogekos. The remake uses [[RPG Maker]] VX Ace for an exploration game that combines stylized character designs, abrupt changes of tone, and horror. Rice Digital’s review discussed how the game’s dark humor coexists with disturbing material.[1][2]
+*Mogeko Castle* first appeared in 2012 and was remade in 2014 with [[RPG Maker]] VX Ace. In the remake, schoolgirl Yonaka Kurai falls asleep on a train and arrives at a station near a castle inhabited by creatures called Mogekos. Exploring the castle brings Yonaka through scenes that range from absurd jokes to graphic horror. Rice Digital’s review discussed the tension between the creatures’ cute appearance, the game’s dark humor, and its depictions of violence and abuse.[1][2]
 
-In *The Gray Garden*, the story follows characters in a world inhabited by angels and demons. The English release describes it as a story-focused game made with RPG Maker 2000. *Wadanohara and the Great Blue Sea* uses the same engine for a story set primarily in an undersea realm. Its title character returns home and becomes involved in events affecting the kingdom. Both games organize much of their play around moving through scenes and meeting characters.[3][4]
+*The Gray Garden* follows the demon Yosafire in a world where angels and demons live together after an earlier conflict. The game was made in RPG Maker 2000. Its English edition describes it as story-focused, with scenes of the characters’ daily lives that establish what is at stake when their home is threatened.[3]
 
 ## Translation and editions
 
-The translation pages pair English versions with credit for the original creator. They sometimes provide supplementary material, such as translations of related comics or notes on running older RPG Maker games. The creator’s Japanese *Mogeko Castle* page also directs readers to translations in several languages. These pages distinguish the work of developing the original game from the work of bringing it to players in another language.[1][3][4]
+*Wadanohara and the Great Blue Sea*, also made in RPG Maker 2000, takes place in and around an undersea kingdom. Wadanohara is a young sea witch who returns home with her familiars. Like *The Gray Garden*, it follows an ensemble of characters, while the underwater setting gives their journey a different set of settlements and inhabitants. The translator’s release page documents the original edition and links to translations of related material.[3][4]
 
-Funamusea’s itch.io pages give later editions a distribution channel alongside the earlier publisher and translator pages. The *Wadanohara* reboot is separately labeled, which helps distinguish it from the RPG Maker 2000 release documented by vgperson. For these games, the title, edition and language identify different releases of a work that circulated through several independent sites.[4][5]
+English releases of *The Gray Garden* and *Wadanohara* are distributed by the translator vgperson, whose pages credit the Japanese originals, record changes to the translations, and provide notes on running the software. The creator distributes the Japanese remake of *Mogeko Castle* through itch.io, where the listing directs readers to the creator’s site for translations. English-speaking players thus encountered some of these works through pages that also explained how to use an older game engine on their computers.[1][3][4]
+
+## Reboot and manga
+
+Funamusea later released *Wadanohara and the Great Blue Sea -Reboot-* on itch.io. The listing presents it as a revised edition, with changes to the earlier game’s material. The story also appeared in a manga written and illustrated by Deep-Sea Prisoner and published in Japan by Kadokawa. The first collected volume was released in December 2015. Together the publications document the creator’s work with the same characters in both independent game releases and print.[4][5][6]

@@ -26,22 +26,34 @@ references:
     url: "https://www.theguardian.com/theguardian/2019/jul/06/joao-gilberto-obituary"
     date: "2019-07-06"
     publisher: "The Guardian"
+  - title: "Música: João Gilberto leva Grammy de world music"
+    url: "https://www1.folha.uol.com.br/fsp/ilustrad/fq2202200128.htm"
+    publisher: "Folha de S.Paulo"
+    date: "2001-02-22"
+  - title: "Caetano finaliza disco de João Gilberto"
+    url: "https://www1.folha.uol.com.br/fsp/ilustrad/fq1301200006.htm"
+    publisher: "Folha de S.Paulo"
+    date: "2000-01-13"
 ---
 
 **João Gilberto** (1931–2019) was a Brazilian singer and guitarist who helped define [[Bossa nova]]. His guitar accompaniment compressed elements of [[Samba|samba]] into a setting for one instrument and voice. Recordings made in Brazil and with the American saxophonist Stan Getz brought this style to an international audience.
 
 ## Early career
 
-Gilberto was born in Juazeiro in the Brazilian state of Bahia and pursued a career as a singer. He spent time in Rio de Janeiro and other parts of Brazil as he developed his approach to guitar accompaniment. In 1958 he recorded *Chega de Saudade*, written by [[Antônio Carlos Jobim]] and Vinicius de Moraes. The title song and the 1959 album that followed gave an early audience to the style associated with his recordings.[1][2][3]
+Gilberto was born in Juazeiro, Bahia. He began his professional career as a singer and moved to Rio de Janeiro, where he sang with the vocal group Garotos da Lua. After leaving the group, he spent periods away from Rio. Accounts of his development describe him refining his guitar playing and quiet vocal delivery while staying with family in Diamantina, Minas Gerais.[1][2][3]
 
-Gilberto recorded two further albums for Odeon by 1961, *O Amor, o Sorriso e a Flor* and *João Gilberto*. Their repertory and sound helped establish a set of performance practices that other Brazilian musicians could use and adapt. Part of the importance of the records comes from the combination of treatments of earlier songs and music written by his contemporaries.[1][2]
+In 1958 the singer Elizete Cardoso recorded *Chega de Saudade* with Gilberto on guitar. His own version, released the same year, put his singing and guitar at the center of the song by [[Antônio Carlos Jobim]] and Vinicius de Moraes. The 1959 album *Chega de Saudade* was followed by *O Amor, o Sorriso e a Flor* in 1960 and *João Gilberto* in 1961. The three Odeon records established the sound that other Brazilian performers came to identify with bossa nova.[1][2][3]
 
 ## Performance style
 
-His guitar accompaniment placed bass notes and syncopated chords into separate rhythmic roles. Over that pattern he sang at a low volume and with restrained vibrato. The vocal phrasing could move around the guitar’s accents and still feel connected to its pulse. This balance gave Gilberto a way to retain an audible relation to samba with relatively spare accompaniment.[1][2][3]
+Gilberto used the thumb to sustain a bass pulse while his other fingers played chords with accents that could fall between beats. His voice could also enter slightly ahead of or behind the guitar accents. These independent rhythms concentrated an aspect of samba usually distributed across several instruments into an accompaniment one guitarist could play beneath a quiet voice. His repertoire included older Brazilian songs as well as compositions written by his contemporaries.[1][2][3]
 
 ## Getz/Gilberto
 
-Gilberto was among the Brazilian participants at the 1962 bossa nova concert at Carnegie Hall. The album *Getz/Gilberto*, recorded in 1963 and released in 1964, brought him together with Stan Getz and Jobim. Astrud Gilberto sang in English on *The Girl from Ipanema*, complementing João’s Portuguese vocal. The album won the Grammy Award for Album of the Year and expanded the audience for the music beyond the earlier Brazilian releases.[1][2][3]
+Gilberto performed at the 1962 Carnegie Hall bossa nova concert. In 1963 he recorded with American saxophonist Stan Getz and with Jobim on piano. On *The Girl from Ipanema*, Astrud Gilberto sang an English lyric alongside João’s Portuguese vocal. The resulting *Getz/Gilberto* album was released in 1964 and received the Grammy for Album of the Year. The album gave listeners outside Brazil a way into a style already established through the Odeon recordings.[1][2][3]
 
-Gilberto kept recording interpretations of Brazilian songs after the initial wave of global interest. Later projects included work with other Brazilian performers as well as recordings centered on his singing and guitar. He died in Rio de Janeiro in July 2019.[1][3]
+## Later recordings
+
+Gilberto explored different settings for the same intimate singing style. On *Amoroso* (1977), Claus Ogerman’s orchestral arrangements accompanied his singing and guitar. On *Brasil* (1981), Gilberto recorded with Caetano Veloso, Gilberto Gil, and Maria Bethânia. These collaborations drew on the musical ties between the first bossa nova recordings and a younger generation of Brazilian singers and composers.[1][3]
+
+For *João Voz e Violão* (2000), produced by Veloso, Gilberto returned to a setting centered on solo voice and guitar. The repertoire included new readings of *Chega de Saudade* and *Desafinado*. The record won the Grammy for Best World Music Album in 2001. Gilberto died in Rio de Janeiro in July 2019.[1][3][4][5]

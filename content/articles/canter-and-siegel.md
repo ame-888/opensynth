@@ -36,14 +36,16 @@ references:
 
 ## The advertisement
 
-Canter and Siegel practiced immigration law in Arizona. Their message offered paid help to people interested in the United States diversity visa lottery. It appeared across many newsgroups, including groups whose subjects had no connection to immigration. Contemporary accounts gave different estimates of its reach, generally placing it in the thousands of groups. The publication reached readers outside the United States as well as inside it.[1][2][3]
+Laurence Canter and Martha Siegel practiced immigration law in Arizona. Their April 1994 message advertised paid assistance with the United States diversity visa lottery. People who entered the lottery sought a chance at permanent residence, commonly called a green card. The message reached thousands of discussion groups, including forums unrelated to immigration or the United States. Contemporary reports differed on the precise number of groups.[1][2][3]
+
+At the time, a Usenet newsgroup was a public forum with a name, a subject, and its own expectations about appropriate posts. Some groups already accommodated announcements and advertising relevant to the discussion. The scale of the Green Card message made that distinction important to the response.[1][2]
 
 ## Community response
 
-A newsgroup usually had a particular subject and conventions about what belonged there. The repetition of a commercial message in many unrelated forums drew objections from readers and administrators. The designers and operators of online services were also drawn into disputes over how to respond when one customer’s use of a service affected many other communities.[1][2][3]
+The engineers and staff running internet access services dealt with complaints when the message appeared. Laurence Canter’s provider, Internet Direct, received angry phone messages and faxes as well as complaints on the network. Legal clients and internet service subscribers were commercial relationships. The complaints brought into view another set of obligations to people who shared the network and had no relationship with the advertiser.[1][2][3]
 
-For the lawyers, the message was a way to reach prospective clients. For many participants, it disrupted forums sustained by expectations of relevance and restraint. The dispute took place during the period associated with [[Eternal September]], when wider access to the internet was changing the scale of online communities and testing how their conventions would carry over to new users.[1][3][4]
+Canter and Siegel defended their use of the network as a way to reach prospective clients and later promoted internet marketing in a book. Their approach attracted notice during the period associated with [[Eternal September]], when expanding consumer access was testing the capacity of Usenet communities to pass on their norms and enforce them.[1][2][3][4]
 
 ## Historical significance
 
-Earlier unsolicited messages had circulated on computer networks. The Green Card advertisement became especially prominent because of its commercial purpose, reach, and the amount of public reporting it attracted. Later accounts often use the episode to illustrate a transition from small-network conventions to conflicts involving commercial access, shared infrastructure, and the responsibility of service providers. It concerned discussion groups, even though the term spam later became widely associated with unsolicited email.[2][3][4]
+Unsolicited commercial messages predate the Green Card posting. A frequently cited example is a 1978 advertisement for Digital Equipment Corporation sent to addresses on ARPANET. The Canter and Siegel incident involved public discussion groups and came at a time when commercial access to the internet was drawing attention from the general press. The term *spam* came to cover unsolicited mass email as well as repeated messages in forums, a distinction that matters when comparing incidents in the early history of network advertising.[3][4]

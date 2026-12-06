@@ -26,18 +26,24 @@ references:
     url: "https://pubmed.ncbi.nlm.nih.gov/39414860/"
     date: "2024"
     publisher: "Molecular Therapy"
+  - title: "Gene editing of CCR5 in autologous CD4 T cells of persons infected with HIV"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24597865/"
+    publisher: "The New England Journal of Medicine"
+    date: "2014-03-06"
 ---
 
 A **zinc-finger nuclease** (ZFN) is an engineered protein used in [[Genome editing|genome editing]] to make a cut in a selected region of [[DNA]]. The name refers to zinc-finger proteins involved in recognizing DNA. ZFNs were among the earliest targeted nucleases used to study changes in genes and have also been investigated in cell therapies.
 
 ## Origins
 
-In the 1990s researchers explored how to combine the ability to recognize DNA with activity that could cut it. The work drew on observations of naturally occurring zinc-finger proteins, structures in which zinc helps stabilize part of the protein. By the early 2000s, ZFNs had been used to show that a cut chosen for a particular location could lead to changes in living cells. This helped make targeted editing a practical research subject.[1][2]
+In the 1990s, researchers began combining DNA recognition with the ability to cut DNA in a single tool. They drew on naturally occurring zinc-finger proteins, in which zinc helps stabilize a small region of the protein. Early work established that an engineered nuclease could produce a break at a chosen place. In the early 2000s, studies in living cells showed that repair of such a break could produce a change in a selected gene.[1][2]
 
 ## Significance
 
-A cut made at a selected location can be followed by repair with different outcomes. A cell may retain most of the sequence or produce changes near the break. Research on ZFNs helped clarify that reaching a location and obtaining a particular lasting change are two distinct parts of the evidence for a method. Subsequent platforms such as [[TALEN|TALENs]] and [[CRISPR-Cas9]] offered additional ways to direct editing and broadened the field.[1][2]
+Targeted nucleases made a break itself something investigators could specify and study. Its lasting effects come from the cell’s repair response, which can yield different outcomes even when the same location is cut. ZFN experiments helped establish these principles before [[TALEN|TALENs]] and later RNA-guided tools such as [[CRISPR-Cas9]] broadened the kinds of systems available for this work.[1][2]
 
 ## Clinical research
 
-One line of clinical research has studied ZFN-edited blood-forming stem cells for [[Sickle cell disease|sickle cell disease]]. A report published in 2024 examined an investigational treatment designed to support production of fetal hemoglobin, which can reduce the effects of sickling. The study addressed a specific condition and intervention. Research on a treatment of this kind considers how changes measured in the blood relate to symptoms, treatment risks, and outcomes over time.[2][3]
+An early trial published in 2014 evaluated the safety of a ZFN-edited cell therapy in twelve people with HIV. Researchers followed the treated cells and reported adverse events and changes in blood measurements. The study illustrates how the field moved from checking whether a targeted edit could be made in cells to studying the response of people receiving a therapy.[2][4]
+
+A later phase 1–2 study investigated ZFN-edited blood-forming stem cells in [[Sickle cell disease|sickle cell disease]]. The goal was to raise fetal hemoglobin, a form of hemoglobin that can reduce sickling. Of six people with more than three months of follow-up, five showed increases in total and fetal hemoglobin and had no severe crises involving blocked blood vessels during the reported observation. These interim results link measurements in the blood to clinical observations in a small group. Further follow-up is needed to assess the duration and consistency of the response.[3]

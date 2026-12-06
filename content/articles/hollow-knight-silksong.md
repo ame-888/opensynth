@@ -28,24 +28,32 @@ references:
     publisher: "GameSpot"
   - title: "Hollow Knight: Silksong review"
     url: "https://www.pcgamer.com/games/action/hollow-knight-silksong-review/"
-    date: "2025-09"
+    date: "2025-09-13"
     publisher: "PC Gamer"
+  - title: "Hollow Knight: Silksong review: A game that intends to make you suffer, even to its own detriment"
+    url: "https://www.videogameschronicle.com/review/hollow-knight-silksong/"
+    publisher: "Video Games Chronicle"
+    date: "2025-09-13"
 ---
 
-***Hollow Knight: Silksong*** is a 2025 action-adventure game developed and published by [[Team Cherry]]. The sequel to *[[Hollow Knight]]* follows Hornet, a character from the first game, as she explores the kingdom of Pharloom. Its interconnected areas combine platforming, close-range combat, and quests that take Hornet through settlements and less inhabited parts of the kingdom.
+***Hollow Knight: Silksong*** is a 2025 action-adventure game developed and published by [[Team Cherry]]. In this sequel to *[[Hollow Knight]]*, Hornet escapes captivity and climbs through the kingdom of Pharloom toward its citadel. The game combines interconnected exploration, platforming, and combat, with equipment that changes how Hornet can fight.
 
 ## Pharloom
 
-Hornet is captured and taken to Pharloom. After escaping, she starts near the bottom of the kingdom and makes her way upward toward its citadel. Along the way she visits communities with their own inhabitants and requests. Optional quests, some available through notice boards, give her reasons to revisit areas and discover further connections among them. A quest log records open objectives.[1][3]
+Hornet is brought to Pharloom as a captive and escapes near the lower reaches of the kingdom. The climb to the Citadel gives her a destination from early in the story. Routes branch through settlements and hazardous country, and equipment or skills gained elsewhere can open a route on a later visit. These looping connections are a feature of the [[Metroidvania]] genre. The first settlements also introduce wishes, optional requests posted on boards or made by characters, which can add another objective to a journey through familiar ground.[1][3][4]
+
+Benches serve as rest points, and some require payment in rosaries, a currency also used to purchase maps and supplies. In an unfamiliar area, knowing the way back to a bench can change the cost of exploring further. This gives the map, the town economy, and the positioning of checkpoints a shared role in the pace of exploration.[3][4][5]
 
 ## Movement and combat
 
-Hornet fights with a needle and moves quickly through the game’s two-dimensional spaces. Additional movement abilities change how she can cross a room and which routes she can reach on a return visit. Some areas demand precise timing over stretches of hazardous terrain. Rest points are positioned along the routes, and some charge an in-game fee to use.[3][4]
+Hornet has a needle for close-range attacks. New movement abilities let her cross spaces and reach previously inaccessible passages. Her equipment is organized around crests, which change the movement of her attacks and determine what kinds of tools she can carry. Different crests can change the direction of a downward strike, an action that matters in sections where Hornet bounces off objects or enemies to cross a gap.[3][4]
 
-Crests change Hornet’s combat behavior and the tools she has room to equip. The player can combine those choices to make different approaches practical in an encounter. Silk is a resource for abilities and recovery, so spending it during a fight changes what Hornet has available afterward. The game retains a dependence on learning enemy patterns and the geography of rooms.[3][4]
+Successful hits help fill a supply of silk that Hornet can spend on special abilities or use to heal. Tools supply other combat options, but bringing one into an encounter requires the space for it on the selected crest. These interconnected choices give the player several ways to approach a difficult fight or room.[3][4]
 
 ## Development and release
 
-Team Cherry began work on Hornet’s adventure as additional content for the first game. The project grew into a separate release after the developers decided to give her a new kingdom and build a larger adventure around her movement. The studio announced the standalone game in February 2019 and released it on September 4, 2025.[1][2]
+The team first planned Hornet as a playable character in additional content for *Hollow Knight*. The developers eventually built a separate kingdom around her movement and announced a standalone game in February 2019. Team Cherry released it on September 4, 2025 for computers and Nintendo Switch, PlayStation, and Xbox consoles. The studio reunited with composer [[Christopher Larkin]], who also wrote the music for the first game.[1][2]
 
-Reviewers highlighted Hornet’s movement and the scale of the exploration. The GameSpot and PC Gamer reviews also discussed demanding sections of platforming and combat and the effects of choices such as where the game places checkpoints. The reception thus addressed the pacing of individual hazards alongside the rewards of discovering new areas.[3][4]
+## Reception
+
+Writing for GameSpot, Jordan Ramée praised the contrast between the sequel’s upward journey and the first game’s descent, and how new discoveries kept the climb interesting. PC Gamer highlighted the quantity of distinct areas, characters, and quests in a two-dimensional world. Video Games Chronicle took a more critical view of the difficulty, pointing to a deceptive rest point in Hunter’s March and the repeated stretches of platforming or combat involved in some retries.[3][4][5]

@@ -30,20 +30,30 @@ references:
     url: "https://www.smithsonianmag.com/science-nature/the-worlds-most-mysterious-manuscript-43738146/"
     date: "2011-02-11"
     publisher: "Smithsonian Magazine"
+  - title: "Guide to the Wilfred M. Voynich and Ethel Voynich Provenance and Research files on the Cipher (Voynich) Manuscript"
+    url: "https://ead-pdfs.library.yale.edu/13090.pdf"
+    publisher: "Beinecke Rare Book and Manuscript Library"
+    date: "2023-06"
+  - title: "Wilfrid Voynich"
+    url: "https://www.lindahall.org/about/news/scientist-of-the-day/wilfrid-voynich/"
+    publisher: "Linda Hall Library"
+    date: "2018-11-12"
 ---
 
 **Wilfrid Voynich**, also known as **Wilfrid Michael Voynich**, was an antiquarian bookseller. He acquired the illustrated codex now called the [[Voynich Manuscript]] in 1912 and sought help identifying and interpreting it. His work gave the book its modern name and brought it to scholarly attention.
 
 ## Bookselling
 
-Voynich was a Polish émigré who built a rare-book business in London and later operated in New York. The business dealt in early printed books and manuscripts. His commercial work placed him in contact with libraries, collectors, and buyers interested in books that had circulated privately or remained in institutional collections.[1][2]
+Voynich was born in 1865 and was involved in Polish revolutionary politics before becoming an antiquarian bookseller. He opened a shop at 1 Soho Square in London in 1898 and gained a reputation for locating early printed books and manuscripts. He later opened a New York branch. The profession gave him access to collectors and institutions interested in selling early books, and he used his contacts to bring the manuscript to the attention of scholars.[2][5][6]
 
-In 1912 he acquired a group of manuscripts from the Jesuits in Italy. The unusual codex was among them. Its pages had elaborate illustrations and writing without an established reading. A letter from the seventeenth century associated with the volume reported that it had once belonged to Emperor Rudolf II and had been thought to be the work of the English scholar Roger Bacon. That letter preserves an early account about the book. It leaves the asserted authorship unverified.[1][2][4]
+In 1912 he bought a group of manuscripts from the Jesuits in Italy. The codex now named for him contained extensive illustrations and writing without an established reading. A seventeenth-century letter that accompanied it recorded a belief that it had belonged to Emperor Rudolf II and had been written by the English scholar Roger Bacon. For Voynich, that letter provided both a possible line of ownership and a hypothesis he could pursue with researchers.[1][2][4]
 
 ## Research on the manuscript
 
-Voynich examined the provenance and made the manuscript known to scholars who could study its script and illustrations. He promoted the possibility of Bacon’s authorship, which influenced some of the early discussion. Researchers have continued to investigate the volume through comparison with other manuscripts and analysis of its physical materials. Those approaches have produced evidence about its age and setting while leaving its writing system and author uncertain.[1][2][4]
+Voynich promoted Bacon’s possible authorship and exchanged letters with William Romaine Newbold, who claimed to have deciphered the manuscript. Newbold’s reading supported the Bacon theory but failed to gain lasting acceptance. Yale keeps the research correspondence alongside other records of Voynich’s attempts to establish the provenance and meaning of the book.[1][2][4][5]
+
+Later research shifted the question of authorship. Radiocarbon measurements placed the parchment in the early fifteenth century, well after Bacon’s lifetime. The results date the material on which the work was written and leave questions about the writing and illustrations open. Voynich’s conclusion about Bacon thus had a different fate from his enduring role in bringing the volume to public attention.[2][3][4]
 
 ## Later ownership
 
-After Voynich’s death in 1930, the manuscript passed to his wife, the writer Ethel Voynich. It subsequently went to Anne Nill, who had worked with the bookselling business, and was sold to Hans P. Kraus. Kraus gave it to Yale’s [[Beinecke Rare Book and Manuscript Library]] in 1969. The sequence of owners is recorded in the library’s catalog, which separates the comparatively well-documented history of the twentieth-century object from the unresolved circumstances of its production.[1][2][3]
+After Voynich died in 1930, his wife, the writer Ethel Voynich, retained the manuscript. It passed to Anne Nill, who had worked with the bookselling business, and was sold to the dealer Hans P. Kraus. He donated it to Yale’s [[Beinecke Rare Book and Manuscript Library]] in 1969. Its shelf mark there, Beinecke MS 408, is used alongside the name it acquired from the bookseller.[1][2][3][5]

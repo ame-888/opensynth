@@ -3,6 +3,7 @@
 # Any file whose name starts with "_" is ignored during builds.
 # Follow /guidelines before publishing, and run `npm run check:content` and `npm run check:citations` to verify.
 # Remember: write for human readers in smooth prose, keep headings concise, and avoid unnecessary tables or bullet lists.
+# Before publication, review each article for standalone coverage, concrete detail, and claim-level sourcing.
 # Cap new red links (wikilinks to unwritten articles) at 3 per article.
 
 title: "Article Title"

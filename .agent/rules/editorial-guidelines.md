@@ -23,6 +23,15 @@ Treat these repository files as the authoritative source of truth and consult th
 
 ---
 
+## Required Article Quality
+
+Every new article must be ready to read as a standalone encyclopedia entry. This applies to every subject, including red links, niche topics, and articles written in batches.
+
+- **Cover the subject:** Identify the questions a reader needs answered, then research the subject before drafting. Cover its essential context and distinguishing details. Use the relevant history, examples, evidence, or reception where these explain the subject. Let the subject and available evidence determine the length and headings.
+- **Check what each source supports:** Verify material claims and reference metadata against the sources themselves. Seek authoritative and independent coverage where available. Attribute a creator’s, company’s, or institution’s account when it is the only basis for a claim. Distinguish reported findings from interpretation and explain consequential uncertainty.
+- **Review each entry before publication:** Read the whole article as a reader unfamiliar with the subject. Confirm that the lead reflects the body, each section adds something specific, and the sources support the details. Remove repetition and generic filler. Resolve substantive gaps with research and revision before considering the entry finished.
+- **Publish only after both reviews:** The per-article editorial review and the automated checks are both required. Publication quality depends on the article’s coverage, accuracy, and prose.
+
 ## 2. Human Readability First
 
 - **Write for Human Readers:** Articles are written to be read comfortably by humans from start to finish. Prioritize natural, well-paced third-person prose over rigid templates or repetitive phrasing.

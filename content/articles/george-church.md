@@ -26,22 +26,26 @@ references:
     url: "https://wyss.harvard.edu/team/core-faculty/george-church/"
     date: "2016"
     publisher: "Wyss Institute at Harvard University"
+  - title: "From genetic privacy to open consent"
+    url: "https://pubmed.ncbi.nlm.nih.gov/18379574/"
+    publisher: "Nature Reviews Genetics"
+    date: "2008-05"
 ---
 
 **George Church** is an American geneticist at Harvard Medical School and the Wyss Institute at Harvard University. His research includes work on reading genomic [[DNA]] and developing ways to study large collections of genomic information. He helped initiate the Human Genome Project and later founded the Personal Genome Project.
 
 ## Genome sequencing
 
-In 1984 Church helped develop an early approach to direct genomic sequencing. The work belonged to a period in which researchers were trying to read DNA across increasingly large regions and combine the results. Church also participated in early discussions of a coordinated effort to sequence the human genome. Subsequent work on the Human Genome Project brought together many laboratories and institutions.[1][3]
+Church earned his doctorate at Harvard in 1984. Working with Walter Gilbert, he described an approach to reading genomic DNA directly. His later sequencing research emphasized the benefits of processing many pieces of DNA in parallel, one of the changes that made large sequencing projects more practical. Church also participated in early discussions of a coordinated effort to sequence the human genome. The Human Genome Project subsequently brought together many laboratories and institutions.[1][3]
 
-Church’s later career included work on tools for genomics and on [[Genome editing|genome editing]]. His group worked in an area that brought together the ability to read changes in DNA and the ability to study what those changes do. His institutional affiliations have included Harvard Medical School’s Department of Genetics and the Wyss Institute.[1][3]
+At Harvard Medical School and the Wyss Institute, his research extended from sequencing into [[Genome editing|genome editing]] and synthetic biology. Sequencing identifies what is written in a genome, while controlled changes can help researchers investigate the function of a sequence. These lines of research share questions about how to interpret large amounts of genomic information.[1][3]
 
 ## Personal Genome Project
 
-Church launched the Personal Genome Project in 2005. It invited participants to make genomic and related information available for research and public reuse. Its researchers described the project as participatory, with people volunteering information whose scientific value could grow when it was made available alongside information from other participants.[2][3]
+Church launched the Personal Genome Project at Harvard in 2005. Volunteers were asked to share genomic information alongside traits and health information. The connection between those records was part of the scientific value of the project, since it let researchers examine relationships between genetic variation and observed characteristics.[2][3]
 
-The project used an approach described as open consent. Since genomic information can be identifying, the project asked participants to understand the consequences of public sharing before joining. A 2014 account by project researchers discussed this decision and the issues raised by combining genomic data with personal characteristics. The project is a case study in how decisions about data access affect both scientific reuse and participant privacy.[2]
+Jeantine Lunshof, Church, and their colleagues described *open consent* in a 2008 paper. They argued that conventional promises of anonymity were difficult to sustain for data that could identify a particular participant. The Personal Genome Project asked participants to accept the risks of public sharing and tested their understanding as part of enrollment. A 2014 report by researchers involved in the project discussed its practical experience with data collection and with relating the project’s goals to the consequences for participants.[2][4]
 
 ## Recognition
 
-The National Academy of Engineering elected Church in 2012. Harvard’s announcement highlighted his work on sequencing technologies, personal genomics, and synthetic biology. The recognition came after decades of work spanning scientific instruments, large research collaborations, and public questions about the treatment of genomic information.[1]
+Church was elected to the National Academy of Engineering in 2012. The election citation concerned his contributions to human genome sequencing and DNA synthesis. Harvard’s announcement also described the Personal Genome Project as part of the wider research program that followed from his sequencing work.[1]

@@ -40,14 +40,16 @@ references:
 
 ## Dial-up service
 
-Delphi grew out of an electronic encyclopedia project associated with General Videotex Corporation. As it developed in the early 1980s, users gained access to additional services such as bulletin-board-style discussion, real-time chat, and reference information. People connected through a modem, using communications software that displayed text sent by the remote service. Access through other data networks extended its reach beyond callers located near its own facilities.[1][2]
+Delphi grew out of a reference database developed by Wes Kussmaul. The early encyclopedia lived on a VAX computer, and people could consult it by modem with software for home computers such as the Apple II and Tandy Color Computer. It allowed readers to follow links between related entries. The company, General Videotex Corporation, expanded the service in the early 1980s to include email, chat, and discussion areas.[1]
+
+Members could start special-interest groups, and services such as news feeds, shopping, and stock quotes added reasons to sign in. The Apple II group combined discussion with a file library. A reader could follow a thread of related messages or browse posts in order, then retrieve software or other files recommended in the discussion. The arrangement gave owners of a particular kind of computer a place to exchange help.[1][2]
 
 ## Internet access
 
-Commercial services originally gave subscribers an account inside a particular company’s system. Delphi began offering access to the wider Internet in 1992, according to its contemporary advertising. Subscribers could continue to use Delphi’s internal facilities while gaining access to Internet services. This helped bridge two settings with different ways of finding information and joining discussions, including the proprietary service and forums distributed across independent computers.[1][2][3][5]
+A Delphi subscription originally gave users access to the company’s own services. By 1992 subscribers could exchange email with addresses elsewhere on the Internet, and Delphi also provided access to [[Usenet]] newsgroups and to public file archives. The wider connection meant that a forum inside Delphi and a forum hosted across many computers could both be reached from the same account. A Delphi advertisement in 1995 used the early availability of Internet access as a selling point.[1][3][5]
 
 ## News Corporation
 
-News Corporation announced the purchase of Delphi Internet Services in September 1993. Contemporary coverage described it as part of the media company’s effort to develop electronic publishing and interactive services. In 1995, *Wired* reported on an arrangement with MCI to combine Delphi’s experience providing Internet access with the telecommunications company’s network services.[2][3]
+News Corporation announced its acquisition of Delphi in September 1993. Coverage at the time framed the purchase as a way for the owner of newspapers, magazines, and television operations to enter electronic publishing. In 1995, *Wired* covered an arrangement with MCI that paired Delphi’s experience in Internet access with the telecommunications company’s network.[2][3]
 
-News Corporation disposed of Delphi in 1996, following a period when Web browsers and competing services were changing what subscribers expected. Its history illustrates several successive purposes of a commercial online account. Users could consult information stored by one provider, take part in a community formed on that service, and eventually use the same account to reach resources operated elsewhere.[1][3][4][5]
+News Corporation sold Delphi to a group of investors in 1996. Its new owners moved services toward the [[World Wide Web]] and experimented with free access supported by advertising. Some communities made that transition with Delphi. New Apple II forums organized by Syndicomm opened on the service in November 1996, as the users of other dial-up providers sought additional places to meet.[1][4]

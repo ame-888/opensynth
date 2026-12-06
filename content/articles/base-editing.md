@@ -30,20 +30,34 @@ references:
     url: "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns"
     date: "2017"
     publisher: "National Human Genome Research Institute"
+  - title: "Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40373211/"
+    publisher: "The New England Journal of Medicine"
+    date: "2025-06-12"
+  - title: "Base-Edited CAR7 T Cells for Relapsed T-Cell Acute Lymphoblastic Leukemia"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37314354/"
+    publisher: "The New England Journal of Medicine"
+    date: "2023-09-07"
+  - title: "Universal Base-Edited CAR7 T Cells for T-Cell Acute Lymphoblastic Leukemia"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41363805/"
+    publisher: "The New England Journal of Medicine"
+    date: "2025-12-08"
 ---
 
 **Base editing** is a family of [[Genome editing|genome editing]] techniques that can change one [[DNA]] base pair into another at a selected location. It was introduced in 2016 and has been studied as a way to address certain diseases associated with a change in a single DNA letter.
 
 ## Development
 
-Researchers led by Alexis Komor in [[David R. Liu]]’s group reported the first base-editing approach in 2016. Its goal was to change an existing letter in DNA directly without severing both strands of the double helix. That goal gave researchers a way to pursue a defined substitution alongside approaches based on cutting DNA and allowing cells to repair it. The Breakthrough Prize Foundation recognized the development of base editing, together with later work on [[Prime editing|prime editing]], in its 2025 awards.[1][2]
+In 2016 Alexis Komor and colleagues in [[David R. Liu]]’s laboratory reported a method for converting one kind of DNA base pair into another without making a break across both strands of the double helix. Earlier targeted editing methods often relied on cells repairing such a break. The initial base editor addressed one class of substitution, and subsequent work on adenine base editors addressed another. The 2025 Breakthrough Prize in Life Sciences recognized Liu for base editing and [[Prime editing|prime editing]].[1][2]
 
 ## Scope
 
-A single letter change can affect the information encoded by a gene. Its consequences depend on which part of the sequence is affected and what function it has. Base editing addresses selected kinds of substitutions. Determining whether a substitution is possible is a separate question from determining whether changing it will improve the health of a patient. Research in cells and evidence from clinical follow-up answer different parts of that question.[1][2][3]
+A base substitution can alter the protein a gene encodes or change whether the protein is produced. In some research, the aim is to restore the function of a gene altered by a mutation. In other applications, the intended change reduces or removes a function, as in some types of cell therapy. Different base editors are suited to different substitutions. Prime editing, developed later, can also address short insertions and deletions.[1][2][5][6]
 
 ## Medical research
 
-In 2025 the National Institutes of Health reported that a research team had treated an infant with a severe inherited metabolic disorder using a personalized base-editing therapy. The treatment had been developed around the child’s particular genetic variant. That report documented the feasibility of developing a candidate treatment for one individual and described early observations after treatment. Larger studies and longer follow-up are relevant to questions about lasting benefit, risks, and how comparable approaches might apply to other patients.[2][3]
+A 2023 report from Great Ormond Street Hospital and collaborators followed three children treated for relapsed T-cell acute lymphoblastic leukemia. The researchers studied a therapy in which donor immune cells were edited outside the body before treatment. The study focused on feasibility and safety. A later report described 11 patients treated with the investigational therapy. Seven were in ongoing remission at the reported follow-up, which ranged from three to 36 months after transplantation. The remission results describe a treatment course that included a stem-cell transplant.[6][7]
 
-Clinical development also raises questions about oversight, informed consent, and access, especially for treatments developed for very small patient populations. A treatment intended to affect a patient’s own tissues concerns a different setting from an intervention intended to change traits inherited by future generations.[3][4]
+In a separate 2025 case, a team developed a personalized therapy for an infant with carbamoyl-phosphate synthetase 1 deficiency. This inherited disorder impairs the body’s ability to clear ammonia. During the first seven weeks after treatment began, the child tolerated more dietary protein and required a lower dose of medication that helps remove excess nitrogen. This was early evidence in one patient. Longer observation is needed to assess the duration of the benefit.[3][5]
+
+Both reports concern somatic treatment, intended to affect the person receiving it. The National Human Genome Research Institute identifies additional ethical questions when proposed changes could pass to future generations. It also highlights informed consent and equitable access as issues in the development of genome-editing treatments.[3][4][5][6]

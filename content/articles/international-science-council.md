@@ -30,22 +30,26 @@ references:
     url: "https://council.science/about-us/a-brief-history/"
     date: "2026"
     publisher: "International Science Council"
+  - title: "Statement on concerns for scientific freedom around the world"
+    url: "https://council.science/news/statement-on-concerns-for-scientific-freedom-around-the-world/"
+    publisher: "International Science Council"
+    date: "2021-05-18"
 ---
 
 The **International Science Council** (ISC) is an international nongovernmental organization that brings together scientific unions, national academies, research councils, and other scientific bodies. It was established in 2018 by a merger of organizations representing the natural and social sciences.
 
 ## Formation
 
-The International Council for Science and the International Social Science Council agreed to merge after discussions about how to organize their fields’ international work. The founding General Assembly took place in Paris in July 2018. The new organization combined existing member bodies and projects, giving several disciplines a common institution for policy work and scientific cooperation.[1][2][3]
+The International Council for Science and the International Social Science Council agreed to merge in 2017. The first General Assembly of the combined body took place in Paris in July 2018. The merger brought natural and social science organizations into the same international membership and gave programs spanning both fields a common institutional home.[1][2][3]
 
-The history of the natural-science organization extends back to the International Research Council founded in 1919. The social-science body emerged from later efforts to organize international cooperation across disciplines such as sociology and political science. The merger joined two institutional histories that had developed around different research communities.[1][3][4]
+The natural-science organization traced its roots to the International Research Council founded in 1919. One example of its later work was coordinating scientific programs for the International Geophysical Year of 1957–1958. The social-science council held its constitutive assembly in 1952. Its first secretary-general was anthropologist Claude Lévi-Strauss. Both organizations had developed international research programs before the merger, including work on environmental change that crossed disciplinary boundaries.[3][4]
 
 ## Membership
 
-Member organizations include international unions representing disciplines and national bodies representing wider scientific communities. A disciplinary union such as the [[International Astronomical Union]] can coordinate research within a field and also take part in a forum with organizations from other sciences. National academies and research councils bring another perspective through their work in their respective countries.[2][3][4]
+Disciplinary unions, including the [[International Astronomical Union]], represent research communities spanning many countries. National academies and research councils bring together fields within a country or territory. Those two routes to membership make it possible for one program to draw on field-specific expertise and another to involve organizations with wider national research responsibilities. Members participate in the General Assembly, which elects a Governing Board to oversee the council between assemblies.[2][3][4]
 
 ## Activities
 
-The ISC convenes researchers and member bodies around issues that cross national or disciplinary boundaries. Its early work included programs connected to research on sustainability, scientific data, and the responsibilities and freedoms of researchers. It also contributes scientific perspectives to international policy discussions. The way it operates depends on institutions working together, including organizations that already maintain research programs and networks of their own.[2][3]
+The council’s programs have included work on the management and reuse of scientific records through associated bodies such as the Committee on Data. Its sustainability work continued partnerships undertaken by its predecessors, including Future Earth, an international network supporting research on global environmental change. The council also convenes researchers to provide input into multilateral policy discussions.[2][3][4]
 
-The General Assembly brings members together to consider the council’s direction and governance. A governing board provides oversight between assemblies. This arrangement gives member bodies a role in setting organizational priorities as well as in carrying out collaborative projects.[2][3]
+The council’s Principle of Freedom and Responsibility in Science links freedoms such as exchanging information and collaborating across borders with duties of responsible conduct. A committee advises on these issues. One instance of the council’s public advocacy came in 2020, when it supported the Science Council of Japan in a dispute over that body’s freedom to choose members of its General Assembly. In a 2021 statement, it identified restrictions on the movement of researchers and political interference in scientific institutions as threats to scientific freedom.[3][5]

@@ -30,22 +30,30 @@ references:
     url: "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
     date: "2024"
     publisher: "CERN"
+  - title: "Tim Berners-Lee, Inventor of the World Wide Web, Knighted by Her Majesty Queen Elizabeth II"
+    url: "https://www.w3.org/press-releases/2004/timbl-knighted/"
+    publisher: "World Wide Web Consortium"
+    date: "2004-07-16"
 ---
 
 **Tim Berners-Lee** is a British computer scientist who created the [[World Wide Web]] while working at [[CERN]]. He developed the Web’s first browser and server and later founded the World Wide Web Consortium to coordinate standards for the growing medium.
 
+## Early career
+
+Berners-Lee grew up in London and graduated in physics from Queen’s College, Oxford, in 1976. He worked in the computer industry before spending a period as a consultant at CERN in 1980. When he returned to CERN as a fellow in 1984, the laboratory’s work already brought together people using different computer systems.[3][5]
+
 ## Work at CERN
 
-Berners-Lee proposed an information system at CERN in 1989. Researchers used different computers and applications, which made it harder to find and connect documents that belonged to related work. His proposal described an internet-based hypertext system, in which following links would take a reader from one document to another. A proposal he wrote with Robert Cailliau in 1990 developed the idea into a project.[1][3]
+Before the Web, Berners-Lee built an experimental program at CERN called ENQUIRE in 1980. It allowed one piece of information to link to another. In 1989 he proposed a system that could connect documents held on different computers. CERN researchers used a variety of machines and formats, and the proposal addressed a specific problem of finding information in a large institution where people arrived and left regularly. Berners-Lee and Robert Cailliau developed a formal proposal in 1990.[1][3][4]
 
-Berners-Lee implemented an early browser that also served as an editor and set up the first Web server on a NeXT computer. The original project pages explained how the system worked and how people could join it. The design brought together a way of addressing resources, a protocol for requesting them, and a markup language in which authors could put links.[1][3][4]
+Berners-Lee implemented the first Web browser and editor, and ran the first Web server on a NeXT computer. A uniform resource locator (URL) specified where a resource could be found, [[HTTP]] let a browser request it, and HTML gave authors a way to structure documents and place links in them. Nicola Pellow developed a simpler browser that ran on more kinds of computer. The original project pages described the Web itself and helped new users join it.[1][3][4]
 
 ## Open distribution
 
-The Web could use existing internet connections to move information among independently operated computers. In April 1993, CERN made the Web software available without royalties, allowing others to use and develop it. That decision helped browsers and servers appear in organizations outside the laboratory. A link could lead to a document published by an organization with no administrative relationship to the author of the link.[1][2]
+CERN made the core Web software freely available on April 30, 1993. Its original public-domain release removed permission and royalty barriers for people who wanted to use or modify the code. CERN subsequently issued the software under an open license. New servers could operate independently, and their pages could link to documents elsewhere. The internet already connected many of the participating computers, so the Web could spread over existing network infrastructure.[1][2][4]
 
 ## Standards and recognition
 
-Berners-Lee founded the World Wide Web Consortium in 1994 at the Massachusetts Institute of Technology. It provided a forum for preparing common standards as more organizations began developing Web software. The original foundations continued to develop through specifications such as later versions of [[HTTP]], serving new kinds of websites while keeping shared concepts for requests and resources.[1][3]
+Berners-Lee founded the World Wide Web Consortium (W3C) at the Massachusetts Institute of Technology in 1994. Its work brought developers and other institutions together to publish common specifications. As different browsers and sorts of content emerged, this made such details as the interpretation of markup and links a matter for shared standards.[1][3][4]
 
-The Association for Computing Machinery awarded Berners-Lee its 2016 A. M. Turing Award, announced in 2017. The citation recognized his invention of the Web and the architecture and tools that brought it into use.[3]
+Berners-Lee was knighted in 2004 for services to the global development of the internet. The Association for Computing Machinery named Berners-Lee the recipient of the 2016 A. M. Turing Award in April 2017. The citation recognized his invention of the Web as well as the browser, server, and protocols that made a working system possible.[3][5]

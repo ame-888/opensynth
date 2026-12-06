@@ -26,20 +26,30 @@ references:
     url: "https://www.nih.gov/news-events/news-releases/infant-rare-incurable-disease-first-successfully-receive-personalized-gene-therapy-treatment"
     date: "2025-05-15"
     publisher: "National Institutes of Health"
+  - title: "David Liu receives 2024 A.I. Scott Medal"
+    url: "https://www.chemistry.harvard.edu/news/david-liu-receives-2024-ai-scott-medal"
+    publisher: "Harvard University Department of Chemistry and Chemical Biology"
+    date: "2024-10-16"
+  - title: "David R. Liu"
+    url: "https://fi.edu/en/awards/laureates/david-r-liu"
+    publisher: "The Franklin Institute"
+    date: "2026"
 ---
 
 **David R. Liu** is a chemist at Harvard University and the Broad Institute of MIT and Harvard. His research groups and collaborators helped develop [[Base editing|base editing]] and [[Prime editing|prime editing]], approaches for making defined changes in DNA. He received the 2025 Breakthrough Prize in Life Sciences for this work.
 
 ## Education and appointments
 
-Liu studied chemistry at Harvard as an undergraduate and received his doctorate from the University of California, Berkeley, in 1999. He joined Harvard’s chemistry faculty the same year. At the Broad Institute he has served as a core institute member and directed the Merkin Institute for Transformative Technologies in Healthcare. His appointments span chemistry research and the development of technologies with potential medical uses.[1][2]
+Liu graduated from Harvard College in 1994 and earned a doctorate in organic chemistry at the University of California, Berkeley, in 1999. He joined Harvard’s chemistry faculty the same year and became an investigator at the Howard Hughes Medical Institute in 2005. At the Broad Institute, he directs the Merkin Institute for Transformative Technologies in Healthcare.[1][4][5]
+
+His laboratory’s work has included the use of DNA as a way to keep track of compounds in large collections of small molecules. In this setting, the sequence serves as a record that helps researchers identify a compound when a screen finds something of interest. The research connects Liu’s background in organic chemistry with his later interest in applying information encoded in DNA.[1][4]
 
 ## Genome editing
 
-In 2016 a group led by Alexis Komor in Liu’s laboratory reported base editing, which can directly substitute one DNA letter for another at a selected location. Liu’s laboratory later reported prime editing in work led by Andrew Anzalone and collaborators. That research, published in 2019, addressed substitutions as well as short insertions and deletions. The two approaches became separate research areas with different kinds of changes under study.[1][2]
+Alexis Komor and colleagues in Liu’s laboratory reported base editing in 2016. The project focused on defined substitutions in DNA, a category of change that includes some mutations responsible for inherited diseases. Andrew Anzalone and collaborators led the laboratory’s 2019 work on prime editing. The second line of research also addressed short insertions and deletions. Both projects involved collaborations within and beyond Liu’s laboratory.[1][2]
 
-One motivation for this work is that inherited conditions can be associated with relatively small changes in DNA. In 2025 a team supported by the National Institutes of Health reported treatment of an infant with a rare metabolic disease using a personalized base-editing therapy. Liu contributed to the collaboration. Such cases involve work by clinicians and researchers from several institutions and supply evidence about a specific application of a laboratory development.[1][2][3]
+In 2025 Liu and other researchers worked with a clinical team treating an infant with a rare inherited disorder of ammonia metabolism. The team tailored a base-editing therapy to the child’s variant and reported early observations after treatment. That collaboration connected a platform developed through several years of laboratory work with the requirements of a treatment for one person.[1][3][5]
 
 ## Recognition
 
-The Breakthrough Prize Foundation named Liu a 2025 laureate in Life Sciences for the development of base editing and prime editing. Its announcement emphasized the ability to address different classes of changes implicated in disease. The award recognized the development of the approaches, whose medical uses continue to be studied through work distinct from the original discovery reports.[1][2]
+Liu received the 2024 A. I. Scott Medal, an award for research in biological chemistry. The Breakthrough Prize Foundation named him a 2025 Life Sciences laureate for the development of base editing and prime editing. The Franklin Institute named him its 2026 Bower Award laureate in science.[1][2][4][5]

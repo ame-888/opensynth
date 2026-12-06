@@ -26,20 +26,26 @@ references:
     url: "https://www.fci.be/nomenclature/docs/JUG-BSI-en.pdf"
     date: "2025-02-10"
     publisher: "Fédération Cynologique Internationale"
+  - title: "Official Standard of the Dachshund"
+    url: "https://images.akc.org/pdf/breeds/standards/Official_Standard_Dachshund.pdf"
+    publisher: "American Kennel Club"
+    date: "2017-12-29"
 ---
 
 A **breed standard** is a written description of the traits used as an ideal for a recognized breed of domestic animal. For dogs, registries and breed organizations use standards to define the characteristics by which a breed is identified and evaluated, including structure, movement, coat, and temperament.
 
 ## Contents
 
-A standard usually describes the overall impression of the animal before giving details of individual traits. It can include proportions, the shape and position of limbs, movement, coat texture and colors, and expected behavior. In some standards, faults are graded and particular conditions can disqualify a dog from competition. A description can also relate a trait to an activity the breed was historically used for.[1][2]
+A dog breed standard usually begins with a description of the overall appearance before specifying body proportions, movement, coat, and temperament. A standard may connect these features to the work for which a breed was developed. It may also identify faults, state how seriously judges should weigh them, and name characteristics that disqualify a dog in competition. This gives judges a common framework for evaluating individuals whose traits vary in combination and degree.[1][2]
+
+The description serves a different purpose from a pedigree, which records an individual animal’s registered ancestry. A conformation judge uses the ideal described in the standard to evaluate the dog presented at a show. Membership in a registered breed and a judge’s assessment under its standard answer different questions.[1][2]
 
 ## Institutions
 
-Organizations publish standards according to their own procedures. In the American Kennel Club system, a national parent club is responsible for developing its breed’s standard, and the AKC board approves the wording for use in its system. The [[Fédération Cynologique Internationale]] publishes a nomenclature with standards for breeds it recognizes. The record for the [[Dachshund]], for example, supplies links to the standard in several languages and identifies the breed by number.[1][2]
+Under the American Kennel Club (AKC) system, a national parent club develops its breed’s standard and the AKC board approves it. The [[Fédération Cynologique Internationale]] (FCI) lists recognized breeds in a nomenclature and publishes their standards in several languages. A breed whose name is shared across systems can still have different classifications in the organizations’ rules.[1][2][4]
+
+The [[Dachshund]] illustrates the difference. The FCI recognizes standard, miniature, and rabbit sizes, determined by chest circumference, and lists three coat varieties. The AKC standard describes two sizes and uses a division for miniatures of 11 pounds or less at 12 months of age or older. Both describe smooth, longhaired, and wirehaired coats. What qualifies for a size division therefore depends on the system in which the dog is shown.[2][4]
 
 ## Judging and welfare
 
-In conformation events, judges assess an animal against the standard applicable to the show. Criteria about proportions and structure are read alongside the description of overall balance and movement. A dog’s registration and its assessment in a show serve different functions, since the first records its status in a registry and the second evaluates an individual at a particular event.[1][2]
-
-The way a written description is interpreted can affect the traits rewarded in competition. The FCI’s breed-specific instructions ask judges to notice physical exaggerations that may compromise health or ordinary function. Those instructions accompany the standard and can address features such as breathing or movement in breeds where they are of particular concern.[3]
+The FCI publishes breed-specific instructions about exaggerations to be read with the standards. These ask judges to note when a feature interferes with such functions as movement or breathing. A feature included in the written description can become undesirable at an extreme. Instructions that describe the consequences of exaggeration help explain how judges are expected to weigh a particular trait alongside the dog’s overall soundness.[1][3]

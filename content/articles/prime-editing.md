@@ -30,20 +30,26 @@ references:
     url: "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns"
     date: "2017"
     publisher: "National Human Genome Research Institute"
+  - title: "Prime Editing for p47phox-Deficient Chronic Granulomatous Disease"
+    url: "https://pubmed.ncbi.nlm.nih.gov/41358590/"
+    publisher: "The New England Journal of Medicine"
+    date: "2026-03-26"
 ---
 
 **Prime editing** is a form of [[Genome editing|genome editing]] reported in 2019. It can make selected changes in [[DNA]], including substitutions of letters and small insertions and deletions. It has been studied for research and as a possible basis for treating some inherited diseases.
 
 ## Origins
 
-Andrew Anzalone, [[David R. Liu]], and colleagues reported the approach while investigating ways to write defined changes into DNA. The research followed the development of [[Base editing|base editing]], which addressed selected substitutions. The first prime-editing report demonstrated a wider range of possible changes in cultured human cells. Its name refers to a distinct editing approach and does not identify a single treatment or product.[1][2]
+Andrew Anzalone, [[David R. Liu]], and colleagues reported prime editing in 2019. The study followed work on [[Base editing|base editing]], which could directly make certain substitutions. The new approach was conceived as a way to specify a broader range of changes and demonstrated substitutions, insertions, and deletions in cultured human cells. The work on both approaches was recognized in the 2025 Breakthrough Prize in Life Sciences.[1][2]
 
 ## Scope of edits
 
-A substitution replaces one letter with another. Insertions and deletions add or remove letters. Each can matter for an inherited condition depending on how the change affects the activity of a gene. The breadth of possible changes in a laboratory study describes categories the method can address. A proposed clinical use still depends on evidence about the particular disease, the relevant cells, and the intended effect of the change.[1][2][4]
+A substitution replaces a letter in DNA, an insertion adds letters, and a deletion removes them. Diseases can arise from any of these changes. For example, a deletion can leave a cell unable to make a functional version of a protein, making restoration of the missing information a research objective. Prime editing’s range of demonstrated changes helps explain why it has been studied for some disorders that are outside the scope of earlier base editors. Whether a particular change will restore function remains a question for studies of the condition and the affected cells.[1][2][5]
 
 ## Clinical study
 
-In May 2025 Prime Medicine reported early findings from the first participant treated in its trial of a prime-editing therapy for a form of chronic granulomatous disease, an inherited immune disorder. The early report concerned an investigational treatment and an observed change in a measure of immune-cell function. It provided a clinical example of the technology while leaving questions about long-term outcomes and its usefulness for other conditions open.[3]
+Prime Medicine reported initial results for the first participant in a trial in May 2025. The study concerned an inherited form of chronic granulomatous disease. In this condition, certain white blood cells have difficulty killing microbes, increasing susceptibility to infections. A peer-reviewed report later described the first two participants and measured the return of a type of chemical activity their immune cells use against microbes.[3][5]
 
-Review of such a treatment includes the health of participants after treatment and the relationship between laboratory measurements and their clinical course. Ethical discussions also consider access to specialized therapies and how evidence is communicated to patients. Uses intended to benefit a treated person raise different governance questions from interventions whose effects could pass to future generations.[3][4]
+The researchers observed this activity within a month and found it persisted through the last reported follow-up, at six months in one participant and four months in the other. The finding concerned a laboratory measure of immune-cell function. Longer and larger studies are needed to establish how it relates to clinical outcomes such as infection frequency and to identify risks that a report on two people cannot estimate.[5]
+
+This treatment research concerns changes intended to benefit the person receiving them. Ethical guidance on genome editing also considers consent, access, and the additional issues posed by interventions whose effects could be inherited.[4][5]

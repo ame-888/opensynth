@@ -30,20 +30,26 @@ references:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6627552/"
     date: "2019-06-14"
     publisher: "Genes"
+  - title: "An open science study of ageing in companion dogs"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35110758/"
+    publisher: "Nature"
+    date: "2022-02-02"
 ---
 
 **Cynology** is the study of dogs and the organized knowledge surrounding them. The term is used particularly in kennel organizations for work involving breeds, breeding, registration, and evaluation. It can also encompass questions at the intersection of those activities and veterinary or behavioral research.
 
 ## Institutions
 
-The [[Fédération Cynologique Internationale]] took its name from this use of *cynologie*. Founded in 1911 and re-established in 1921 after the First World War, it was formed to promote the study and organization of pedigree dogs across national boundaries. Its statutes describe functions including cooperation among member organizations, recognition of breeds, and support for canine welfare. These activities bring together clubs that maintain their own records and organize events in different places.[1][2]
+The [[Fédération Cynologique Internationale]] (FCI) takes its name from the French word *cynologie*. Dog organizations from five European countries founded it in 1911. It was re-established in 1921 after the First World War. Its statutes set out responsibilities for recognizing breeds, cooperating with national organizations, and promoting canine health and welfare. Cooperation allows national bodies with their own registration and event systems to use common terminology and recognize one another’s work.[1][2]
 
 ## Description and evaluation
 
-A [[Breed standard|breed standard]] records features a registry uses to describe a recognized breed. It gives breeders and judges a vocabulary for characteristics such as body proportions, movement, and coat. Registration or [[Pedigree|pedigree]] records document another part of the same institutional system, concerning a dog’s recorded ancestry and identity. A standard and a pedigree thus supply different information about an individual dog.[2][3]
+A [[Breed standard|breed standard]] gives breeders and judges a vocabulary for describing proportions, coat, movement, and behavior. Standards often connect features to the historical purpose of the breed. A conformation judge applies that written description to the dog present at an event. A [[Pedigree|pedigree]] records an individual dog and its ancestry, making it useful for different questions about the origin and distribution of traits.[2][3]
+
+Organizations concerned with working dogs can also evaluate animals in trials. A trial records performance at a task under the event’s rules. It complements the information provided by registration and conformation judging, which concern ancestry and correspondence to a written description.[1][2][3]
 
 ## Health and research
 
-Veterinary research can examine what a familiar breed characteristic means for health. For example, studies of inherited variations associated with shorter limbs in dogs distinguish those variations from the occurrence of symptomatic intervertebral disc disease. A show description, a genetic result, and a clinical assessment each measure a different feature of the same animal or group.[2][3][4]
+Canine research can investigate whether traits familiar from breed descriptions have consequences for health. For example, work on shortened limbs has found that inherited variations with similar visible effects can have different associations with intervertebral disc disease. Research on a genetic association and judging against a standard use different kinds of evidence, even when both begin with the same visible trait.[2][3][4]
 
-This range of questions explains why the word is used both for organized dog-fancy activities and in broader discussions of canine science. A kennel organization can define how a breed is recognized, while veterinary researchers can investigate traits that cut across the organization’s breed categories.[2][4]
+Other studies follow dogs in their homes over a period of years. The Dog Aging Project, described in *Nature* in 2022, was designed to follow tens of thousands of companion dogs. Its use of owner reports and other long-term observations makes it possible to compare aspects of aging across dogs with different ancestry and living conditions. This work extends questions about dogs beyond those that the records of a single breed organization can answer.[5]

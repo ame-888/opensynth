@@ -26,20 +26,26 @@ references:
     url: "https://vgl.ucdavis.edu/test/cddy-cdpa"
     date: "2024"
     publisher: "University of California, Davis Veterinary Genetics Laboratory"
+  - title: "An expressed fgf4 retrogene is associated with breed-defining chondrodysplasia in domestic dogs"
+    url: "https://pubmed.ncbi.nlm.nih.gov/19608863/"
+    publisher: "Science"
+    date: "2009-08-21"
 ---
 
 **Chondrodystrophy** is a term used in canine genetics for a pattern of altered skeletal development that can include shortened limbs and early degeneration of intervertebral discs. It is particularly relevant to breeds such as the [[Dachshund]], in which breeding history and inherited variation in skeletal development intersect with the risk of spinal disease.
 
 ## Skeletal development
 
-Intervertebral discs lie between the vertebrae and help accommodate movement and loading. In dogs with chondrodystrophy, degenerative changes can occur in these discs at a young age. A disc can then herniate, potentially causing pain or pressure on the spinal cord. The word describes inherited characteristics and predisposition in this context. A diagnosis of clinical disc disease depends on the animal’s condition.[1][2][3]
+Intervertebral discs sit between the vertebrae and help the spine move under load. In dogs with chondrodystrophy, changes in the discs can begin early in life. A degenerated disc can rupture and press on the spinal cord, causing pain or neurological signs. Early disc degeneration is part of the inherited predisposition, while a herniation is an event that can produce clinical disease.[1][2][3]
 
 ## Genetic findings
 
-A study published in 2017 identified an additional copy of the *FGF4* gene on canine chromosome 12 associated with chondrodystrophy and increased risk of intervertebral disc disease. The copy is a retrogene, a copy derived from an RNA intermediate in the history of the genome. It is distinct from another *FGF4* retrogene on chromosome 18 associated with short limbs in several breeds.[1][3]
+In 2009, researchers linked the short limbs seen in a number of dog breeds to an extra copy of the gene *FGF4* on canine chromosome 18. This extra copy is a retrogene, a copy that arose through an RNA intermediate. A 2017 study identified a separate *FGF4* retrogene on chromosome 12. That study connected the chromosome 12 copy to both shortened limbs and a higher risk of intervertebral disc disease, including through observations of skeletal differences in Nova Scotia Duck Tolling Retrievers.[1][3][4]
 
-Later research evaluated the effects of the two retrogenes in dogs with disc disease. Limb proportions and disc disease are related outcomes of skeletal development, and the strength of the association differs by variant and by trait. As a result, visible leg length has limited value for identifying which variant an individual dog carries or whether it will develop a symptomatic disc problem.[1][2][3]
+Veterinary genetics sources distinguish chondrodystrophy, abbreviated CDDY, from chromosome 18-associated chondrodysplasia, abbreviated CDPA. Both can affect leg length. The chromosome 12 retrogene has the stronger association with early disc disease in the research underlying these terms, so similar limb proportions can coexist with different levels of inherited risk.[1][2][3]
 
 ## Veterinary relevance
 
-A genetic result describes a risk factor, while examination of symptoms and the affected discs addresses an individual animal’s health. Veterinary research also examines the frequency of the variant in breeds and the range of other characteristics present in those populations. These are related questions at different levels, from the interpretation of a single case to the distribution of inherited traits within a breed.[2][3]
+A 2019 study examined records from 612 dogs that had undergone surgery to relieve spinal cord compression. Dogs with one or two copies of the chromosome 12 retrogene tended to be younger at their first surgery than dogs without it. The researchers also found differences by breed. The age at surgery describes the dogs that came to treatment in this series and cannot by itself give the probability that a dog with the retrogene will ever develop symptoms.[2]
+
+A genetic result provides information about inherited risk. Clinical disc disease involves the individual dog’s signs and findings on examination. Researchers studying a breed or population can use the two kinds of information together to ask why dogs with shared ancestry or similar body shape may have different outcomes.[2][3]

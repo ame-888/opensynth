@@ -26,20 +26,26 @@ references:
     url: "https://www.vice.com/pt/article/pior-game-brasileiro-mineirinho-ultra-adventures-speedrun/"
     date: "2018-06-27"
     publisher: "VICE Brasil"
+  - title: "The effect of playing advergames that promote energy-dense snacks or fruit on actual food intake among children"
+    url: "https://pubmed.ncbi.nlm.nih.gov/23269821/"
+    publisher: "The American Journal of Clinical Nutrition"
+    date: "2013-02"
 ---
 
 An **advergame** is a video game designed to promote a brand, product, or organization. It is a form of branded entertainment in which the promotional material can be part of the rules, setting, or characters encountered during play.
 
 ## Design
 
-The brand can appear in a game’s setting or supply its central character. It can also determine what actions are available, what objects the player collects, or what happens when an objective is completed. The game’s advertising role therefore depends on how the branded elements relate to the activity. A game may present the product itself or use recognizable imagery to keep the sponsor associated with the play experience.[1][2]
+In an advergame, the sponsor’s identity can have a role in the game itself. A mascot becomes a playable character, for example, or a product becomes an object that the player needs to recognize or collect. Researchers generally distinguish this format from in-game advertising, in which a separate sponsor places a message or object within a game designed for another purpose. Evaluating an advergame can therefore involve examining what the player does as well as what branding appears on screen.[1][2]
 
-Researchers distinguish the format from advertising placed inside a game developed for other purposes. A conventional game can display sponsored objects or placements, while an advergame is designed around a promotional purpose from the start. The use of a brand mascot can also be combined with genres familiar from noncommercial or commercially sold games. The Brazilian platform game *[[Mineirinho Ultra Adventures]]*, distributed as *Miner Ultra Adventures*, features a restaurant mascot as its protagonist.[1][3]
+The Brazilian platform game *[[Mineirinho Ultra Adventures]]*, released internationally as *Miner Ultra Adventures*, features the mascot of a restaurant in Minas Gerais. VICE Brasil reported that the project began as a way to promote the restaurant and eventually reached Steam. The use of a restaurant character in a platform game illustrates how a sponsor can supply the protagonist even when most of the play consists of familiar genre activities.[3]
 
 ## Research
 
-A review of research published from 2005 to 2021 found that two prominent subjects were the promotion of foods to children and the relationship between playing an advergame and intention to buy a product. Researchers have also examined recognition of the brand and attitudes toward it. These questions concern different outcomes. A player can remember a brand while holding the same attitude toward it or making the same purchasing choices.[1]
+A 2023 review examined 122 studies published between 2005 and 2021. Two recurring subjects were food marketing to children and the relationship between play and purchase intentions. The studies used outcomes such as brand recall, stated preference, and actual consumption. Those measures answer different questions about memory, preference, and behavior.[1]
+
+In a 2013 experiment, researchers assigned children to play a memory game featuring fruit, energy-dense snacks, or toys, or to a group that played no game. The children who played a food-themed version consumed more calories immediately afterward, particularly from energy-dense snacks, while the fruit-themed version produced no measurable increase in fruit consumption. The experiment measured what children ate directly after play. It leaves open whether similar exposure changes their eating over time.[4]
 
 ## Disclosure
 
-Recognition of a promotional purpose can depend on how explicitly the sponsor is identified. In 2023 the United States Federal Trade Commission published a staff perspective on advertising embedded in children’s digital media, including games. It discussed the difficulty children can have identifying promotion presented as entertainment and addressed the design and placement of disclosures. The issue applies to the way a game is introduced as well as to branding a player encounters after it begins.[2]
+In a September 2023 staff perspective, the United States Federal Trade Commission addressed advertising embedded in children’s digital media. It warned that a child may recognize a character or product and still miss the commercial purpose of the encounter. FTC staff recommended clear disclosures and design choices that help children identify advertising, and advised against blending advertising and entertainment in ways children cannot readily distinguish. The report set out staff recommendations across digital media, including games.[2]

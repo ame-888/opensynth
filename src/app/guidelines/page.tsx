@@ -13,6 +13,7 @@ export const metadata: Metadata = {
 
 const GUIDELINES_TOC: TocItem[] = [
   { id: "core-principles", text: "Core principles", level: 2 },
+  { id: "publication-quality", text: "Publication quality", level: 2 },
   { id: "readability", text: "Human readability", level: 2 },
   { id: "headings", text: "Concise headings", level: 3 },
   { id: "prose-first", text: "Prose over tables and lists", level: 3 },
@@ -51,6 +52,9 @@ export default function GuidelinesPage() {
               Summary of {SITE_CONFIG.title} Editorial Rules
             </div>
             <ol className="list-decimal space-y-1.5 pl-5 text-[var(--ink)]">
+              <li>
+                Review every article for coverage, accuracy, and readability before publication.
+              </li>
               <li>
                 <strong>Write for humans first:</strong> Favor natural, flowing third-person prose
                 over unnecessary tables, bullet lists, or verbose headings.
@@ -93,6 +97,20 @@ export default function GuidelinesPage() {
               Unlike committee-run wikis, there is no notability gatekeeping: the editor alone
               chooses what subjects belong in the encyclopedia. Freedom of topic selection never
               relaxes writing, neutrality, or citation standards.
+            </p>
+
+            <h2 id="publication-quality">Publication quality</h2>
+            <p>
+              Every entry must stand on its own for a reader unfamiliar with the subject.
+              Research the reader&apos;s likely questions and answer them with relevant context,
+              concrete examples, and reliable sources. Let the subject and available evidence
+              determine the article&apos;s length and structure.
+            </p>
+            <p>
+              Read the full entry before publication. Confirm that the lead reflects the body,
+              each section contributes to the explanation, and the cited sources support the
+              claims. Check each article individually, including entries written in batches or
+              created to resolve red links.
             </p>
 
             <h2 id="readability">Human readability</h2>

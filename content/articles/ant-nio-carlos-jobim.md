@@ -34,20 +34,32 @@ references:
     url: "https://www.kpbs.org/news/2019/07/06/joao-gilberto-master-of-bossa-nova-dies-at-88"
     date: "2019-07-06"
     publisher: "NPR via KPBS"
+  - title: "Wave"
+    url: "https://www.jobim.org/jobim/handle/2010/4994"
+    publisher: "Instituto Antônio Carlos Jobim"
+    date: "1967"
+  - title: "Sinatra/Jobim: The Complete Reprise Recordings"
+    url: "https://concord.com/concord-albums/francis-albert-sinatra-antonio-carlos-jobim-sinatrajobim-the-complete-reprise-recordings/"
+    publisher: "Concord"
+    date: "1967 recordings"
 ---
 
 **Antônio Carlos Jobim** (1927–1994), also known as **Tom Jobim**, was a Brazilian composer, pianist, and arranger. He helped shape [[Bossa nova]] through songs such as *Chega de Saudade*, *Desafinado*, and *Garota de Ipanema*. Records made with Brazilian and American performers brought his compositions to audiences in popular music and jazz.
 
 ## Songs and collaborators
 
-Jobim worked in the musical life of Rio de Janeiro as a pianist, arranger, and songwriter. His work with poet and lyricist Vinicius de Moraes included *Chega de Saudade* and *Garota de Ipanema*. [[João Gilberto]] recorded *Chega de Saudade* in 1958, bringing his quiet singing and syncopated guitar to a composition that became identified with the new style. Jobim’s partnerships joined a written song to the particular choices of a singer or instrumentalist.[1][2][5]
+Jobim worked in Rio de Janeiro as a pianist, arranger, and songwriter. One of his most consequential partnerships was with the poet and lyricist Vinicius de Moraes. The two worked on music for the stage production *Orfeu da Conceição* before writing songs such as *Chega de Saudade* and *Garota de Ipanema*. [[João Gilberto]] recorded *Chega de Saudade* in 1958, using a soft vocal delivery and a rhythmically independent guitar accompaniment that became closely associated with the song.[1][2][3][5]
 
-Jobim’s writing drew on Brazilian popular music and encompassed more than one way of handling [[Samba|samba]] rhythm. On music associated with bossa nova, a regular rhythmic foundation could support a vocal line whose accents fall in different places. Songs such as *Corcovado*, known in English as *Quiet Nights of Quiet Stars*, and *Samba de Uma Nota Só*, or *One Note Samba*, circulated in other arrangements and languages as the repertoire became established.[1][2][3]
+Jobim’s compositions gave performers room to vary the placement of the melody over the pulse of [[Samba|samba]]. In *Samba de Uma Nota Só* (*One Note Samba*), a short line on a repeated pitch sits above changing chords, so much of the movement comes from the harmony. *Corcovado* also circulated in English as *Quiet Nights of Quiet Stars*. These songs could be played with a singer and guitar, recast as instrumentals, or arranged for larger ensembles.[2][3]
 
 ## International recordings
 
-Jobim took part in the November 1962 Carnegie Hall concert that introduced Brazilian bossa nova performers to a New York concert audience. He contributed piano to *Getz/Gilberto*, recorded with saxophonist Stan Getz and João Gilberto. The album’s recording of *The Girl from Ipanema* included vocals in Portuguese and English, with Astrud Gilberto singing the English part. A later album with Frank Sinatra gave another set of Jobim songs an American popular-music audience.[2][3][4][5]
+In November 1962 Jobim joined the Brazilian performers at a Carnegie Hall bossa nova concert. The following year he played piano on the sessions for *Getz/Gilberto*, which paired João Gilberto with the American tenor saxophonist Stan Getz. On *The Girl from Ipanema*, João sang the Portuguese lyric and Astrud Gilberto sang the English lyric. The album was released in 1964 and its success brought other Jobim compositions, including *Corcovado* and *Desafinado*, to a wider jazz and popular-music audience.[2][3][4][5]
+
+The 1967 album *Francis Albert Sinatra & Antônio Carlos Jobim* placed English versions of songs including *Dindi*, *The Girl from Ipanema*, and *How Insensitive* alongside American standards. Sinatra sang softly, and Jobim contributed voice and guitar. The collaboration gave both sets of songs a bossa nova setting.[1][3][7]
 
 ## Later work
 
-Jobim continued composing and recording after bossa nova’s international boom. *Wave* and *Águas de Março* became prominent entries in his later repertory. English-language versions and jazz recordings helped make the songs widely recognizable, while Jobim remained active as a composer and performer in Brazil. He died in New York in December 1994.[1][2][3]
+Jobim’s instrumental album *Wave*, released in 1967, included the title composition and *Triste*. These pieces became part of the repertory associated with him alongside songs from the first bossa nova recordings. His later Brazilian work included *Águas de Março*, whose lyric builds a scene through a succession of short images. The song also became widely associated with his duet with Elis Regina on *Elis & Tom*.[1][3][6]
+
+Jobim continued working in Brazil and the United States. His writing for different kinds of performers, including singers interpreting Portuguese and English lyrics and jazz musicians playing the tunes as instrumentals, helped his compositions circulate long after the early bossa nova albums. He died in New York in December 1994.[1][3]
