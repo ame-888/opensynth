@@ -26,3 +26,7 @@ Whenever creating, drafting, or editing any article under `content/articles/` (e
 - **Wikilinks:** `[[Article Title]]` on first meaningful mention only (`MOS:OVERLINK`), check for duplicate slugs/titles first (`npm run next-topics -- <N>`), and cap new red links at **3 per article**.
 - **Classification & metadata:** Bold canonical title in the opening definition, body-verified infobox facts, valid taxonomy (1 domain + 1 subcategory from `src/config/taxonomy.ts`, 3–6 tags), plus 1 Quality grade (`Opus`, `Monograph`, `Chronicle`, `Primer`, `Sketch`) and 1 Notability tier (`Cornerstone`, `Landmark`, `Touchstone`, `Cult Classic`, `Deep Cut`, `Curio`) from `src/config/classification.ts`.
 - **Mandatory validation gate:** Run `npm run check:content` and `npm run check:citations` and confirm **zero errors** before committing.
+
+## Delivery workflow
+
+After validating a completed repository change, commit the task-scoped files and push the commit to the intended branch before reporting completion. Use main when the user has not specified a different branch. Report any blocker to committing or pushing.
