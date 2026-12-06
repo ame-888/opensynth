@@ -27,7 +27,7 @@ references:
     publisher: "OpenStax"
 ---
 
-**Sagittarius A*** is a compact radio source at the center of the [[Milky Way]], associated with the galaxy's central supermassive black hole. Its name is pronounced Sagittarius A-star.
+**Sagittarius A\*** is a compact radio source at the center of the [[Milky Way]], associated with the galaxy's central supermassive black hole. Its name is pronounced Sagittarius A-star.
 
 ## Observations
 
