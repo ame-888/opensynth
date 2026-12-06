@@ -13,6 +13,18 @@ tags:
   - "Game Translation"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Japanese independent artist and game creator"
+  image: "/images/articles/mogeko-castle-cover.png"
+  imageAlt: "Yonaka Kurai surrounded by yellow Mogeko characters in the game’s artwork"
+  caption: "Promotional artwork for Mogeko Castle, a game by Deep-Sea Prisoner."
+  imageCredit: "Deep-Sea Prisoner · official game artwork"
+  imageSource: "https://funamusea.itch.io/mogeko-castle"
+  Also known as: "Funamusea"
+  Selected games: "Mogeko Castle; The Gray Garden; Wadanohara and the Great Blue Sea"
+  Game engines: "RPG Maker 2000; RPG Maker VX Ace"
+  English translations: "vgperson"
+  Print work: "Wadanohara and the Great Blue Sea (Kadokawa manga)"
 references:
   - title: "Mogeko Castle"
     url: "https://funamusea.itch.io/mogeko-castle"

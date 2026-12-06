@@ -11,13 +11,22 @@ export interface InfoboxRow {
   values: string[];
 }
 
+export interface ArticleReviewScore {
+  outlet: string;
+  score: string;
+  reference: number;
+}
+
 export interface ArticleInfobox {
   title?: string;
   subtitle?: string;
   image?: string;
   imageAlt?: string;
   caption?: string;
+  imageCredit?: string;
+  imageSource?: string;
   rows: InfoboxRow[];
+  reviewScores: ArticleReviewScore[];
 }
 
 export interface TocItem {

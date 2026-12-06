@@ -13,6 +13,17 @@ tags:
   - "DNA"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Genome editing"
+  image: "/images/articles/base-editing-substitution.webp"
+  imageAlt: "Diagram showing a G–C base pair replaced by an A–T base pair"
+  caption: "A base substitution changes the identity of one DNA base pair."
+  imageCredit: "OpenSynth diagram · based on the Broad Institute’s coverage"
+  imageSource: "https://www.broadinstitute.org/news/david-liu-receives-breakthrough-prize-life-sciences"
+  First described: "2016"
+  Early researchers: "Alexis Komor and colleagues in David R. Liu’s group"
+  Change studied: "Substitution of a DNA base pair"
+  Clinical research: "Relapsed T-cell leukemia; CPS1 deficiency"
 references:
   - title: "David Liu receives Breakthrough Prize in Life Sciences"
     url: "https://www.broadinstitute.org/news/david-liu-receives-breakthrough-prize-life-sciences"

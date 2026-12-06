@@ -13,6 +13,17 @@ tags:
   - "Tournaments"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "International chess governing body"
+  image: "/images/articles/chess.webp"
+  imageAlt: "Black-and-white photograph of the five participants in the 1948 World Chess Championship"
+  caption: "Max Euwe, Vasily Smyslov, Paul Keres, Mikhail Botvinnik, and Samuel Reshevsky in The Hague in 1948."
+  imageCredit: "J.D. Noske / Anefo / Nationaal Archief · CC0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:ChessWC1948-4.jpg"
+  Full name: "Fédération Internationale des Échecs"
+  Founded: "July 20, 1924, Paris"
+  Responsibilities: "Laws of Chess; ratings; international titles"
+  Competitions: "Chess Olympiad; World Chess Championship"
 references:
   - title: "FIDE: birthplace and “parents”"
     url: "https://www.fide.com/fide-birthplace-and-parents/"

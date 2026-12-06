@@ -13,6 +13,17 @@ tags:
   - "Harvard University"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "American geneticist"
+  image: "/images/articles/church.webp"
+  imageAlt: "Head-and-shoulders portrait of George Church, with gray hair and beard"
+  caption: "George Church in a portrait for the Personal Genome Project."
+  imageCredit: "Personal Genome Project · CC0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:George_Church_for_the_PGP.jpg"
+  Education: "Harvard University (PhD, 1984)"
+  Institutions: "Harvard Medical School; Wyss Institute"
+  Research: "Genome sequencing; genomics"
+  Founded: "Personal Genome Project (2005)"
 references:
   - title: "Wyss Institute’s George Church Elected Member of National Academy of Engineering"
     url: "https://wyss.harvard.edu/news/wyss-institutes-george-church-elected-member-of-national-academy-of-engineering/"

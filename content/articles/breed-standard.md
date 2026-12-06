@@ -13,6 +13,17 @@ tags:
   - "Animal Welfare"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Breed description"
+  image: "/images/articles/breed-standard.webp"
+  imageAlt: "A smooth-coated black-and-tan Dachshund posed in profile"
+  caption: "A Dachshund posed to show the body proportions and stance addressed by breed standards."
+  imageCredit: "Томасина · CC BY-SA 3.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Dachshund_standard.JPG"
+  Typical contents: "Structure, movement, coat, temperament"
+  Use in dog shows: "Conformation judging"
+  Publishers include: "American Kennel Club; Fédération Cynologique Internationale"
+  Example in this article: "Dachshund standards"
 references:
   - title: "Guidelines for Writing Breed Standards"
     url: "https://www.akc.org/wp-content/uploads/2024/07/Guidelines-for-Writing-Breed-Standards-7.8.2024.pdf"

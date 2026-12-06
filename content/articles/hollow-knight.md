@@ -34,6 +34,16 @@ infobox:
   Genre: "[[Metroidvania]], [[Action-adventure game|Action-adventure]]"
   Mode: "Single-player"
   Followed by: "[[Hollow Knight: Silksong]] (2025)"
+  reviewScores:
+    - outlet: "Metacritic (Windows)"
+      score: "87/100"
+      reference: 6
+    - outlet: "Metacritic (Nintendo Switch)"
+      score: "90/100"
+      reference: 6
+    - outlet: "Nintendo Life (Switch)"
+      score: "9/10"
+      reference: 3
 references:
   - title: "The Making Of Hollow Knight"
     url: "https://gameinformer.com/2018/10/15/the-making-of-hollow-knight"
@@ -43,10 +53,10 @@ references:
     url: "https://www.hollowknight.com/"
     date: "2017-02-24"
     publisher: "Team Cherry"
-  - title: "Hollow Knight Review"
-    url: "https://www.ign.com/articles/2018/06/22/hollow-knight-review"
-    date: "2018-06-22"
-    publisher: "IGN"
+  - title: "Hollow Knight Review (Switch eShop)"
+    url: "https://www.nintendolife.com/reviews/switch-eshop/hollow-knight"
+    date: "2018-06-19 (original review)"
+    publisher: "Nintendo Life"
   - title: "Hollow Knight: Silksong Revealed! (2.8 million copies sold milestone)"
     url: "https://www.teamcherry.com.au/blog/hollow-knight-silksong-revealed"
     date: "2019-02-14"
@@ -63,10 +73,10 @@ references:
     url: "https://www.teamcherry.com.au/blog/hollow-knight-voidheart-edition-releasing-on-playstation-4-and-xbox-one-september-25th"
     date: "2018-09-11"
     publisher: "Team Cherry Blog"
-  - title: "Hollow Knight Reaches 15 Million Copies Sold"
-    url: "https://www.ign.com/articles/hollow-knight-reaches-15-million-copies-sold"
+  - title: "Hollow Knight Has Now Sold Almost 15 Million Copies"
+    url: "https://www.nintendolife.com/news/2025/08/hollow-knight-has-now-sold-almost-15-million-copies"
     date: "2025-08-21"
-    publisher: "IGN"
+    publisher: "Nintendo Life"
   - title: "Hollow Knight: Silksong to release on September 4, 2025"
     url: "https://www.gamesindustry.biz/hollow-knight-silksong-to-release-on-september-4-2025"
     date: "2025-08-22"
@@ -75,7 +85,7 @@ references:
 
 ***Hollow Knight*** is a 2017 side-scrolling [[Metroidvania]] [[Action-adventure game|action-adventure]] video game developed and published by the independent Adelaide-based studio [[Team Cherry]]. The player controls the Knight, an insect-like traveler exploring Hallownest, an underground kingdom afflicted by a supernatural plague.
 
-Funded in part through a 2014 [[Kickstarter]] campaign and built using the [[Unity (game engine)|Unity]] engine, the game launched on Windows in February 2017 before expanding to macOS, Linux, [[Nintendo Switch]], PlayStation 4, and Xbox One alongside four free content updates. It received broad critical acclaim for its non-linear level design, hand-drawn 2D artwork, combat pacing, and score by [[Christopher Larkin]]. Having sold over 15 million copies by August 2025, it was followed by a standalone sequel, *[[Hollow Knight: Silksong]]*, on September 4, 2025.
+Funded in part through a 2014 [[Kickstarter]] campaign and built using the [[Unity (game engine)|Unity]] engine, the game launched on Windows in February 2017 before expanding to macOS, Linux, [[Nintendo Switch]], PlayStation 4, and Xbox One alongside four free content updates. It received broad critical acclaim for its non-linear level design, hand-drawn 2D artwork, combat pacing, and score by [[Christopher Larkin]]. Having sold about 15 million copies by August 2025, it was followed by a standalone sequel, *[[Hollow Knight: Silksong]]*, on September 4, 2025.
 
 ## Gameplay
 
@@ -109,8 +119,8 @@ Australian composer Christopher Larkin wrote and produced the game's score, pair
 
 ## Reception
 
-*Hollow Knight* drew positive critical consensus across PC and console releases, holding [[Metacritic]] aggregate scores of 87 on Windows and 90 on Nintendo Switch.[6] In a 9.4/10 review, IGN commended its world layout, combat responsiveness, and campaign length—often spanning 30 to 50 hours—relative to its budget launch price.[3]
+*Hollow Knight* drew positive critical consensus across PC and console releases, holding [[Metacritic]] aggregate scores of 87 on Windows and 90 on Nintendo Switch.[6] Nintendo Life gave the Switch release 9 out of 10, praising the feel of combat, the densely detailed world, and how well the game played in both handheld and docked modes.[3]
 
-By February 2019, Team Cherry reported that *Hollow Knight* had exceeded 2.8 million copies sold across platforms.[4] Sales continued to accelerate over the following six years; in August 2025, Team Cherry disclosed that lifetime sales had reached 15 million copies.[8]
+By February 2019, Team Cherry reported that *Hollow Knight* had exceeded 2.8 million copies sold across platforms.[4] In August 2025, the studio’s co-founders told Bloomberg that lifetime sales had reached about 15 million copies.[8]
 
 Originally announced in February 2019 after outgrowing its initial scope as downloadable content starring the character Hornet, the standalone sequel *Hollow Knight: Silksong* launched on September 4, 2025, across PC and consoles.[4][8][9]

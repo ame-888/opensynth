@@ -13,6 +13,17 @@ tags:
   - "Cell Therapy"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Genome editing"
+  image: "/images/articles/talen-infant-study.webp"
+  imageAlt: "Timeline showing cell therapy, molecular remission within 28 days, then stem-cell transplantation"
+  caption: "The clinical course reported in two infants in the 2017 study of TALEN-edited donor cells."
+  imageCredit: "OpenSynth figure · based on Qasim et al., 2017"
+  imageSource: "https://pubmed.ncbi.nlm.nih.gov/28123068/"
+  Full name: "Transcription activator-like effector nuclease"
+  Development period: "Around 2010"
+  Tool class: "Targeted nuclease"
+  Clinical research: "Donor-cell therapy for relapsed B-cell acute lymphoblastic leukemia"
 references:
   - title: "A history of genome editing in mammals"
     url: "https://pubmed.ncbi.nlm.nih.gov/28589393/"

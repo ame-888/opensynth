@@ -3,7 +3,7 @@
 # Any file whose name starts with "_" is ignored during builds.
 # Follow /guidelines before publishing, and run `npm run check:content` and `npm run check:citations` to verify.
 # Remember: write for human readers in smooth prose, keep headings concise, and avoid unnecessary tables or bullet lists.
-# Before publication, review each article for standalone coverage, concrete detail, and claim-level sourcing.
+# Before publication, review coverage, sourcing, and the rendered infobox, image, and any review scores.
 # Cap new red links (wikilinks to unwritten articles) at 3 per article.
 
 title: "Article Title"
@@ -42,11 +42,18 @@ infobox:
   subtitle: "Concise classification"
   image: "" # Optional local path (/images/articles/example.jpg) or external URL
   imageAlt: "Factual accessibility description of the image"
-  caption: "Concise caption identifying what the image depicts and its source/creator."
+  caption: "Concise caption identifying what the image depicts."
+  imageCredit: "" # Creator or publisher and applicable license
+  imageSource: "" # URL of the original image or its documentation
   Key Fact 1: "[[Related Topic]]"
   Key Fact 2:
     - "First list value"
     - "Second list value"
+  # Add reviewScores when published ratings help explain reception.
+  # reviewScores:
+  #   - outlet: "Publication (edition, if relevant)"
+  #     score: "8/10"
+  #     reference: 2
 
 # Numbered References:
 # Cite inline in the article body using [1], [2], etc. immediately after punctuation (e.g., sentence.[1]).

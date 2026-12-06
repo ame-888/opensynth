@@ -13,6 +13,17 @@ tags:
   - "Cognitive Dissonance"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Social psychology"
+  image: "/images/articles/bem.webp"
+  imageAlt: "Daryl J. Bem standing and addressing an audience at a conference"
+  caption: "Daryl J. Bem speaking at a conference in Buffalo, New York, in 1983."
+  imageCredit: "Robert Sheaffer · CC BY-SA 3.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:DarylBem.jpg"
+  Proposed by: "Daryl J. Bem"
+  Early publication: "1967"
+  Central claim: "Behavior and circumstances inform judgments about one’s own attitudes"
+  Related ideas: "Cognitive dissonance; overjustification"
 references:
   - title: "Self-perception: An alternative interpretation of cognitive dissonance phenomena"
     url: "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Motivation/Bem_1967_Self_perception.pdf"

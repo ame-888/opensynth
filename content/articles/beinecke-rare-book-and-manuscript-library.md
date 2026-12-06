@@ -13,6 +13,18 @@ tags:
   - "Modernist Architecture"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Yale University research library"
+  image: "/images/articles/beinecke.webp"
+  imageAlt: "Library interior with marble wall panels and a view into the glass book tower"
+  caption: "The Beinecke’s central book tower and translucent marble wall panels."
+  imageCredit: "Jdbrandt · CC BY 3.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:BeineckeInterior.jpg"
+  Location: "New Haven, Connecticut, United States"
+  Opened: "October 14, 1963"
+  Architect: "Gordon Bunshaft of Skidmore, Owings & Merrill"
+  Collections include: "Gutenberg Bible; Voynich Manuscript; James Weldon Johnson Memorial Collection"
+  Research facilities: "Reading room, classrooms, exhibitions"
 references:
   - title: "Media advisory: Architecture dean Stern to discuss legacy of Yale’s Beinecke Library"
     url: "https://news.yale.edu/2013/01/23/media-advisory-architecture-dean-stern-discuss-legacy-yale-s-beinecke-library"

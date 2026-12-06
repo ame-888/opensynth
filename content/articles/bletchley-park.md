@@ -13,6 +13,18 @@ tags:
   - "Heritage Sites"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Wartime intelligence site and museum"
+  image: "/images/articles/bletchley.webp"
+  imageAlt: "Front of the Bletchley Park mansion, with brick facades and green roofed turrets"
+  caption: "The mansion at Bletchley Park."
+  imageCredit: "DeFacto · CC BY-SA 4.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Bletchley_Park_Mansion.jpg"
+  Location: "Buckinghamshire, England"
+  Acquired as a wartime base: "1938"
+  Wartime occupant: "Government Code and Cypher School"
+  Machines used: "British Bombe; Colossus"
+  Preserved by: "Bletchley Park Trust"
 references:
   - title: "Bletchley Park and AI: Press Information"
     url: "https://bletchleypark.org.uk/wp-content/uploads/2023/10/Bletchley-Park-and-AI.pdf"

@@ -14,8 +14,15 @@ lastUpdated: "2026-12-06"
 featured: false
 infobox:
   subtitle: "Review aggregator"
-  Score: "Metascore"
+  image: "/images/articles/metacritic-wordmark.png"
+  imageAlt: "The Metacritic wordmark beside a white lowercase m in a black and yellow circle"
+  caption: "An early Metacritic wordmark."
+  imageCredit: "Metacritic / Fandom · wordmark via Wikimedia Commons"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Metacritic_logo.svg"
+  Launched: "2001"
+  Acquired by Fandom: "2022"
   Coverage: "Games, film, television and music"
+  Ratings: "Metascore and user score"
 references:
   - title: "CNET Networks Acquires Metacritic"
     url: "https://www.gamedeveloper.com/game-platforms/cnet-networks-acquires-metacritic"

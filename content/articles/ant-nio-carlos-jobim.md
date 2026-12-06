@@ -13,6 +13,18 @@ tags:
   - "Songwriting"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Brazilian composer, pianist, and arranger"
+  image: "/images/articles/jobim.webp"
+  imageAlt: "Black-and-white photograph of Antônio Carlos Jobim singing at a microphone"
+  caption: "Antônio Carlos Jobim in 1965."
+  imageCredit: "Arquivo Nacional / Correio da Manhã · public domain"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Tom_Jobim%2C_1965.jpg"
+  Also known as: "Tom Jobim"
+  Lived: "1927–1994"
+  Associated style: "Bossa nova"
+  Selected songs: "Chega de Saudade; Garota de Ipanema; Águas de Março"
+  Selected albums: "Getz/Gilberto (with Stan Getz and João Gilberto); Wave (1967)"
 references:
   - title: "Antonio Jobim Dies at 67"
     url: "https://www.washingtonpost.com/archive/local/1994/12/09/antonio-jobim-dies-at-67/1a08758c-649f-43e2-a764-7d3da6dd362b/"
@@ -48,7 +60,7 @@ references:
 
 ## Songs and collaborators
 
-Jobim worked in Rio de Janeiro as a pianist, arranger, and songwriter. One of his most consequential partnerships was with the poet and lyricist Vinicius de Moraes. The two worked on music for the stage production *Orfeu da Conceição* before writing songs such as *Chega de Saudade* and *Garota de Ipanema*. [[João Gilberto]] recorded *Chega de Saudade* in 1958, using a soft vocal delivery and a rhythmically independent guitar accompaniment that became closely associated with the song.[1][2][3][5]
+Born in Rio de Janeiro in 1927, Jobim went on to work there as a pianist, arranger, and songwriter. One of his most consequential partnerships was with the poet and lyricist Vinicius de Moraes. The two worked on music for the stage production *Orfeu da Conceição* before writing songs such as *Chega de Saudade* and *Garota de Ipanema*. [[João Gilberto]] recorded *Chega de Saudade* in 1958, using a soft vocal delivery and a rhythmically independent guitar accompaniment that became closely associated with the song.[1][2][3][5]
 
 Jobim’s compositions gave performers room to vary the placement of the melody over the pulse of [[Samba|samba]]. In *Samba de Uma Nota Só* (*One Note Samba*), a short line on a repeated pitch sits above changing chords, so much of the movement comes from the harmony. *Corcovado* also circulated in English as *Quiet Nights of Quiet Stars*. These songs could be played with a singer and guitar, recast as instrumentals, or arranged for larger ensembles.[2][3]
 

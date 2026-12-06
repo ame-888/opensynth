@@ -13,6 +13,17 @@ tags:
   - "Web Standards"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "British computer scientist"
+  image: "/images/articles/berners-lee.webp"
+  imageAlt: "Tim Berners-Lee speaking at the 2009 TED conference"
+  caption: "Tim Berners-Lee at TED in 2009."
+  imageCredit: "Veni Markovski · CC BY 3.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:TimBernersLee-2009.jpg"
+  Education: "Queen’s College, Oxford (1976)"
+  Known for: "Creating the World Wide Web at CERN"
+  Founding role: "World Wide Web Consortium (1994)"
+  Selected award: "A. M. Turing Award (2016)"
 references:
   - title: "World Wide Web at 35"
     url: "https://home.cern/world-wide-web-35/"

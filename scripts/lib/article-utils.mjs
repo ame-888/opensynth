@@ -10,8 +10,11 @@ export const RESERVED_INFOBOX_KEYS = new Set([
   "image",
   "imageAlt",
   "caption",
+  "imageCredit",
+  "imageSource",
   "fields",
   "facts",
+  "reviewScores",
 ]);
 
 /**

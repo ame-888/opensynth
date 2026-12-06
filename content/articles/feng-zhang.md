@@ -13,6 +13,17 @@ tags:
   - "MIT"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Biomedical researcher"
+  image: "/images/articles/zhang.webp"
+  imageAlt: "Photograph of Feng Zhang wearing glasses and standing indoors"
+  caption: "Feng Zhang at the 2017 Forbes 30 Under 30 Summit in Boston."
+  imageCredit: "PuppyEggs · CC BY-SA 4.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Fzhang_at_summit.jpg"
+  Education: "Harvard University; Stanford University (PhD, 2009)"
+  Institutions: "Massachusetts Institute of Technology; Broad Institute"
+  Known for: "Optogenetics; CRISPR-Cas9 research in mammalian cells"
+  Selected award: "U.S. National Medal of Technology and Innovation (2024)"
 references:
   - title: "Feng Zhang named 2016 Tang laureate"
     url: "https://www.broadinstitute.org/news/feng-zhang-named-2016-tang-laureate"

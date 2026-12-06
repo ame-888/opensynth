@@ -13,6 +13,17 @@ tags:
   - "DNA"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Genome editing"
+  image: "/images/articles/prime-editing-change-types.webp"
+  imageAlt: "Three schematic rows show a marker being replaced, added, or removed"
+  caption: "Substitutions, insertions, and deletions are among the changes reported in early prime-editing studies."
+  imageCredit: "OpenSynth diagram · based on the Broad Institute’s coverage"
+  imageSource: "https://www.broadinstitute.org/news/new-crispr-genome-editing-system-offers-wide-range-versatility-human-cells"
+  First reported: "2019"
+  Early researchers: "Andrew Anzalone, David R. Liu, and colleagues"
+  Changes studied: "Base substitutions, short insertions, short deletions"
+  Clinical research: "Chronic granulomatous disease"
 references:
   - title: "New CRISPR genome editing system offers a wide range of versatility in human cells"
     url: "https://www.broadinstitute.org/news/new-crispr-genome-editing-system-offers-wide-range-versatility-human-cells"

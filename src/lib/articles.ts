@@ -19,6 +19,7 @@ import type {
   Article,
   ArticleInfobox,
   ArticleReference,
+  ArticleReviewScore,
   ArticleSummary,
   CategoryInfo,
   InfoboxRow,
@@ -34,8 +35,11 @@ const RESERVED_INFOBOX_KEYS = new Set([
   "image",
   "imageAlt",
   "caption",
+  "imageCredit",
+  "imageSource",
   "fields",
   "facts",
+  "reviewScores",
 ]);
 
 interface RawReference {
@@ -58,9 +62,28 @@ function normalizeStringArray(value: unknown): string[] {
   return [];
 }
 
-function parseInfobox(raw: unknown, fallbackTitle: string): ArticleInfobox {
+function parseReviewScores(raw: unknown, referenceCount: number): ArticleReviewScore[] {
+  if (!Array.isArray(raw)) return [];
+
+  const scores: ArticleReviewScore[] = [];
+  for (const entry of raw) {
+    if (!entry || typeof entry !== "object") continue;
+    const { outlet, score, reference } = entry as Record<string, unknown>;
+    if (
+      typeof outlet === "string" && outlet.trim() &&
+      typeof score === "string" && score.trim() &&
+      typeof reference === "number" && Number.isInteger(reference) &&
+      reference >= 1 && reference <= referenceCount
+    ) {
+      scores.push({ outlet: outlet.trim(), score: score.trim(), reference });
+    }
+  }
+  return scores;
+}
+
+function parseInfobox(raw: unknown, fallbackTitle: string, referenceCount: number): ArticleInfobox {
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) {
-    return { title: fallbackTitle, rows: [] };
+    return { title: fallbackTitle, rows: [], reviewScores: [] };
   }
 
   const obj = raw as Record<string, unknown>;
@@ -101,7 +124,12 @@ function parseInfobox(raw: unknown, fallbackTitle: string): ArticleInfobox {
     image: typeof obj.image === "string" && obj.image.trim() ? obj.image.trim() : undefined,
     imageAlt: typeof obj.imageAlt === "string" && obj.imageAlt.trim() ? obj.imageAlt.trim() : undefined,
     caption: typeof obj.caption === "string" && obj.caption.trim() ? obj.caption.trim() : undefined,
+    imageCredit: typeof obj.imageCredit === "string" ? obj.imageCredit.trim() : undefined,
+    imageSource: typeof obj.imageSource === "string" && /^https?:\/\//i.test(obj.imageSource.trim())
+      ? obj.imageSource.trim()
+      : undefined,
     rows,
+    reviewScores: parseReviewScores(obj.reviewScores, referenceCount),
   };
 }
 
@@ -190,8 +218,8 @@ function readArticleFile(filename: string): ParsedFile {
   const lastUpdated = normalizeDateField(data.lastUpdated);
   const featured = Boolean(data.featured);
 
-  const infobox = parseInfobox(data.infobox, title);
   const references = parseReferences(data.references);
+  const infobox = parseInfobox(data.infobox, title, references.length);
 
   const summary: ArticleSummary = {
     slug,

@@ -13,6 +13,17 @@ tags:
   - "Jazz"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Brazilian singer and guitarist"
+  image: "/images/articles/gilberto.webp"
+  imageAlt: "João Gilberto seated with a guitar and leaning toward a microphone"
+  caption: "João Gilberto performing with guitar in 2006."
+  imageCredit: "Tuca Vieira · CC BY-SA 2.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Jo%C3%A3o_Gilberto.jpg"
+  Lived: "1931–2019"
+  Birthplace: "Juazeiro, Bahia, Brazil"
+  Associated style: "Bossa nova"
+  Selected albums: "Chega de Saudade (1959); Getz/Gilberto (1964); João Voz e Violão (2000)"
 references:
   - title: "João Gilberto, Master of Bossa Nova, Dies at 88"
     url: "https://www.kpbs.org/news/2019/07/06/joao-gilberto-master-of-bossa-nova-dies-at-88"
@@ -40,7 +51,7 @@ references:
 
 ## Early career
 
-Gilberto was born in Juazeiro, Bahia. He began his professional career as a singer and moved to Rio de Janeiro, where he sang with the vocal group Garotos da Lua. After leaving the group, he spent periods away from Rio. Accounts of his development describe him refining his guitar playing and quiet vocal delivery while staying with family in Diamantina, Minas Gerais.[1][2][3]
+Gilberto was born in Juazeiro, Bahia, in 1931. He began his professional career as a singer and moved to Rio de Janeiro, where he sang with the vocal group Garotos da Lua. After leaving the group, he spent periods away from Rio. Accounts of his development describe him refining his guitar playing and quiet vocal delivery while staying with family in Diamantina, Minas Gerais.[1][2][3]
 
 In 1958 the singer Elizete Cardoso recorded *Chega de Saudade* with Gilberto on guitar. His own version, released the same year, put his singing and guitar at the center of the song by [[Antônio Carlos Jobim]] and Vinicius de Moraes. The 1959 album *Chega de Saudade* was followed by *O Amor, o Sorriso e a Flor* in 1960 and *João Gilberto* in 1961. The three Odeon records established the sound that other Brazilian performers came to identify with bossa nova.[1][2][3]
 

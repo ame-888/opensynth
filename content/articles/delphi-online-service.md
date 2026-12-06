@@ -13,6 +13,18 @@ tags:
   - "Videotex"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Consumer dial-up service"
+  image: "/images/articles/delphi-apple-ii-forum.webp"
+  imageAlt: "Black-and-white screen capture of Delphi’s text menu for its Apple II computing group"
+  caption: "A November 1996 screen capture of Delphi’s Apple II forum."
+  imageCredit: "Delphi screen capture · Apple II History archive"
+  imageSource: "https://www.apple2history.org/history/ah22/"
+  Origin: "Wes Kussmaul’s electronic encyclopedia"
+  Early operator: "General Videotex Corporation"
+  Services: "Reference information, chat, discussion groups, file libraries"
+  Internet email: "Available by 1992"
+  News Corporation ownership: "1993–1996"
 references:
   - title: "22-Telecommunications"
     url: "https://www.apple2history.org/history/ah22/"

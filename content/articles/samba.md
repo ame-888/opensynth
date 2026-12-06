@@ -12,6 +12,17 @@ tags:
   - "Carnival"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Brazilian music and dance"
+  image: "/images/articles/samba.webp"
+  imageAlt: "People dancing, singing and playing music in the Recôncavo of Bahia"
+  caption: "Samba de roda in the Recôncavo of Bahia."
+  imageCredit: "Maria Eugenia Tita · CC BY 4.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Samba_de_Roda_do_Rec%C3%B4ncavo_-_Bahia_-_3909_034.jpg"
+  Origins: "Afro-Brazilian traditions"
+  Early centers: "Bahia and Rio de Janeiro"
+  Traditions include: "Samba de roda; partido-alto; samba de terreiro; samba-enredo"
+  UNESCO inscription: "Samba de roda of the Recôncavo (2008)"
 references:
   - title: "Samba de Roda of the Recôncavo of Bahia"
     url: "https://ich.unesco.org/en/RL/samba-de-roda-of-the-recncavo-of-bahia-00101"

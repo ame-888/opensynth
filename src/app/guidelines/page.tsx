@@ -259,10 +259,16 @@ export default function GuidelinesPage() {
 
             <h2 id="infoboxes">Infoboxes and media</h2>
             <p>
-              Prefer authentic, canonical visuals—official artwork, scientific diagrams, star charts,
-              or historical photographs—paired with factual accessibility descriptions and clear
-              captions. Every fact displayed in an infobox must correspond to information verified
-              and cited in the article body. Before committing new or updated articles, run{" "}
+              Give every new article an infobox with facts verified and cited in its body. Use
+              a relevant photograph, official artwork, or explanatory figure where suitable.
+              Include descriptive alt text, a factual caption, and a linked credit with the
+              applicable license.
+            </p>
+            <p>
+              When ratings help explain a work&apos;s reception, add a review-score box. Keep
+              each outlet&apos;s original scale, identify the platform or edition when it matters,
+              and cite each rating. Check the rendered article before publication. Before
+              committing new or updated articles, run{" "}
               <code>npm run check:content</code> and <code>npm run check:citations</code> to confirm
               zero errors.
             </p>

@@ -13,6 +13,17 @@ tags:
   - "Breakthrough Prize"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Chemist"
+  image: "/images/articles/liu.webp"
+  imageAlt: "Portrait of David R. Liu smiling"
+  caption: "David R. Liu in 2015."
+  imageCredit: "ServiceAT · CC BY-SA 4.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:DavidRLiu2015.jpg"
+  Education: "Harvard College; University of California, Berkeley (PhD, 1999)"
+  Institutions: "Harvard University; Broad Institute"
+  Known for: "Base editing and prime editing"
+  Selected award: "Breakthrough Prize in Life Sciences (2025)"
 references:
   - title: "David Liu receives Breakthrough Prize in Life Sciences"
     url: "https://www.broadinstitute.org/news/david-liu-receives-breakthrough-prize-life-sciences"

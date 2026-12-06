@@ -13,6 +13,17 @@ tags:
   - "Intervertebral Discs"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Canine skeletal condition"
+  image: "/images/articles/chondrodystrophy.webp"
+  imageAlt: "A short-legged black-and-tan Dachshund standing on grass"
+  caption: "A Dachshund illustrates the short-legged proportions associated with chondrodystrophic breeds."
+  imageCredit: "Anna Utehina · released for unrestricted use"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Standard-Dachshund.jpg"
+  Abbreviation: "CDDY"
+  Associated features: "Shortened limbs; early intervertebral disc degeneration"
+  Genetic association: "FGF4 retrogene on canine chromosome 12"
+  Related clinical risk: "Intervertebral disc herniation"
 references:
   - title: "FGF4 retrogene on CFA12 is responsible for chondrodystrophy and intervertebral disc disease in dogs"
     url: "https://pubmed.ncbi.nlm.nih.gov/29073074/"

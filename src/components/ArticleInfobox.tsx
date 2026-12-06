@@ -63,7 +63,7 @@ export function ArticleInfobox({
   fallbackTitle,
   knownSlugs = [],
 }: ArticleInfoboxProps) {
-  const hasContent = Boolean(infobox.image || infobox.rows.length > 0);
+  const hasContent = Boolean(infobox.image || infobox.rows.length || infobox.reviewScores.length);
   if (!hasContent) return null;
 
   const heading = infobox.title || fallbackTitle;
@@ -103,9 +103,20 @@ export function ArticleInfobox({
               className="mx-auto block max-h-[280px] w-auto max-w-full object-contain"
             />
           </div>
-          {infobox.caption && (
+          {(infobox.caption || infobox.imageCredit) && (
             <figcaption className="mt-2 text-left text-[11.5px] leading-normal text-[var(--ink-secondary)]">
               {infobox.caption}
+              {infobox.imageCredit && (
+                <span className="mt-1 block">
+                  {infobox.imageSource ? (
+                    <a href={infobox.imageSource} className="text-[var(--link)] hover:underline">
+                      {infobox.imageCredit}
+                    </a>
+                  ) : (
+                    infobox.imageCredit
+                  )}
+                </span>
+              )}
             </figcaption>
           )}
         </figure>
@@ -133,6 +144,35 @@ export function ArticleInfobox({
                       ))}
                     </ul>
                   )}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )}
+
+      {infobox.reviewScores.length > 0 && (
+        <table className="w-full border-collapse">
+          <caption className="border-y border-[var(--border)] bg-[var(--bg-header-tint)] px-3 py-2 text-left font-bold text-[var(--ink)]">
+            Review scores
+          </caption>
+          <tbody>
+            {infobox.reviewScores.map(({ outlet, score, reference }) => (
+              <tr key={outlet} className="border-b border-[var(--border)] last:border-b-0">
+                <th scope="row" className="px-3 py-1.5 text-left font-semibold text-[var(--ink)]">
+                  {outlet}
+                </th>
+                <td className="whitespace-nowrap px-3 py-1.5 text-right tabular-nums text-[var(--ink)]">
+                  {score}
+                  <sup className="ml-0.5">
+                    <a
+                      href={`#ref-${reference}`}
+                      aria-label={`Reference ${reference} for ${outlet}`}
+                      className="text-[var(--link)] hover:underline"
+                    >
+                      [{reference}]
+                    </a>
+                  </sup>
                 </td>
               </tr>
             ))}

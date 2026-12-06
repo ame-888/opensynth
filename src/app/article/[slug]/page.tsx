@@ -55,7 +55,9 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
 
   const { articles: relatedArticles, isDirectMatch } = getRelatedArticles(article, 3);
   const citedSet = new Set(article.citedReferenceIndices);
-  const hasInfobox = Boolean(article.infobox.image || article.infobox.rows.length > 0);
+  const hasInfobox = Boolean(
+    article.infobox.image || article.infobox.rows.length || article.infobox.reviewScores.length
+  );
 
   return (
     <main id="top" className="mx-auto max-w-[1280px] px-4 pt-6 pb-8 sm:px-6 lg:px-8">

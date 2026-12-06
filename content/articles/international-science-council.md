@@ -13,6 +13,18 @@ tags:
   - "Research"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "International scientific organization"
+  image: "/images/articles/isc-founding-assembly.webp"
+  imageAlt: "Delegates standing together while ballots are collected at the first General Assembly"
+  caption: "Voting at the founding General Assembly in Paris in July 2018."
+  imageCredit: "International Science Council · event photograph"
+  imageSource: "https://council.science/news/international-science-council-holds-first-general-assembly-in-paris/"
+  Abbreviation: "ISC"
+  Established: "2018"
+  Formed from: "International Council for Science; International Social Science Council"
+  Founding assembly: "Paris, July 2018"
+  Members include: "Disciplinary unions, national academies, and research councils"
 references:
   - title: "World’s leading bodies of social and natural sciences to merge in 2018, becoming “International Science Council”"
     url: "https://council.science/news/worlds-leading-bodies-of-social-and-natural-sciences-to-merge-in-2018-becoming-international-science-council/"

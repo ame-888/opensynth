@@ -13,6 +13,17 @@ tags:
   - "Provenance"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Antiquarian bookseller"
+  image: "/images/articles/voynich.webp"
+  imageAlt: "Early photographic portrait of Wilfrid Voynich wearing spectacles and a suit"
+  caption: "Wilfrid Voynich in a portrait from around 1920."
+  imageCredit: "Unknown photographer · public domain"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Wilfrid_Voynich_c1920.jpg"
+  Lived: "1865–1930"
+  Bookselling centers: "London and New York"
+  Known for: "Acquisition of the Voynich Manuscript in 1912"
+  Manuscript’s repository: "Beinecke Rare Book and Manuscript Library"
 references:
   - title: "Beinecke MS 408 Catalogue Description"
     url: "https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms408.HTM"

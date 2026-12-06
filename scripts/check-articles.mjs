@@ -213,6 +213,37 @@ for (const { relPath: file, fullPath } of files) {
     errors.push("Article body contains no inline citations.");
   }
 
+  const infobox = data.infobox;
+  if (infobox?.imageCredit !== undefined || infobox?.imageSource !== undefined) {
+    const { image, imageAlt, caption, imageCredit, imageSource } = infobox;
+    if (![image, imageAlt, caption, imageCredit].every((value) => typeof value === "string" && value.trim())) {
+      errors.push("Credited infobox images require an image, alt text, caption, and credit.");
+    }
+    if (typeof imageSource !== "string" || !/^https?:\/\//i.test(imageSource.trim()) || !URL.canParse(imageSource)) {
+      errors.push("Credited infobox images require an HTTP or HTTPS source URL.");
+    }
+  }
+  if (infobox?.reviewScores !== undefined) {
+    if (!Array.isArray(infobox.reviewScores) || infobox.reviewScores.length === 0) {
+      errors.push("Infobox reviewScores must contain at least one score.");
+    } else {
+      const outlets = new Set();
+      for (const entry of infobox.reviewScores) {
+        const { outlet, score, reference } = entry ?? {};
+        if (typeof outlet !== "string" || !outlet.trim() ||
+            typeof score !== "string" || !score.trim() ||
+            !Number.isInteger(reference) || reference < 1 || reference > references.length ||
+            !bodyMatches.includes(reference)) {
+          errors.push("Review scores require an outlet, a score in its original scale (such as 9/10), and a reference cited in the body.");
+        } else if (outlets.has(outlet.trim())) {
+          errors.push(`Duplicate review score outlet "${outlet.trim()}". Include the platform or edition when listing distinct scores.`);
+        } else {
+          outlets.add(outlet.trim());
+        }
+      }
+    }
+  }
+
   // 6. Heading hierarchy & conciseness check (clean ## / ### hierarchy; no # H1 in body)
   const strippedContent = stripCodeAndComments(content);
   const headingMatches = [...strippedContent.matchAll(/^(#{1,6})\s+(.+)$/gm)];

@@ -13,6 +13,17 @@ tags:
   - "Animal Welfare"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Study of dogs"
+  image: "/images/articles/cynology.webp"
+  imageAlt: "A Papillon jumping a bar at a dog agility competition"
+  caption: "A Papillon performing in a dog agility competition."
+  imageCredit: "Ron Armstrong · CC BY 2.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Papillon_dog_agility_jump.jpg"
+  Areas of practice: "Breeding and registration; conformation and trials; health research"
+  Records: "Breed standards and pedigrees"
+  Organization: "Fédération Cynologique Internationale (founded 1911, re-established 1921)"
+  Research example: "Dog Aging Project"
 references:
   - title: "History of the FCI"
     url: "https://www.fci.be/en/History-of-the-FCI-1.html"

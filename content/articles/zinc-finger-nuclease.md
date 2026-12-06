@@ -13,6 +13,17 @@ tags:
   - "Cell Therapy"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Genome editing"
+  image: "/images/articles/zinc-finger-nuclease-pilot-study.webp"
+  imageAlt: "Seven study participants were treated, six had follow-up beyond three months, and five had increased hemoglobin with no severe crises"
+  caption: "Interim counts in a phase 1–2 study of ZFN-edited stem cells for sickle cell disease."
+  imageCredit: "OpenSynth figure · based on the published phase 1–2 study"
+  imageSource: "https://pubmed.ncbi.nlm.nih.gov/39414860/"
+  Abbreviation: "ZFN"
+  Early development: "1990s and early 2000s"
+  Tool class: "Targeted nuclease"
+  Clinical research: "Sickle cell disease; HIV cell-therapy safety study"
 references:
   - title: "A history of genome editing in mammals"
     url: "https://pubmed.ncbi.nlm.nih.gov/28589393/"

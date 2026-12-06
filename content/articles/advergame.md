@@ -13,6 +13,17 @@ tags:
   - "Media Literacy"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Branded entertainment"
+  image: "/images/articles/mineirinho-ultra-adventures-cover.jpg"
+  imageAlt: "The Mineirinho mascot in front of the title Miner Ultra Adventures"
+  caption: "Official store artwork for Miner Ultra Adventures, a platform game that began as a restaurant promotion."
+  imageCredit: "Sinned Games · Steam promotional artwork"
+  imageSource: "https://store.steampowered.com/app/1424240/Mineirinho_Classic_Miner_Ultra_Adventures/"
+  Purpose: "Promotion through play"
+  Common elements: "Brand characters, products, or settings"
+  Documented example: "Mineirinho Ultra Adventures (Brazil)"
+  Research topics: "Brand recall, food consumption, purchase intention"
 references:
   - title: "What we do not know about advergames: a literature review"
     url: "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2023.1155899/full"

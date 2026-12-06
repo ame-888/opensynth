@@ -13,6 +13,32 @@ tags:
   - "Hollow Knight"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Video game"
+  image: "/images/articles/silksong-key-art.webp"
+  imageAlt: "Hornet with a needle and red cloak beside the Hollow Knight Silksong title"
+  caption: "Official store artwork featuring Hornet."
+  imageCredit: "Team Cherry · Steam promotional artwork"
+  imageSource: "https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/"
+  Developer and publisher: "Team Cherry"
+  Release: "September 4, 2025"
+  Genre: "Metroidvania; action-adventure"
+  Platforms: "PC; Nintendo Switch; PlayStation; Xbox"
+  Composer: "Christopher Larkin"
+  Protagonist: "Hornet"
+  reviewScores:
+    - outlet: "Metacritic (PC)"
+      score: "90/100"
+      reference: 6
+    - outlet: "GameSpot"
+      score: "9/10"
+      reference: 3
+    - outlet: "PC Gamer"
+      score: "90/100"
+      reference: 4
+    - outlet: "Video Games Chronicle"
+      score: "3/5"
+      reference: 5
 references:
   - title: "Hollow Knight: Silksong Revealed!"
     url: "https://www.teamcherry.com.au/blog/hollow-knight-silksong-revealed"
@@ -34,6 +60,10 @@ references:
     url: "https://www.videogameschronicle.com/review/hollow-knight-silksong/"
     publisher: "Video Games Chronicle"
     date: "2025-09-13"
+  - title: "Hollow Knight: Silksong Critic Reviews (PC)"
+    url: "https://www.metacritic.com/game/hollow-knight-silksong/critic-reviews/?platform=pc"
+    date: "2025-09-04 (PC release)"
+    publisher: "Metacritic"
 ---
 
 ***Hollow Knight: Silksong*** is a 2025 action-adventure game developed and published by [[Team Cherry]]. In this sequel to *[[Hollow Knight]]*, Hornet escapes captivity and climbs through the kingdom of Pharloom toward its citadel. The game combines interconnected exploration, platforming, and combat, with equipment that changes how Hornet can fight.
@@ -56,4 +86,6 @@ The team first planned Hornet as a playable character in additional content for 
 
 ## Reception
 
-Writing for GameSpot, Jordan Ramée praised the contrast between the sequel’s upward journey and the first game’s descent, and how new discoveries kept the climb interesting. PC Gamer highlighted the quantity of distinct areas, characters, and quests in a two-dimensional world. Video Games Chronicle took a more critical view of the difficulty, pointing to a deceptive rest point in Hunter’s March and the repeated stretches of platforming or combat involved in some retries.[3][4][5]
+In December 2026, Metacritic listed the PC release at 90 out of 100.[6]
+
+Writing for GameSpot, Jordan Ramée gave the game 9 out of 10 and praised the contrast between the sequel’s upward journey and the first game’s descent, and how new discoveries kept the climb interesting. PC Gamer rated it 90 out of 100 and highlighted the quantity of distinct areas, characters, and quests in a two-dimensional world. Video Games Chronicle gave it 3 out of 5 and took a more critical view of the difficulty, pointing to a deceptive rest point in Hunter’s March and the repeated stretches of platforming or combat involved in some retries.[3][4][5]

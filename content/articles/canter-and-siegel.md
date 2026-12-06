@@ -13,6 +13,18 @@ tags:
   - "Spam History"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  subtitle: "Usenet advertising incident"
+  image: "/images/articles/usenet.svg"
+  imageAlt: "Diagram of interconnected Usenet servers with separate clients and sets of newsgroups"
+  caption: "The Green Card advertisement reached users of discussion groups distributed across Usenet servers."
+  imageCredit: "Benjamin D. Esham · public domain"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Usenet_servers_and_clients.svg"
+  Advertisers: "Laurence Canter and Martha Siegel"
+  Date: "April 1994"
+  Medium: "Usenet discussion groups"
+  Advertised service: "Paid assistance with a U.S. immigration lottery"
+  Common name: "Green Card spam"
 references:
   - title: "Who’ll Make ‘The Net’ Gain?"
     url: "https://www.washingtonpost.com/archive/business/1994/04/26/wholl-make-the-net-gain/a0e558e2-1822-45c9-a549-e1678adc6c9d/"
