@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Automation and tower-defense game"
+  # Image source: https://github.com/Anuken/Mindustry/blob/v146/core/assets-raw/sprites/ui/logo.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/mindustry-infobox.webp"
+  imageAlt: "Mindustry in pale block letters with orange accents at either end"
+  caption: "In-game title logo (Anuken)."
+  Genre: "Automation, tower defense, and real-time strategy"
+  Platforms: "Desktop and Android"
+  Dedicated server: "Available"
 references:
   - title: "Mindustry project README"
     url: "https://github.com/Anuken/Mindustry/blob/v146/README.md"

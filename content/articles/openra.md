@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Real-time strategy game engine"
+  # Image source: https://github.com/OpenRA/openra.github.io/blob/4567a876e909f56164e689e4a537a1b75cae25f3/images/news/20241116-map-editor.webp
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/openra-infobox.webp"
+  imageAlt: "Top-down battlefield map with an inset minimap and the editor's tools on the right"
+  caption: "OpenRA's map editor (OpenRA project)."
+  Type: "Real-time strategy engine"
+  Included games: "Red Alert, Tiberian Dawn, and Dune 2000"
+  Tools: "Map editor"
 references:
   - title: "OpenRA project README"
     url: "https://github.com/OpenRA/OpenRA/blob/release-20250330/README.md"
@@ -23,6 +31,10 @@ references:
   - title: "OpenRA Red Alert module manifest"
     url: "https://github.com/OpenRA/OpenRA/blob/release-20250330/mods/ra/mod.yaml"
     date: "2025-03-30"
+    publisher: "OpenRA project"
+  - title: "Playtest 20241116"
+    url: "https://github.com/OpenRA/openra.github.io/blob/4567a876e909f56164e689e4a537a1b75cae25f3/news/playtest-20241116/index.html"
+    date: "2024-11-16"
     publisher: "OpenRA project"
 ---
 
@@ -34,4 +46,4 @@ The project distributes its versions of the three Westwood games as modules. Eac
 
 ## Maps and multiplayer
 
-The project maintains a guide for multiplayer play and a separate guide to constructing maps. Players can use those tools to build scenarios within the rules of a supplied module. The project also documents engine development separately from mapmaking, reflecting the distinction between creating a map and maintaining the code that runs it.[1]
+The project maintains a guide for multiplayer play and a separate guide to constructing maps. Players can use those tools to build scenarios within the rules of a supplied module. The November 2024 playtest introduced a revised editor with movable selections, movable map objects, a marker layer, and measuring tools. The same update added an in-game database to the *Tiberian Dawn* module, giving players a reference for units, structures, and technologies.[1][3]

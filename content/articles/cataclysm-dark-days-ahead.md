@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Turn-based survival game"
+  # Image source: https://github.com/CleverRaven/Cataclysm-DDA/blob/0.I/data/screenshots/ultica-showcase-sep-2021.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/cataclysm-dark-days-ahead-infobox.webp"
+  imageAlt: "Overhead scenes of streets, buildings, and wooded areas drawn with the Ultica tileset"
+  caption: "Gameplay with the Ultica tileset (Cataclysm: Dark Days Ahead project)."
+  Genre: "Turn-based survival"
+  Setting: "Procedurally generated post-apocalyptic world"
+  Modes of travel: "On foot or by vehicle"
 references:
   - title: "Cataclysm: Dark Days Ahead project README"
     url: "https://github.com/CleverRaven/Cataclysm-DDA/blob/0.I/README.md"
@@ -30,7 +38,7 @@ references:
 
 ## Scavenging
 
-Survivors look through the remains of settlements for usable supplies. Finding a vehicle can change the distances they can travel, provided it has fuel. The world persists as the player moves through it, and encounters with hostile creatures and other survivors can force a choice between fighting and leaving an area.[1]
+Survivors look through the remains of settlements for usable supplies. A survivor can search on foot or use a vehicle to travel farther, provided it has fuel. The world persists as the player moves through it, and encounters with hostile creatures and other survivors can force a choice between fighting and leaving an area.[1]
 
 ## World simulation
 

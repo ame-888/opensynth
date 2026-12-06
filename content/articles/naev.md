@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Space trading and combat game"
+  # Image source: https://github.com/naev/naev.github.io/blob/47771f7bdcf06441498efe70ad25a2f90e555153/imgs/screenshots_0.9.0/fight1.webp
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/naev-infobox.webp"
+  imageAlt: "Ships and a HUD beside a glowing blue celestial body in a combat scene"
+  caption: "A combat scene in Naev 0.9.0 (Naev project)."
+  Genre: "Space trading and combat"
+  Perspective: "Top-down"
+  Influenced by: "Escape Velocity series"
 references:
   - title: "Naev project README"
     url: "https://github.com/naev/naev/blob/v0.12.6/Readme.md"

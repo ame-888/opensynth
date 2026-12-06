@@ -15,6 +15,15 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Real-time strategy game"
+  # Image source: https://github.com/Warzone2100/warzone2100/blob/4.7.0/icons/warzone2100logo.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/warzone-2100-infobox.webp"
+  imageAlt: "Warzone 2100 lettering in blue on a metal badge"
+  caption: "Warzone 2100 logo (Warzone 2100 Project)."
+  Original developer: "Pumpkin Studios"
+  Release: "1999"
+  Genre: "Real-time strategy"
+  Modes: "Campaign, local skirmish, and online multiplayer"
 references:
   - title: "Warzone 2100 project README"
     url: "https://github.com/Warzone2100/warzone2100/blob/4.7.0/README.md"
@@ -24,6 +33,10 @@ references:
     url: "https://github.com/Warzone2100/warzone2100/releases/tag/4.7.0"
     date: "2026-04-07"
     publisher: "Warzone 2100 Project"
+  - title: "Warzone 2100 Quick Start Guide"
+    url: "https://github.com/Warzone2100/warzone2100/blob/4.7.0/doc/quickstartguide.asciidoc"
+    date: "2026-04-07"
+    publisher: "Warzone 2100 Project"
 ---
 
 ***Warzone 2100*** is a 1999 real-time strategy game developed by Pumpkin Studios. Its campaign features bases that persist between missions, and its vehicle design system lets players assemble units for different roles.
@@ -31,6 +44,10 @@ references:
 ## Campaign and skirmish
 
 The single-player campaign alternates between work at persistent bases and missions away from them. The technology tree supports the vehicle design system, so the equipment a player has researched affects which combinations are available. Outside the story campaign, the community-maintained version supports offline skirmishes against computer opponents and online matches with either teams or independent sides.[1]
+
+## Units and resources
+
+Custom units combine a body, propulsion system, and turret. Propulsion also affects production, because a factory's equipment determines which vehicles it can build. The economic system uses power as currency. Oil derricks supply generators, each of which can use the output from up to four derricks. Research can unlock modules that increase the power produced by a generator.[3]
 
 ## Source release
 

@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Cooperative racing game"
+  # Image source: https://github.com/ddnet/ddnet/blob/18.0/data/gui_logo.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/ddracenetwork-infobox.webp"
+  imageAlt: "Orange DDrace and blue Network lettering beside a group of round orange characters"
+  caption: "In-game logo (DDNet project)."
+  Also known as: "DDNet"
+  Based on: "DDRace, a Teeworlds modification"
+  Mode: "Individual and cooperative time trials"
 references:
   - title: "DDNet project README"
     url: "https://github.com/ddnet/ddnet/blob/18.0/README.md"

@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Amusement park management simulation"
+  # Image source: https://github.com/OpenRCT2/OpenRCT2.github.io/blob/332d91fa74793212a31fd09bcb6796079d139bed/assets/img/screenshot.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/openrct2-infobox.webp"
+  imageAlt: "Isometric amusement park with roller coasters, paths, trees, and water"
+  caption: "An amusement park in OpenRCT2 (OpenRCT2 project)."
+  Genre: "Amusement park management simulation"
+  Based on: "RollerCoaster Tycoon 2"
+  Modes: "Scenario, sandbox, and cooperative multiplayer"
 references:
   - title: "OpenRCT2 project README"
     url: "https://github.com/OpenRCT2/OpenRCT2/blob/v0.5.7/readme.md"

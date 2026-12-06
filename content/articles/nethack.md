@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Roguelike dungeon crawler"
+  # Image source: https://github.com/NetHack/NetHack/blob/NetHack-5.0.0_Released/sys/windows/vs/Images/SplashScreen.scale-100.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/nethack-infobox.webp"
+  imageAlt: "Blue shield on the NetHack Windows splash graphic"
+  caption: "Windows splash screen (NetHack DevTeam)."
+  Genre: "Roguelike dungeon exploration"
+  Predecessors: "Hack and Rogue"
+  Objective: "Retrieve the Amulet of Yendor"
 references:
   - title: "NetHack 5.0.0 Guidebook"
     url: "https://github.com/NetHack/NetHack/blob/NetHack-5.0.0_Released/doc/Guidebook.mn"

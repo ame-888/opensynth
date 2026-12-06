@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Rhythm game"
+  # Image source: https://github.com/ppy/osu/blob/2026.1117.0-lazer/assets/lazer.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/osu-infobox.webp"
+  imageAlt: "White osu! wordmark inside a pink circle"
+  caption: "Logo for the lazer client (ppy Pty Ltd)."
+  Genre: "Rhythm game"
+  Open-source client: "lazer"
+  Standard beatmap objects: "Hit circles, sliders, and spinners"
 references:
   - title: "osu! lazer project README"
     url: "https://github.com/ppy/osu/blob/2026.1117.0-lazer/README.md"

@@ -15,6 +15,15 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Rhythm game"
+  # Image source: https://github.com/FunkinCrew/Funkin/blob/v0.8.6/docs/readme_images/FNF_logo.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/friday-night-funkin-infobox.webp"
+  imageAlt: "Friday Night Funkin' title in pink and white graffiti-style lettering"
+  caption: "Logo from the game's official materials (The Funkin' Crew)."
+  Genre: "Rhythm game"
+  Origin: "Ludum Dare 47"
+  Framework: "HaxeFlixel"
+  Platforms: "Browser, Windows, macOS, and Linux"
 references:
   - title: "Friday Night Funkin' project README"
     url: "https://github.com/FunkinCrew/Funkin/blob/v0.8.6/README.md"

@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Fantasy action role-playing game"
+  # Image source: https://github.com/flareteam/flare-game/blob/v1.15/distribution/screenshot1.jpg
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/flare-infobox.webp"
+  imageAlt: "An isometric outdoor scene with trees, a stepped structure, and the player's status bar"
+  caption: "A gameplay scene from the project's distribution materials (Flare project)."
+  Genre: "Fantasy action role-playing game"
+  Engine: "FLARE"
+  Campaign: "Empyrean Campaign"
 references:
   - title: "Flare game repository"
     url: "https://github.com/flareteam/flare-game/tree/v1.15"

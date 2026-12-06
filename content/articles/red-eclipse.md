@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Parkour arena shooter"
+  # Image source: https://github.com/redeclipse/redeclipse.github.io/blob/7d61cba3e0ef4a4410d22199ca0f831554ee636a/docs/images/maps/battlefield.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/red-eclipse-infobox.webp"
+  imageAlt: "Multi-level interior arena with metal platforms and walkways"
+  caption: "The Battlefield map (Red Eclipse project)."
+  Genre: "Arena shooter"
+  Engine: "Tesseract (version 2.0 onward)"
+  Map editor: "Collaborative online editing"
 references:
   - title: "Red Eclipse project README"
     url: "https://github.com/redeclipse/base/blob/c5cb47e48f192d993a0f98ef49347c886efd9cc0/Readme.md"

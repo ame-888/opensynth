@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Turn-based colonization strategy game"
+  # Image source: https://github.com/FreeCol/freecol/blob/v1.2.0/build/splash.jpg
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/freecol-infobox.webp"
+  imageAlt: "FreeCol title over a scene of sailing ships off a wooded shore"
+  caption: "The game's splash screen (FreeCol project)."
+  Genre: "Turn-based strategy"
+  Based on: "Colonization"
+  Objective: "Establish an independent nation"
 references:
   - title: "FreeCol project README"
     url: "https://github.com/FreeCol/freecol/blob/v1.2.0/README.md"

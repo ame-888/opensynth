@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Side-scrolling platform game"
+  # Image source: https://github.com/supertux/supertux.github.io/blob/a298bdb1d724963de36d689a8d004b4019ab8386/images/0_7_0/07-1.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/supertux-infobox.webp"
+  imageAlt: "Side-scrolling snowy level with an ice platform, trees, and blue sky"
+  caption: "A scene from SuperTux 0.7.0 (SuperTux Team)."
+  Genre: "Side-scrolling platformer"
+  Playable character: "Tux"
+  Mode: "Single-player and local multiplayer"
 references:
   - title: "SuperTux project README"
     url: "https://github.com/SuperTux/supertux/blob/v0.7.0/README.md"

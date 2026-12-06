@@ -15,6 +15,10 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Evolution simulation game"
+  Developer: "Revolutionary Games"
+  Genre: "Evolution simulation"
+  Engine: "Godot"
+  Stages: "Microbe and multicellular"
 references:
   - title: "Thrive project README"
     url: "https://github.com/Revolutionary-Games/Thrive/blob/v1.9.0/README.md"

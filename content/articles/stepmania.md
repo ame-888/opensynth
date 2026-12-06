@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Rhythm game and simulator"
+  # Image source: https://github.com/stepmania/stepmania/blob/v5.0.12/Manual/data/logo.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/stepmania-infobox.webp"
+  imageAlt: "StepMania wordmark in blue beveled lettering"
+  caption: "Logo from the StepMania manual (StepMania project)."
+  Genre: "Rhythm game"
+  Intended use: "Home and arcade"
+  Chart format: "SSC"
 references:
   - title: "StepMania project README"
     url: "https://github.com/stepmania/stepmania/blob/v5.0.12/README.md"

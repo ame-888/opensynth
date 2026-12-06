@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Multiplayer arena game"
+  # Image source: https://github.com/teeworlds/teeworlds/blob/0.7.5/datasrc/ui/gui_logo.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/teeworlds-infobox.webp"
+  imageAlt: "Teeworlds in yellow-orange lettering with the Jumping the Gun subtitle"
+  caption: "In-game logo (Teeworlds project)."
+  Original author: "Magnus Auvinen"
+  Genre: "Multiplayer arena shooter"
+  Modes: "Team deathmatch and capture the flag"
 references:
   - title: "Teeworlds project README"
     url: "https://github.com/teeworlds/teeworlds/blob/0.7.5/readme.md"

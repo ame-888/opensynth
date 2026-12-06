@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Space exploration and trading game"
+  # Image source: https://github.com/endless-sky/endless-sky.github.io/blob/26142313e628bc98e68e0f600d0527fded30d604/images/screenshots/earth.jpg
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/endless-sky-infobox.webp"
+  imageAlt: "A crescent Earth among several celestial bodies in the Endless Sky interface"
+  caption: "Earth in the game's graphical interface (Endless Sky project)."
+  Genre: "Space exploration sandbox"
+  Player activities: "Trade, passenger transport, combat, and exploration"
+  Setting: "Human and alien space"
 references:
   - title: "Endless Sky project README"
     url: "https://github.com/endless-sky/endless-sky/blob/v0.11.4/README.md"

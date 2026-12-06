@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Settlement-building strategy game"
+  # Image source: https://github.com/Widelands/widelands/blob/v1.3.1/data/templates/default/loadscreens/splash.jpg
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/widelands-infobox.webp"
+  imageAlt: "Widelands lettering above a sunset reflected on water"
+  caption: "Widelands loading screen (Widelands Development Team)."
+  Genre: "Settlement-building real-time strategy"
+  Influenced by: "The Settlers II"
+  Modes: "Single-player campaigns and multiplayer"
 references:
   - title: "Widelands project README"
     url: "https://github.com/widelands/widelands/blob/v1.3.1/README.md"

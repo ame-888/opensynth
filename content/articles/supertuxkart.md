@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Kart racing game"
+  # Image source: https://github.com/supertuxkart/stk-code/blob/1.5/data/gui/icons/logo.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/supertuxkart-infobox.webp"
+  imageAlt: "SuperTuxKart title in gray and orange lettering"
+  caption: "In-game logo (SuperTuxKart Team)."
+  Genre: "Arcade kart racing"
+  Modes: "Racing, story, and soccer"
+  Network play: "Online track voting"
 references:
   - title: "SuperTuxKart project README"
     url: "https://github.com/supertuxkart/stk-code/blob/1.5/README.md"

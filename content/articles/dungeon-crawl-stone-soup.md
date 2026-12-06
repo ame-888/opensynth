@@ -15,6 +15,15 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Roguelike dungeon crawler"
+  # Image source: https://github.com/crawl/crawl/blob/0.35.0/crawl-ref/source/dat/tiles/logo_cropped.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/dungeon-crawl-stone-soup-infobox.webp"
+  imageAlt: "Gold Dungeon Crawl lettering above the smaller Stone Soup subtitle"
+  caption: "Game logo from the graphical edition (Dungeon Crawl Stone Soup Development Team)."
+  Genre: "Roguelike"
+  Interfaces: "Graphical tiles and text console"
+  Objective: "Retrieve the Orb of Zot"
+  Availability: "Local and online"
 references:
   - title: "Dungeon Crawl Stone Soup project README"
     url: "https://github.com/crawl/crawl/blob/0.35.0/README.md"
@@ -24,6 +33,10 @@ references:
     url: "https://github.com/crawl/crawl/releases/tag/0.35.0"
     date: "2026-12-04"
     publisher: "Dungeon Crawl Stone Soup development team"
+  - title: "Crawl Quick-Start Guide"
+    url: "https://github.com/crawl/crawl/blob/0.35.0/crawl-ref/docs/quickstart.md"
+    date: "2026-12-04"
+    publisher: "Linley Henzell and the Dungeon Crawl Stone Soup Development Team"
 ---
 
 ***Dungeon Crawl Stone Soup*** is a roguelike about dungeon exploration, combat, and magic. Characters develop different skills and can worship gods, and the game is playable in graphical and terminal forms.
@@ -31,6 +44,10 @@ references:
 ## Character choices
 
 Characters are differentiated by their skills, species, and backgrounds. Deities form another part of the character system, making allegiance one of the choices available during a game. The project distributes a graphical interface with tiles and a console interface, and supporters also maintain servers for browser or terminal play.[1][2]
+
+## Dungeon exploration
+
+The main quest sends the player into the Dungeon to retrieve the Orb of Zot. The layout changes between games, and the map distinguishes currently visible terrain from places the character has already explored. The graphical display uses a character sprite, while the console version represents the player with an at sign.[3]
 
 ## The Winds of Chaos
 

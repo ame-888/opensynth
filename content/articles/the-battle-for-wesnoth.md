@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Turn-based tactical strategy game"
+  # Image source: https://github.com/wesnoth/wesnoth/blob/b4b3c054/fastlane/metadata/android/en-US/images/phoneScreenshots/wesnoth-5.jpg
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/the-battle-for-wesnoth-infobox.webp"
+  imageAlt: "Hexagonal battlefield showing fields, trees, mountains, and a settlement, with a character portrait at the bottom"
+  caption: "Gameplay from the Android distribution materials (The Battle for Wesnoth Project)."
+  Genre: "Turn-based tactical strategy"
+  Setting: "Fantasy world"
+  Modes: "Single-player, online multiplayer, and local hotseat"
 references:
   - title: "The Battle for Wesnoth project README"
     url: "https://github.com/wesnoth/wesnoth/blob/1.18.0/README.md"

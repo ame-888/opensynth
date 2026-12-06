@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Roguelike dungeon crawler"
+  # Image source: https://github.com/00-Evan/shattered-pixel-dungeon/blob/v4.0.3/metadata/en-US/images/icon.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/shattered-pixel-dungeon-infobox.webp"
+  imageAlt: "A pixel-art green treasure chest with gold trim and a keyhole"
+  caption: "Application icon (Shattered Pixel)."
+  Genre: "Roguelike dungeon crawler"
+  Based on: "Pixel Dungeon by Watabou"
+  Platforms: "Android, iOS, and desktop"
 references:
   - title: "Shattered Pixel Dungeon project README"
     url: "https://github.com/00-Evan/shattered-pixel-dungeon/blob/v4.0.3/README.md"

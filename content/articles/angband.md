@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Roguelike dungeon adventure"
+  # Image source: https://github.com/angband/angband/blob/4.2.6/screenshots/game.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/angband-infobox.webp"
+  imageAlt: "An Angband dungeon drawn with text characters, beside a panel of character statistics"
+  caption: "A dungeon and the character display (Angband Development Team)."
+  Genre: "Roguelike dungeon adventure"
+  Objective: "Defeat Morgoth on dungeon level 100"
+  Related game: "NetHack"
 references:
   - title: "Angband 4.2.6 project README"
     url: "https://github.com/angband/angband/blob/4.2.6/README.md"

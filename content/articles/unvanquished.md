@@ -15,6 +15,14 @@ lastUpdated: "2026-12-05"
 featured: false
 infobox:
   subtitle: "Team-based arena game"
+  # Image source: https://github.com/Unvanquished/Unvanquished/blob/v0.56.0/pkg/unvanquished_src.dpkdir/ui/assets/logos/fuzzy_blue.png
+  # Low-resolution editorial illustration of the subject. Credit in caption.
+  image: "/images/articles/unvanquished-infobox.webp"
+  imageAlt: "Turquoise Unvanquished emblem and lettering"
+  caption: "Unvanquished emblem from the game interface (Unvanquished project)."
+  Genre: "Team-based arena game"
+  Factions: "Humans and aliens"
+  Engine: "Dæmon"
 references:
   - title: "Unvanquished project README"
     url: "https://github.com/Unvanquished/Unvanquished/blob/v0.56.0/README.md"
