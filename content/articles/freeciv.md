@@ -4,7 +4,7 @@ slug: "freeciv"
 summary: "An open-source empire-building strategy game with configurable rulesets and separate clients and servers."
 category: "Culture & Media"
 subcategory: "Video Games"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Touchstone"
 tags:
   - "Turn-Based Strategy"
@@ -14,15 +14,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Empire-building strategy game"
-  # Image source: https://github.com/freeciv/freeciv-web/blob/c19ce060fadc99663f8aba3652ca94b07174467c/freeciv-web/src/main/webapp/images/freeciv-fp-screenshot.png
-  # Low-resolution editorial illustration of the subject. Credit in caption.
   image: "/images/articles/freeciv-infobox.webp"
   imageAlt: "Freeciv-web map with terrain tiles, cities, and the browser game's interface"
   caption: "Freeciv-web, the browser edition of Freeciv (Freeciv-web project)."
-  Genre: "Empire-building strategy"
-  Rules: "Configurable rulesets"
-  Architecture: "Separate client and server"
+  imageCredit: "Freeciv-web project"
+  imageSource: "https://github.com/freeciv/freeciv-web/blob/c19ce060fadc99663f8aba3652ca94b07174467c/README.md"
+  subtitle: "Open-source turn-based strategy game"
+  Design influence: "Sid Meier’s Civilization series"
+  Core system: "Cities, technology, trade and competition"
+  Interfaces: "Desktop clients and Freeciv-web"
+  Rules: "Server-selected rulesets"
 references:
   - title: "Freeciv project README"
     url: "https://github.com/freeciv/freeciv/blob/R3_1_0/README.md"
@@ -38,24 +39,18 @@ references:
     publisher: "Freeciv-web project"
 ---
 
-***Freeciv*** is an open-source empire-building strategy game inspired by human history. Its rulesets define the options available for cities and units and can be customized.
+***Freeciv*** is a free and open-source turn-based strategy game inspired by Sid Meier's *Civilization* games. Players guide societies that found cities, research technologies and interact with neighboring powers. A central feature is the separation of game rules from the client through which players see and control a match.
 
-## Rulesets
+## Building a society
 
-Players found cities, gather resources, and organize a government and military. The same game includes several sets of rules that change how these systems work.[1][3]
+Players choose sites for cities, assign production and decide which advances to research. Terrain and resources affect what nearby settlements can produce. Roads, diplomacy and trade can change that picture over a longer period. A decision to research one technology can make a useful improvement available while delaying another, giving different priorities to otherwise similar starting positions.[1][2]
 
-Version 3.1 rebalanced the civ2civ3 ruleset and gave authors more options for writing their own. Changes to the supplied rulesets also affected how units interact with their surroundings. In the default rules for huts, for example, an encounter can reveal surrounding terrain. Submarines were assigned a separate layer of visibility.[1][2]
+A city's position has effects that can outlast the turn on which it was founded. A settlement near suitable terrain can generate different resources from one chosen primarily to claim territory. Other players' actions and the rules for exchange create further choices. That makes the location of a new city a long-term decision as well as a way to add production on the next turn.[1][2]
 
-## Clients and servers
+## Rulesets and clients
 
-Freeciv separates the client interface from the server that runs a game. Version 3.1 added Qt 6 and GTK 4 clients. Many older saved games can be loaded in 3.1, but 3.0 and 3.1 clients and servers cannot be mixed in multiplayer.[2]
+A ruleset can define technologies, unit capabilities or costs and the relationships between them. The Freeciv server runs those rules, receives player actions and advances the game. Clients handle input and display. This allows users to play through several graphical interfaces, and Freeciv-web provides a browser-based implementation. Whether two players can share a game depends on the compatibility of the client, server and rules being used.[1][2][3]
 
-Freeciv-web connects the Freeciv server to a browser client. The web project provides a two-dimensional isometric view and a three-dimensional WebGL view. The server is distributed under the GNU General Public License and the web client under the GNU Affero General Public License.[3]
+## Versions and continuity
 
-## From settlement to empire
-
-Cities compete for territory and put surrounding resources to use. New technologies can change what a city can construct and which actions units can perform. The turn structure lets a player plan the relationship between exploration, growth and defense, and changes in the rules can shift the importance of each. The available rulesets therefore offer more than a different set of graphics for the same strategy.[1][2]
-
-## Multiple interfaces
-
-The server maintains the state of the match, while a client presents the map and choices to the player. Players can use different supported desktop interfaces with the same server-side rules. Freeciv-web makes a similar separation with a browser client. Client availability, protocol compatibility and the ability to load rules and saved games are related but distinct concerns when moving a match between versions.[1][2][3]
+The 3.1 release notes describe both rule changes and work on the editor and client behavior. These changes matter differently to players. A new convenience in the interface can make existing rules easier to use, while changing how a government, unit or technology works can alter strategic choices. Game setup and saved matches therefore carry an implicit dependency on the ruleset and version that produced them. This flexibility is one reason a description of “standard” play needs enough context to identify how the match was set up.[1][2][3]

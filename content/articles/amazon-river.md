@@ -4,7 +4,7 @@ slug: "amazon-river"
 summary: "The Amazon River is a major river of northern South America. Its watershed extends from the Andes across tropical lowlands to the Atlantic Ocean and includes much of the Amazon Rainforest."
 category: "Geography & Places"
 subcategory: "Natural Features"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Rivers"
@@ -13,10 +13,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "River"
-  Continent: "[[South America]]"
-  Outlet: "Atlantic Ocean"
-  Basin: "Amazon Basin"
+  image: "/images/articles/amazon-river-illustration.webp"
+  imageAlt: "Satellite view of dark and muddy rivers meeting near Manaus"
+  caption: "The Rio Negro and the Solimões meet near Manaus. The differently colored waters run side by side downstream."
+  imageCredit: "Mike Carlowicz, NASA Earth Observatory · Public domain"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Manaus_ali_2012169_highres.jpg"
+  subtitle: "South American river"
+  Main direction: "From the Andes toward the Atlantic"
+  Upper Brazil name: "Solimões"
+  Major tributaries: "Negro and Madeira"
+  Notable confluence: "Meeting of Waters, near Manaus"
 references:
   - title: "Natural Earth river and lake centerlines"
     url: "https://github.com/nvkelso/natural-earth-vector/blob/ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_110m_rivers_lake_centerlines.geojson"
@@ -30,22 +36,24 @@ references:
     url: "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00089/index.cnxml"
     date: "2026-05-05"
     publisher: "OpenStax"
+  - title: "Flooding near Manaus, Brazil"
+    url: "https://science.nasa.gov/earth/earth-observatory/flooding-near-manaus-brazil-39359/"
+    date: "2012-06"
+    publisher: "NASA Earth Observatory"
 ---
 
-The **Amazon River** is a major river of northern [[South America]]. Its watershed extends from the [[Andes]] across tropical lowlands to the Atlantic Ocean and includes much of the [[Amazon Rainforest]].
+The **Amazon River** crosses northern [[South America]] from river systems in the [[Andes]] to the Atlantic Ocean. Its basin includes a much larger network of tributaries and floodplains. The river's level and visible width vary considerably through the year.
 
-## Course
+## The main channel
 
-The river system collects water from numerous tributaries. It flows generally east through the lowlands of northern Brazil, where the principal channel is called Amazonas, and reaches the Atlantic near the island of Marajó.[1]
+Flow from the Andean headwaters passes through Peru and into Brazil. In Brazil, the name Solimões is used upstream of the confluence with the Negro near Manaus. There the dark water of the Negro and the lighter, sediment-rich water of the Solimões can be seen running side by side before they mix. The Madeira joins farther downstream. Which source is chosen as the start of the main channel affects estimates of the total length.[1][4]
 
-## Basin
+## Flood pulse
 
-The Amazon basin contains a large area of tropical forest and supports Indigenous communities whose livelihoods involve its waterways and forest resources. Agricultural expansion and cattle ranching have also changed land cover in parts of the basin.[2][3]
+Rainfall over the basin and the time it takes water to arrive from different tributaries produce a seasonal rise and fall. Near Manaus the highest water spreads into low-lying land around the main channel and tributaries. NASA satellite images of the 2012 flood show the change in the area covered by water. Such a view records connected water in the channel, lakes and flooded ground, so a river's width on a flood image does not describe its normal channel at low water.[2][4]
 
-## Tributaries and main channel
-
-Water reaching the Amazon comes from a network of tributaries that extends across several countries. Andean headwaters descend into the lowlands, where wide channels carry water toward the Atlantic. The river’s form reflects the accumulation of tributary flows over a very large area. The main channel and the network around it together shape the distribution of travel routes and settlements within the basin.[1][3]
+Floodplains can store part of a year's high water, while channels carry the rest downstream. Vegetated areas that look separate during low water can be linked in wet seasons. Images taken in different seasons can show floodwaters connecting channels, lakes and the main river.[2][4]
 
 ## River and forest
 
-Travel by water connects communities in parts of the basin where the land is heavily forested. Rivers provide access to fishing and to places where crops can be grown or exchanged. Changes in land use, including clearing for agriculture and ranching, affect forest cover over areas that drain to the same system. The river basin is therefore a geographical unit that links processes beyond the banks of the main channel.[1][2][3]
+The river and the [[Amazon rainforest]] are related geographic features. The basin is defined by where rain and streams ultimately drain, while the forest's distribution also depends on soils, climate, and land use. Settlement and transport have long followed navigable channels, and communities use stretches of the floodplain differently as water rises and recedes. Early human occupation and subsequent changes in land use belong to this longer relationship between the river system and the people living within it.[2][3]

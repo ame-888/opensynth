@@ -4,7 +4,7 @@ slug: "alexandria"
 summary: "Alexandria is a Mediterranean port city in Egypt founded by Alexander the Great. Under the Ptolemaic dynasty it became the capital of Egypt and a major center of commerce and scholarship."
 category: "Geography & Places"
 subcategory: "Cities & Landmarks"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Egypt"
@@ -14,10 +14,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "City"
-  Country: "Egypt"
-  Coast: "Mediterranean Sea"
-  Founder: "Alexander the Great"
+  image: "/images/articles/alexandria-illustration.webp"
+  imageAlt: "The stone Citadel of Qaitbay beside the Mediterranean"
+  caption: "The Citadel of Qaitbay stands near the entrance to Alexandria's Eastern Harbour."
+  imageCredit: "ChasingMeToo · CC BY-SA 4.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Citadel_Qaitbay_Alexandria.jpg"
+  subtitle: "Mediterranean port city in Egypt"
+  Founded: "331 BCE by Alexander the Great"
+  Ancient role: "Capital of Ptolemaic Egypt"
+  Historic landmarks: "Pharos lighthouse and ancient Library"
+  Modern institution: "Bibliotheca Alexandrina"
 references:
   - title: "The Hellenistic Era"
     url: "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00134/index.cnxml"
@@ -31,22 +37,24 @@ references:
     url: "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59763/index.cnxml"
     date: "2026-07-21"
     publisher: "OpenStax"
+  - title: "Alexandria, Ancient Remains and the New Library"
+    url: "https://whc.unesco.org/en/tentativelists/1822/"
+    date: "2003"
+    publisher: "UNESCO World Heritage Centre"
 ---
 
-**Alexandria** is a Mediterranean port city in Egypt founded by Alexander the Great. Under the Ptolemaic dynasty it became the capital of Egypt and a major center of commerce and scholarship.
+**Alexandria** is a port city on Egypt's Mediterranean coast. Alexander the Great founded it in 331 BCE. It became the principal city of Ptolemaic Egypt and a center of trade and scholarship. The modern city remains a major port and contains archaeological sites from several periods of its history.
 
-## Foundation and trade
+## Building a capital
 
-Alexander founded the city during his conquest of Egypt in the fourth century BCE. Its location near the western side of the Nile Delta connected Egyptian inland trade with the Mediterranean. Its harbor and lighthouse served maritime traffic, while the city grew as a center of government under Alexander's successors.[1][2]
+The city was built near the western edge of the Nile Delta. Its Mediterranean harbors gave the Ptolemies a way to connect Egypt with cities around the sea. The island of Pharos and the works linking it to the city helped shelter the harbor. The great lighthouse on Pharos became famous in antiquity. Its role as a landmark reflected the importance of navigation to a city dependent on maritime trade.[1][2][4]
 
-## Scholarship
+The Ptolemaic court governed a population connected to Egypt and to the wider Greek-speaking Mediterranean. Grain and other products could move through the port while people and books arrived from elsewhere. The court, the trade routes and the scholarly institutions shaped different aspects of the city. Their proximity helps explain why accounts of ancient Alexandria often treat scholarship and commerce together.[1][2][4]
 
-The royal library and museum made Alexandria a center of Hellenistic learning. During the Roman period, scholars continued to work in the city. The second-century astronomer [[Ptolemy]] compiled the *Almagest* there.[1][3]
+## The library and scholarship
 
-## Ptolemaic capital
+The Library and the associated Mouseion developed under Ptolemaic patronage. They supported scholarly work on texts, mathematics and astronomy. Eratosthenes, associated with the library, estimated Earth's circumference by comparing solar angles at different locations. The city's role in scholarship depended on people working with collections and observations over time. The ancient institution's decline is therefore a separate question from the survival of any particular collection or building.[1][3][4]
 
-Alexander’s successors made Alexandria the center of a monarchy ruling Egypt and linked to the wider Greek-speaking world. The city lay between the Mediterranean and the Egyptian interior. Its position gave it access to traffic carrying grain and other goods, while the harbor linked shipping to government and trade. The lighthouse on Pharos marked the approach to those waters and became a familiar symbol of the ancient port.[1][2]
+## Archaeology and the modern city
 
-## Libraries and scholarship
-
-The royal Museum supported scholars and their work, and the library assembled written material from beyond Egypt. Collection and study could occur together because the institution provided scholars with access to texts and the patronage needed to work on them. The tradition lasted through political changes. Ptolemy’s work in Roman Alexandria is an example of research carried on after the Ptolemaic dynasty ended.[1][3]
+Greek and Roman remains survive in the built-up city and in waters near the coast. The area around the former lighthouse is now marked by the Qaitbay citadel. Egypt included ancient remains and the new Bibliotheca Alexandrina in a World Heritage tentative-list submission. The new library, opened in 2002, is a modern institution near the eastern harbor. Its reference to the ancient library is part of the city's public memory as well as part of its modern architectural landscape.[2][4]

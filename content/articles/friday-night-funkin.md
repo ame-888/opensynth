@@ -4,7 +4,7 @@ slug: "friday-night-funkin"
 summary: "A rhythm game created for Ludum Dare 47 using HaxeFlixel, with a browser demo and tools for editing charts."
 category: "Culture & Media"
 subcategory: "Video Games"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Cult Classic"
 tags:
   - "Rhythm Games"
@@ -14,16 +14,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Rhythm game"
-  # Image source: https://github.com/FunkinCrew/Funkin/blob/v0.8.6/docs/readme_images/FNF_logo.png
-  # Low-resolution editorial illustration of the subject. Credit in caption.
   image: "/images/articles/friday-night-funkin-infobox.webp"
   imageAlt: "Friday Night Funkin' title in pink and white graffiti-style lettering"
   caption: "Logo from the game's official materials (The Funkin' Crew)."
-  Genre: "Rhythm game"
-  Origin: "Ludum Dare 47"
-  Framework: "HaxeFlixel"
-  Platforms: "Browser, Windows, macOS, and Linux"
+  imageCredit: "The Funkin' Crew"
+  imageSource: "https://ninja-muffin24.itch.io/funkin"
+  subtitle: "Independent rhythm game"
+  Developer: "Funkin’ Crew"
+  Public beginnings: "2020 game jam prototype"
+  Main system: "Match timed directional notes"
+  Distribution: "Web and downloadable development builds"
 references:
   - title: "Friday Night Funkin' project README"
     url: "https://github.com/FunkinCrew/Funkin/blob/v0.8.6/README.md"
@@ -37,26 +37,24 @@ references:
     url: "https://github.com/FunkinCrew/Funkin/blob/v0.8.6/source/funkin/play/PlayState.hx"
     date: "2026-08-12"
     publisher: "The Funkin' Crew"
+  - title: "Friday Night Funkin’"
+    url: "https://ninja-muffin24.itch.io/funkin"
+    date: "2020 release"
+    publisher: "Funkin’ Crew via itch.io"
 ---
 
-***Friday Night Funkin'*** is a rhythm game created using HaxeFlixel for Ludum Dare 47. The game presents songs as duels with separate sequences of notes for the player and the opponent.
+***Friday Night Funkin'*** is an independent rhythm game developed by the Funkin' Crew. It began as a 2020 game-jam project and reached a wider audience as a browser game. Its characters perform musical duels in which players match incoming directional notes to a soundtrack.
 
-## Game jam origins
+## Notes and timing
 
-The developers identify Ludum Dare 47 as the event for which they built the game and credit the Newgrounds community as an influence on the project. They link to a playable demo on Newgrounds and downloadable demo builds for Windows, macOS, and [[Linux]]. Their documentation credits both programmers and contributors responsible for the game's art and music.[1]
+A song is paired with a chart of timed notes. Prompts are displayed in directional lanes, matching controls the player presses as a note reaches the target position. The chart sets the sequence and timing of the notes the player must hit. The game can use the accuracy of a hit, whether a note was missed, and the performance over a series of notes to track score and progress.[1][3][4]
 
-## Rhythm duels
+## Songs and episodes
 
-During a song, the game reads a chart and assigns its notes to the opponent or the player. The player responds to the notes in time with the music. Missing notes affects the score and health, while sustaining a held note can earn additional points as it is played.[3]
+The game's story mode groups musical confrontations into weeks, while free play gives more direct access to available songs. The view alternates between character performance and the display of notes. Changes in appearance or opponent alter the presentation, while the chart controls the practical timing challenge. The song and difficulty identify which chart a score came from.[1][2][3][4]
 
-## Chart editing
+## Public development
 
-Song charts and their metadata can be edited inside the game. The 0.8.6 notes describe changes to the Chart Editor, including the addition of album and sticker-pack metadata fields and more predictable ordering when the editor exports chart data. The same release addressed the naming of exported vocal tracks. The developers maintain separate documentation for people who want to create modifications.[1][2]
+The project was distributed publicly as development continued. Its accessible version and available game code made it a starting point for community-created charts and mods. Some mods use the original game logic and add songs or art, while others adapt the code to introduce additional behavior. The official release notes document changes to underlying features as well as content. Versions can consequently differ in editing tools and support for community work.[1][2][3]
 
-## Scoring a chart
-
-A song’s chart determines the lane and time assigned to individual notes and which side of the duel responds to them. The game judges a player’s input by how closely it matches the expected time. A sustained note also asks the player to hold an input beyond its initial press. Missing notes can end the song early when the character’s health runs out, so the meter reflects continuity through the pattern as well as success on isolated notes.[3]
-
-## Modding
-
-A custom song requires a chart in addition to recordings and relevant artwork. The chart editor gives a creator a way to adjust note positions and determine which performer receives a phrase. The open project code and the separate guidance for modifications allow users to work on new material independently of the main project’s releases.[1][2]
+In the project's source, the play state handles the relationship between a chart and events during a song. This separates the implementation of a hit or a miss from the representation of any particular performance. Modding can therefore touch the chart, the music or the way the underlying game interprets input. Those levels of change account for the variety of work grouped under the community's use of “mod.”[1][2][3]

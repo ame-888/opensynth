@@ -4,7 +4,7 @@ slug: "rapa-nui-national-park"
 summary: "Rapa Nui National Park on Easter Island preserves moai, ceremonial platforms, and their surrounding archaeological landscape."
 category: "Geography & Places"
 subcategory: "Cities & Landmarks"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Rapa Nui"
@@ -13,31 +13,40 @@ tags:
   - "World Heritage"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  image: "/images/articles/rapa-nui-national-park-illustration.webp"
+  imageAlt: "Moai standing on the stone platform at Ahu Tongariki"
+  caption: "The moai at Ahu Tongariki stand on a ceremonial platform on the southeastern coast of Rapa Nui."
+  imageCredit: "Sadarama · CC BY-SA 4.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Moai_in_Ahu_Tongariki.jpg"
+  subtitle: "Cultural World Heritage site"
+  Location: "Rapa Nui, Chile"
+  UNESCO inscription: "1995"
+  Landmarks: "Rano Raraku, Ahu Tongariki and Orongo"
+  Signature monuments: "Moai on ceremonial platforms"
 references:
   - title: "Rapa Nui National Park"
     url: "https://whc.unesco.org/en/list/715/"
     date: "1995"
     publisher: "UNESCO World Heritage Centre"
+  - title: "Rapa Nui National Park"
+    url: "https://www.conaf.cl/parque_nacionales/parque-nacional-rapa-nui/"
+    date: "Accessed 2026-12-06"
+    publisher: "Corporación Nacional Forestal"
 ---
 
-**Rapa Nui National Park** protects the archaeological landscape of Rapa Nui, also known as Easter Island, in the southeastern Pacific. Its sites include stone figures called moai, the ceremonial platforms associated with them, and the quarry where many were carved.
+**Rapa Nui National Park** protects much of the archaeological landscape of Rapa Nui, also known as Easter Island, in Chile. Its best-known monuments are monumental stone figures called *moai* and the platforms, or *ahu*, on which many were erected. The park also preserves quarries, rock carvings and ceremonial places.
 
-## Moai and platforms
+## Making the monuments
 
-Polynesian settlers developed a tradition of carving large anthropomorphic statues. Many surviving moai were carved from volcanic tuff at Rano Raraku, where statues remain in different stages of completion. Completed statues were transported to sites around the island, including stone ceremonial platforms called ahu.[1]
+The quarry of Rano Raraku contains figures in different stages of work, from unfinished carving in the rock to statues standing outside the quarry. Many moai across the island are made of volcanic tuff. Some received separate topknots carved from red scoria. The distribution of quarry sites and platforms makes it possible to study how resources and labor were organized across the island. The precise ways figures were transported are a subject of investigation.[1][2]
 
-## Cultural landscape
+The statues are only one part of what quarry and platform sites preserve. Tool marks and unfinished figures document how work progressed, and platforms show where sculptures were placed in relation to other structures. The evidence available at a quarry answers questions about manufacture. The evidence at an ahu also concerns the completed figure's role in a set of buildings and views.[1][2]
 
-The park also includes ruins of dwellings and evidence of ways the island’s inhabitants adapted the land for cultivation. The setting preserves relationships among the sites where statues were made, the places where they stood, and settlements. UNESCO inscribed the park on the World Heritage List in 1995.[1]
+## The ahu landscape
 
-## Production
+Many *ahu* lie near the coast. The statues on them commonly face inland, toward areas where communities lived. At Ahu Tongariki, the restored line of moai gives a view of how a group of statues was placed across a large platform. Fallen figures, smaller platforms and construction features elsewhere show that such complexes had varied histories of construction and use.[1][2]
 
-Rano Raraku is a volcanic crater where sculptors worked on figures cut from the rock. The presence of partly carved statues gives evidence of stages in their manufacture. Moving a finished statue from the quarry and setting it on a platform were further stages of work. The park includes examples at the quarry, along routes and at ceremonial sites in other parts of the island.[1]
+## Orongo and protection
 
-## Ceremonial sites
-
-The platforms varied in construction and size. At some sites, rows of figures stood on a single platform facing inland toward the associated community. Ceremonial sites can also preserve other evidence of the organization of settlement, including the relationships between gathering places, dwellings and land used for production. They situate the familiar individual statues in a wider built landscape.[1]
-
-## Orongo
-
-The park also includes Orongo, a ceremonial village on the edge of the Rano Kau crater. Stone houses and carved designs record practices associated with the Birdman ceremony. This material documents another part of the island’s ceremonial history alongside the platforms and statues. Its position on a crater rim illustrates another way that a volcanic landform shaped an inhabited site.[1]
+Orongo is a ceremonial village beside the Rano Kau crater. Its stone buildings and carvings are associated with the birdman tradition, which belongs to a different phase of ceremonial life from much of the moai construction. The variety of sites helps explain why UNESCO inscribed a cultural landscape in 1995. The protected area includes linked places that document several parts of Rapa Nui history.[1][2]

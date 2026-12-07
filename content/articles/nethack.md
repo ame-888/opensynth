@@ -4,7 +4,7 @@ slug: "nethack"
 summary: "A dungeon exploration game descended from Hack and Rogue, centered on a quest for the Amulet of Yendor."
 category: "Culture & Media"
 subcategory: "Video Games"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Touchstone"
 tags:
   - "Roguelikes"
@@ -14,15 +14,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Roguelike dungeon crawler"
-  # Image source: https://github.com/NetHack/NetHack/blob/NetHack-5.0.0_Released/sys/windows/vs/Images/SplashScreen.scale-100.png
-  # Low-resolution editorial illustration of the subject. Credit in caption.
   image: "/images/articles/nethack-infobox.webp"
   imageAlt: "Blue shield on the NetHack Windows splash graphic"
   caption: "Windows splash screen (NetHack DevTeam)."
-  Genre: "Roguelike dungeon exploration"
-  Predecessors: "Hack and Rogue"
-  Objective: "Retrieve the Amulet of Yendor"
+  imageCredit: "NetHack DevTeam"
+  imageSource: "https://github.com/NetHack/NetHack/blob/NetHack-5.0.0_Released/README"
+  subtitle: "Open-source dungeon roguelike"
+  Predecessor: "Hack"
+  Quest object: "Amulet of Yendor"
+  Character choices: "Role, race and alignment"
+  End goal: "Retrieve and offer the Amulet"
 references:
   - title: "NetHack 5.0.0 Guidebook"
     url: "https://github.com/NetHack/NetHack/blob/NetHack-5.0.0_Released/doc/Guidebook.mn"
@@ -32,22 +33,24 @@ references:
     url: "https://github.com/NetHack/NetHack/blob/NetHack-5.0.0_Released/README"
     date: "2026-05-02"
     publisher: "NetHack DevTeam"
+  - title: "NetHack License History"
+    url: "https://ww2.nethack.org/download/LICENSE_HISTORY.html"
+    date: "Accessed 2026-12-06"
+    publisher: "NetHack DevTeam"
 ---
 
-***NetHack*** is a dungeon exploration game descended from *Hack* and *Rogue*. The player explores a newly generated dungeon in search of the Amulet of Yendor.
+***NetHack*** is an open-source roguelike descended from *Hack*. The player explores a procedurally generated dungeon in search of the Amulet of Yendor. It is known for the number of ways its objects, creatures and places can interact under the same set of rules.
 
-## The dungeon
+## Entering the dungeon
 
-The guidebook describes the goal as retrieving the Amulet of Yendor and escaping the dungeon. The player starts by choosing a character, and the dungeon is laid out anew for the adventure. Exploration involves identifying the characters, items, and terrain indicated on the map, with the same display supporting both movement and encounters.[1]
+A choice of role, race and alignment determines early abilities, belongings and other conditions. The dungeon contains connected levels, special branches and places with their own constraints. Supplies such as food and a source of light affect what a character can attempt. A monster or an object may matter as much for how it changes another situation as for its immediate value in an encounter.[1]
 
-## Version 5.0
+## Learning object behavior
 
-The development team identifies *Hack* and *Rogue* as predecessors of NetHack and describes 5.0 as a continuation of the 3.6 line. The update changed both the build process and when some data files are read. Lua text replaced earlier build-time processing of dungeon and level descriptions and quest text, moving their processing into the game while it runs.[2]
+Many objects have properties that are not obvious until the player identifies or uses them. Items can be blessed, uncursed or cursed, which may affect their behavior. Parts of the game reward understanding those interactions, since an object that is dangerous to use under one condition can be useful under another. Normally death ends a run. Knowledge of the rules carries from one character to the next, even while discoveries about a randomly generated dungeon have to be made again.[1][2]
 
-## Character and inventory
+The guidebook treats activities such as prayer and using an unattended item as actions with effects that depend on the surrounding game state. This is one reason descriptions often emphasize interactions over the length of a map. A feature noticed during an unsuccessful run may become a tool for solving a problem in a later run, even when the two dungeons have few locations in common.[1][2]
 
-The selected role affects which equipment and powers are available at the beginning. In the dungeon, the player finds objects whose properties may need to be identified before their use is clear. Potions, scrolls, tools and food can affect survival in different ways. A useful action can depend on combining what the character knows about an object with what is happening on the current level.[1]
+## The route to ascension
 
-## Routes through the dungeon
-
-The main route leads deeper, with additional branches and special levels offering their own encounters. The objective includes bringing the amulet back, so the direction of travel changes after it is obtained. Characters are lost when a run ends in death, giving discovery and retreat consequences across the rest of that game. Familiarity with the rules can carry into a new attempt even though the layout changes.[1][2]
+Finding the Amulet is part of the objective. To finish the game, the character has to carry it out through changing conditions and offer it on the Astral Plane. Later stages thus depend on resources and decisions made throughout the earlier dungeon. The public guidebook makes the objectives and controls available, but the details of a run still depend on the version, the character and generated levels. The development and licensing record reflects the project's long history of maintenance after its origins in Hack.[1][2][3]

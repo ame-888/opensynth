@@ -4,7 +4,7 @@ slug: "quantum-mechanics"
 summary: "Quantum mechanics is the branch of physics that describes the behavior of matter and radiation at atomic and subatomic scales. It uses states and probabilities to describe measurements and explains why certain quantities, such as the energies of bound electrons, occur in discrete values."
 category: "Science & Nature"
 subcategory: "Physics & Astronomy"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Cornerstone"
 tags:
   - "Physics"
@@ -13,9 +13,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Physical theory"
-  Scope: "Matter and radiation at quantum scales"
-  Applications: "Atomic structure and spectroscopy"
+  image: "/images/articles/quantum-mechanics-illustration.webp"
+  imageAlt: "Schematic graph of alternating peaks and troughs in a double-slit pattern"
+  caption: "An idealized double-slit pattern shows where repeated detections would cluster on a screen."
+  imageCredit: "OpenSynth diagram, based on OpenStax"
+  imageSource: "https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions"
+  subtitle: "Physical theory of matter and radiation"
+  Central objects: "States, observables and probabilities"
+  Early examples: "Atomic spectra and the photoelectric effect"
+  Mathematical evolution: "Schrödinger equation"
+  Characteristic phenomenon: "Interference of probability amplitudes"
 references:
   - title: "Electromagnetic Energy"
     url: "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68729/index.cnxml"
@@ -25,26 +32,24 @@ references:
     url: "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68733/index.cnxml"
     date: "2026-11-12"
     publisher: "OpenStax"
+  - title: "Wave Functions"
+    url: "https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions"
+    date: "2016"
+    publisher: "OpenStax University Physics Volume 3"
 ---
 
-**Quantum mechanics** is the branch of physics that describes the behavior of matter and radiation at atomic and subatomic scales. It uses states and probabilities to describe measurements and explains why certain quantities, such as the energies of bound electrons, occur in discrete values.
+**Quantum mechanics** is the part of physics that describes matter and radiation through quantum states and specifies probabilities for the results of measurements. It accounts for the structure of atoms and for effects such as interference in experiments involving individual particles.
 
-## Origins
+## Historical problems
 
-Experiments on radiation, the photoelectric effect and atomic spectra exposed limits in classical models. The hypothesis that light exchanges energy in discrete amounts and that matter can show wave behavior led to a new account of particles and radiation.[1][2]
+Early quantum ideas addressed ways classical physics did not match measurements of atoms and light. The photoelectric effect linked the energy transferred to a material to the frequency of light. The sharp lines in atomic emission spectra occur at particular wavelengths. Discrete changes between energy levels accounted for such lines and motivated a theory in which energy and other measured quantities could be limited to particular values under particular conditions.[1][2]
 
-## Atomic structure
+## States and outcomes
 
-A wave function describes the quantum state of an electron. Its squared magnitude gives a probability density for position measurements. Atomic orbitals express these distributions, and their allowed energies help explain the spectra emitted and absorbed by atoms.[2]
+A wave function describes a quantum state in a common representation. Its magnitude, used according to a probability rule, predicts where a result such as the detection of a particle may be obtained. Its evolution in a given system can be described by the Schrödinger equation. The state is not simply a classical description of a particle following one known path. The same state can be used to compute the distribution of results over repetitions of a preparation and measurement.[2][3]
 
-## Light and matter
+The mathematical description also distinguishes which quantity is being measured. A state sharply localized in one position has a broad spread of possible momentum values. That relationship concerns the predicted distributions for a state and is not just a statement about how carefully an instrument has been made. Changing the preparation changes the distributions available for comparing these measurements.[2][3]
 
-The photoelectric effect helped establish that light exchanges energy in units related to its frequency. At the same time, experiments on matter showed phenomena such as diffraction that are associated with wave behavior. The success of both kinds of description led to a theory in which wave-like states and discrete measurement results are part of the same framework.[1][2]
+## Interference and structure
 
-## States and measurements
-
-A quantum state provides the information used to calculate probabilities for measurements. For bound electrons, solutions to the quantum description give discrete energies. An atomic orbital describes a distribution associated with an electron state. This representation lets the electron have a range of possible measured positions while the atom has well-defined energy levels in its stationary states.[2]
-
-## Atomic spectra
-
-Transitions between energy levels can produce or absorb light at particular frequencies. The resulting lines provide an experimental way to test models of a given atom. The association between photon energy and frequency links observations of a spectrum to the energy difference between the relevant states, forming one of the earliest connections between the quantum description and measured properties of matter.[1][2]
+When alternatives contribute to one outcome, their probability amplitudes can combine with different phases. Their contributions reinforce or cancel, as in interference patterns observed in double-slit experiments. Individual particles appear as single spots. The interference pattern emerges after many detections. For a bound electron in an atom, the allowed states and energies give another use of the same formalism. Differences in energy help predict the wavelengths appearing in atomic spectra.[1][2][3]

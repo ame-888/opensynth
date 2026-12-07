@@ -4,7 +4,7 @@ slug: "nasa"
 summary: "NASA, the National Aeronautics and Space Administration, is a United States government agency responsible for civilian space programs, aeronautics research and space science. Its work includes spacecraft missions and the publication of scientific data."
 category: "Science & Nature"
 subcategory: "Physics & Astronomy"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Spaceflight"
@@ -13,8 +13,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "United States government agency"
+  image: "/images/articles/nasa-illustration.webp"
+  imageAlt: "Buzz Aldrin standing on the Moon in an Apollo spacesuit"
+  caption: "Neil Armstrong photographed Buzz Aldrin on the Moon during the Apollo 11 mission in July 1969."
+  imageCredit: "Neil Armstrong, NASA · Public domain"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg"
+  subtitle: "United States civilian space agency"
   Full name: "National Aeronautics and Space Administration"
+  Established: "1958"
+  Predecessor: "National Advisory Committee for Aeronautics"
+  Program areas: "Aeronautics, space exploration and Earth science"
 references:
   - title: "A Conclusion and a Beginning"
     url: "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59762/index.cnxml"
@@ -42,24 +50,22 @@ references:
     publisher: "NASA"
 ---
 
-**NASA**, the National Aeronautics and Space Administration, is a United States government agency responsible for civilian space programs, aeronautics research and space science. Its work includes spacecraft missions and the publication of scientific data.
+**NASA**, the **National Aeronautics and Space Administration**, is the United States civilian agency for aeronautics and space. It was established in 1958 and has carried out research and missions involving Earth, the Solar System and the wider universe. The agency works through its research centers and through agreements with other institutions.
 
-## Planetary exploration
+## The 1958 transition
 
-NASA missions have used orbiters and flyby spacecraft to study the Solar System. The Cassini orbiter studied Saturn and its moons alongside the European Space Agency's Huygens lander. In 2015 NASA's New Horizons spacecraft sent back close views of [[Pluto]] and its largest moon, Charon.[1][2][3]
+The National Aeronautics and Space Act set up NASA in the period following the Soviet launch of Sputnik. The new agency inherited centers and some practices from the National Advisory Committee for Aeronautics. Its responsibility included research in flight as well as activities in space. That combination remains visible in a portfolio that encompasses scientific observation, engineering and research on aircraft.[4][5][6]
 
-## Research and data
+## Crewed missions
 
-The agency publishes spacecraft images and data, including through its Planetary Photojournal. NASA also makes software available for scientific and engineering purposes, including tools developed in support of missions.[1][4]
+The Mercury and Gemini programs developed experience in human spaceflight before the Apollo program reached the Moon. Apollo 11 landed there in July 1969. Later programs used different mission structures, including the reusable orbiter of the Space Shuttle and long-duration operations aboard the International Space Station. Such programs differ in their destination and duration and in the ways equipment and crews are supported between missions.[1][6]
 
-## Foundation
+## Science from spacecraft
 
-The United States created NASA through the National Aeronautics and Space Act in July 1958. The agency began operations on October 1, taking over facilities and work of the National Advisory Committee for Aeronautics. The transfer preserved an existing research program in flight while establishing an agency responsible for a civilian space program.[1][5][6]
+NASA's robotic missions have used orbiters, landers, probes and flyby spacecraft. Cassini–Huygens studied Saturn and Titan in an international partnership, while New Horizons returned close-range measurements of Pluto during a brief encounter in 2015. Programs that observe Earth make a different use of the same ability to operate instruments from space. Repeated satellite observations can show changes in land cover, the atmosphere or oceans that would be hard to see from one location on the ground.[1][2][3][6]
 
-## Human spaceflight
+## Access to results
 
-Mercury and Gemini gave the agency experience with human flights, rendezvous and operations in orbit. The Apollo program extended that work to lunar missions, including the landing of Apollo 11 in 1969. Later programs used the space shuttle and contributed to operations on the International Space Station. Each was organized around different spacecraft, facilities and objectives.[5][6]
+NASA distributes many of its observations through mission archives. Open data and software projects support work by research teams outside the project that took the original measurements. A spacecraft operation and the scientific analysis of its observations thus have different lifetimes. Useful research can continue after the instrument stops collecting data, as long as the data and their documentation remain accessible.[1][4]
 
-## Robotic research
-
-The agency also supports probes and observatories. Cassini’s study of Saturn and its moons and New Horizons’ flyby of Pluto show how robotic systems can collect measurements far beyond the range of crewed flights. Data and software repositories make parts of the work available for later analysis and use outside the mission teams.[2][3][4][6]
+International partnerships regularly divide a mission's work among several agencies. In the Cassini–Huygens example, the instruments and spacecraft did not all come from the same country, and the observations had to be interpreted across those teams. Sharing responsibilities for a mission and opening its data to later study are related practices with different audiences and timescales.[2][4][6]

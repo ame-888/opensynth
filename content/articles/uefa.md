@@ -4,7 +4,7 @@ slug: "uefa"
 summary: "UEFA, the Union of European Football Associations, is the continental governing body for association football in Europe. It organizes competitions including the UEFA Champions League."
 category: "Everyday Life & Games"
 subcategory: "Sports & Recreation"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Football"
@@ -13,9 +13,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Football confederation"
+  image: "/images/articles/uefa-champions-league-trophy.jpg"
+  imageAlt: "Silver European Cup trophy with two tall handles"
+  caption: "The UEFA Champions League trophy bears the French name of the original European Cup."
+  imageCredit: "David Flores · CC BY 2.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Trofeo_Champions_League.jpg"
+  subtitle: "European football governing confederation"
   Full name: "Union of European Football Associations"
-  Confederation region: "Europe"
+  Founded: "1954"
+  National-team competitions: "European Championship and Women’s EURO"
+  Major club competition: "UEFA Champions League"
 references:
   - title: "UEFA club competitions and historical results"
     url: "https://github.com/openfootball/champions-league/blob/abfaeddc2ee3d14f99ecc163c9ddb46cb4d67cef/README.md"
@@ -31,20 +38,18 @@ references:
     publisher: "UEFA"
 ---
 
-**UEFA**, the Union of European Football Associations, is the continental governing body for [[Association football|association football]] in Europe. It organizes competitions including the [[UEFA Champions League]].
+**UEFA**, the **Union of European Football Associations**, is the regional confederation for European football within [[FIFA]]. It brings together national associations and organizes competitions for national teams and clubs. Two of its most prominent events are the European Championship and the [[UEFA Champions League]].
 
-## Club competitions
+## Founding and early competitions
 
-UEFA runs several cross-border club tournaments. Its competitions include the Champions League, Europa League and Conference League. Clubs from different national leagues can meet in the same tournament.[1][2]
+UEFA was established in 1954. National associations sought a body that could represent their shared interests and arrange competition across borders. The European Champion Clubs' Cup began in the following season, and the first men's European national-team championship finals took place in 1960. The two competitions brought different kinds of participants together. One featured clubs earning places through domestic results, and the other brought together sides selected by national associations.[1][3]
 
-## Tournament organization
+## Club tournaments
 
-International club competitions have stages in which teams begin from different points in the schedule. The Champions League combines a phase involving many clubs with later rounds decided by elimination, ending in a final.[1][2]
+The Champions League introduced a 36-club league phase in the 2024–25 season. Each club played eight opponents, with four matches at home and four away. All results went into one table. The top eight clubs went straight to the round of 16, the next sixteen entered a playoff, and the bottom twelve were eliminated. The round of 16 began the final series of knockout rounds.[1][2][3]
 
-## Foundation
+## National teams and administration
 
-National associations founded UEFA in Basel in June 1954. Its formation followed an agreement that continental organizations could coordinate work that had previously taken place mainly among national bodies and FIFA. The European Champion Clubs’ Cup started soon afterward. A senior national-team competition, the European Nations’ Cup, developed separately and became the European Championship.[1][3]
+National sides compete in UEFA events including the men's European Championship and the Women's EURO. UEFA also organizes qualifying competitions through which European sides can enter FIFA championships. Away from individual games, the organization sets competition rules for matters such as entries, venues, officiating and discipline. The division between UEFA and its member associations means that the confederation can organize a continental championship while domestic leagues and cups remain competitions of the participating countries.[1][3]
 
-## Clubs and national teams
-
-Club competitions draw entrants through domestic football and give teams a second set of fixtures beyond their own leagues and cups. UEFA’s national-team competitions instead bring together squads entered by member associations. Qualification and final stages can be organized differently depending on the tournament. The two kinds of competition share a continental organizer while drawing participants from separate parts of the game.[1][2][3]
+The history of the national-team championship differs from the history of the club tournaments even when both appear in the same calendar. National team squads represent member associations and qualify from fixtures played between those associations. A club qualifies through performances in domestic or European competitions and retains a separate identity even if most of its players come from other countries.[1][3]

@@ -4,7 +4,7 @@ slug: "el-nino"
 summary: "El Niño is the warm phase of a recurring climate pattern in the tropical Pacific that can affect weather far beyond the region."
 category: "Science & Nature"
 subcategory: "Earth & Environment"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Pacific Ocean"
@@ -12,27 +12,40 @@ tags:
   - "Oceanography"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  image: "/images/articles/el-nino-illustration.webp"
+  imageAlt: "Time series of the Southern Oscillation Index with red and blue periods"
+  caption: "Negative values of the Southern Oscillation Index, shown in red for sustained episodes, are generally associated with El Niño."
+  imageCredit: "Rainald62 · CC BY-SA 4.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:SOI.svg"
+  subtitle: "Pacific climate pattern"
+  Part of: "El Niño–Southern Oscillation"
+  Defining ocean condition: "Unusually warm surface waters in the central and eastern tropical Pacific"
+  Companion phase: "La Niña"
+  Characteristic effects: "Changes in trade winds, upwelling and rainfall"
 references:
   - title: "What are El Niño and La Niña?"
     url: "https://oceanservice.noaa.gov/facts/ninonina.html"
     date: "2026-09-23"
     publisher: "NOAA National Ocean Service"
+  - title: "Understanding El Niño & ENSO"
+    url: "https://www.noaa.gov/understanding-el-nino"
+    date: "Accessed 2026-12-06"
+    publisher: "National Oceanic and Atmospheric Administration"
 ---
 
-**El Niño** is the warm phase of the El Niño–Southern Oscillation, a recurring interaction between the ocean and atmosphere in the tropical Pacific. Changes in winds and sea surface temperatures during an event can influence weather in distant regions.
+**El Niño** is the warm phase of the El Niño–Southern Oscillation, a pattern of linked changes in the tropical Pacific Ocean and atmosphere. It can shift rainfall there and affect weather well beyond the Pacific. Its timing, strength and regional effects vary among events.
 
 ## Pacific conditions
 
-Under typical conditions, easterly trade winds push warm surface water westward across the tropical Pacific. Cold water rises from below near the western coast of [[South America]], bringing nutrients into the surface layer. During El Niño, the trade winds weaken and warm surface water spreads eastward. The reduction in upwelling leaves less nutrient-rich water available near the coast.[1]
+Easterly trade winds normally help push warm surface water toward the western tropical Pacific. In the east, colder deeper water can rise toward the surface through upwelling. During El Niño the trade winds weaken and the distribution of surface temperature changes. The unusually warm water and changed atmospheric circulation reinforce one another. Monitoring the atmosphere is therefore important as well as determining whether a sea-surface temperature happens to be above average in one month.[1][2]
 
-## Regional effects
+## Effects around the basin
 
-Changes in tropical Pacific temperatures alter atmospheric circulation. El Niño can shift the Pacific jet stream southward, bringing wetter conditions to parts of the southern United States and warmer or drier conditions to parts of the north. Along the Pacific coast of the Americas, reduced nutrient supply can affect plankton and the fish that depend on them.[1]
+When coastal upwelling weakens, less nutrient-rich water reaches the upper ocean off western South America. This can change conditions for the fish and other organisms supported by those nutrients. Rainfall also tends to shift with the location of warm surface water and the rising air it favors. Many events bring wetter conditions to parts of the eastern Pacific and drier conditions to parts of the west. The strength and position of the warm water vary, which is one reason no single list of local effects describes every event.[1][2]
 
-## Climate cycle
+## A climate signal
 
-El Niño is one phase of the El Niño–Southern Oscillation. Its cold counterpart, La Niña, features unusually strong trade winds and cooler surface waters in the central and eastern tropical Pacific. Neutral conditions occur when neither pattern is established. An episode commonly lasts nine to twelve months, although some continue for years. The timing is irregular, with episodes occurring every two to seven years on average.[1]
+Scientists follow indicators of both ocean temperature and atmospheric pressure. The time series are compared with a seasonal reference, since the normal climate changes over a year. La Niña corresponds to a tendency toward cooler water in the central and eastern tropical Pacific and a different pattern of circulation. Neutral periods separate some episodes. Knowledge of the phase can help with seasonal outlooks, but local weather still depends on many processes acting at shorter timescales.[1][2]
 
-## Marine consequences
-
-Reduced upwelling affects the base of the coastal food web. The organisms drawing nutrients from the near-surface water support larger animals, and changes in the distribution of fish can affect where fisheries find their catch. Warm water spreading east can also carry species into areas outside their usual range. During La Niña, stronger trade winds and increased upwelling can have the opposite effect on the supply of nutrients near the eastern Pacific coast.[1]
+Sea-surface temperatures are often expressed as anomalies, or differences from a long-term average for a place and season. This makes an unusually warm northern winter easier to distinguish from the ordinary warming and cooling over the calendar year. Researchers also examine pressure and winds to see whether ocean conditions fit a pattern sustained by ocean–atmosphere interaction.[1][2]

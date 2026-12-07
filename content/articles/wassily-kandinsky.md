@@ -4,7 +4,7 @@ slug: "wassily-kandinsky"
 summary: "Wassily Kandinsky, also spelled Vasily Kandinsky, was a Russian painter and printmaker associated with the development of abstract art. He taught at the Bauhaus and worked in both painting and printmaking."
 category: "People & Biographies"
 subcategory: "Artists & Creators"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Art"
@@ -13,9 +13,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Painter and printmaker"
-  Also cataloged as: "Vasily Kandinsky"
-  Selected works: "Improvisation No. 30 and Kleine Welten"
+  image: "/images/articles/wassily-kandinsky-illustration.webp"
+  imageAlt: "Abstract painting with circles, triangles and intersecting lines"
+  caption: "Composition VIII (1923), an example of Kandinsky's use of geometric forms during his Bauhaus years."
+  imageCredit: "Wassily Kandinsky · Public domain"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_Composition_VIII.jpg"
+  subtitle: "Russian-born painter and art theorist"
+  Lived: "1866–1944"
+  Movements and institutions: "Der Blaue Reiter and Bauhaus"
+  Major text: "Concerning the Spiritual in Art"
+  Selected painting: "Composition VII (1913)"
 references:
   - title: "Paintings and prints by Vasily Kandinsky"
     url: "https://github.com/art-institute-of-chicago/api-data/blob/0e195caa5d9fbbf84c362315b29216116ffdd360/getting-started/allArtworks.jsonl"
@@ -25,26 +32,24 @@ references:
     url: "https://www.tate.org.uk/art/art-terms/b/bauhaus"
     date: "2024"
     publisher: "Tate"
+  - title: "Vasily Kandinsky"
+    url: "https://www.guggenheim.org/artwork/artist/vasily-kandinsky"
+    date: "Accessed 2026-12-06"
+    publisher: "Solomon R. Guggenheim Museum"
 ---
 
-**Wassily Kandinsky**, also spelled Vasily Kandinsky, was a Russian painter and printmaker associated with the development of abstract art. He taught at the [[Bauhaus]] and worked in both painting and printmaking.
+**Wassily Kandinsky** (1866–1944) was a Russian-born painter and theorist associated with the development of abstract art. He worked in Germany, Russia and France. During his career he participated in the group known as Der Blaue Reiter and taught at the [[Bauhaus]].
 
-## Painting
+## Color and abstraction
 
-Kandinsky's paintings include *Improvisation No. 30 (Cannons)* and *Painting with Green Center*. His work developed approaches to color and form in which shapes could be arranged independently of a naturalistic depiction.[1]
+Kandinsky worked in Munich in the years before the First World War. Paintings from this period use color and line that increasingly carry the work without following the outline of clearly recognizable objects. *Composition VII* (1913) brings that approach to a large canvas with repeated curves and contrasting areas of color. The painting can be studied in relation to drawings and earlier compositions, where some of the motifs are easier to identify.[1][3]
 
-## Prints and books
+## Writing and teaching
 
-He made a series of prints titled *Kleine Welten*, or *Small Worlds*. The Art Institute of Chicago also holds *Klänge*, a book associated with his work across writing and visual art.[1]
+In *Concerning the Spiritual in Art*, Kandinsky considered how form and color might move a viewer through effects that need not depend on realistic depiction. He drew comparisons with music as a way to think about composition. He joined the Bauhaus in 1922 and taught as part of an institution concerned with materials and structure as well as individual expression. Later paintings and his writing on points, lines and planes show a sustained interest in the relationship between distinct elements of an image.[1][2][3]
 
-## Motifs and abstraction
+The school moved to Dessau and then had a final period in Berlin before its closure in 1933. Kandinsky's years there coincided with work that could be taught through elementary forms and relationships among them. A theory of composition centered on a line crossing a plane is applicable in a classroom even when the painting made by a particular artist is much more complex.[1][2][3]
 
-Kandinsky’s early paintings and prints include landscapes, riders and other recognizable subjects. Later works reduced or transformed these elements, giving color and line increasingly independent roles. Several surviving compositions organize the image through relations among shapes, using their size, angle and placement to direct the eye.[1]
+## Later work
 
-## Teaching
-
-Kandinsky taught at the Bauhaus alongside artists and designers from different fields. The school’s teaching included attention to the properties and organization of visual elements. In Kandinsky’s work during this period, marks such as lines, circles and angles often have sharply defined relationships within the picture. His work in several media also allowed those relationships to be examined through different processes of making an image.[1][2]
-
-## Works on paper
-
-Prints and drawings can make the organization of a composition especially visible. Some use isolated shapes or a limited range of colors while others fill the page with intersecting marks. Museum collections that document these works preserve a portion of his practice extending beyond the large paintings with which he is often associated.[1]
+Kandinsky used prints and illustrated books alongside painting. A print can circulate in multiple impressions, allowing the same arrangement of line, shape and color to be encountered in different collections. He moved to France after the Bauhaus closed and worked there until his death in 1944. Shapes in his late work can be more organic than the geometric forms commonly associated with the Bauhaus period, illustrating that his approach to abstraction changed over time.[1][2][3]

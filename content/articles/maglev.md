@@ -4,7 +4,7 @@ slug: "maglev"
 summary: "Maglev is a transportation technology in which magnetic forces lift a vehicle above its guideway. The separation lets a train travel without rolling contact with the track while levitated."
 category: "Everyday Life & Games"
 subcategory: "Architecture & Transport"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Rail Transport"
@@ -13,9 +13,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Rail technology"
-  Support: "Magnetic levitation"
-  Application: "Passenger rail"
+  image: "/images/articles/maglev-illustration.webp"
+  imageAlt: "An L0 Series train on an elevated guideway"
+  caption: "JR Central's L0 Series maglev during a run on the Yamanashi test line in 2014."
+  imageCredit: "Hisagi · CC BY-SA 4.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:JR_Central_SCMaglev_L0_Series_Shinkansen_201408081006.jpg"
+  subtitle: "Magnetic-levitation transport"
+  Suspension: "Magnetic attraction or repulsion"
+  Propulsion: "Linear motor"
+  Examples: "Shanghai Maglev and Japan’s SCMaglev"
+  Design constraint: "Dedicated guideway"
 references:
   - title: "Superconductors"
     url: "https://github.com/openstax/osbooks-university-physics-bundle/blob/2300d5b8ca2571dacc6ec25ebef56ba8d49000a2/modules/m58735/index.cnxml"
@@ -29,22 +36,24 @@ references:
     url: "https://www.energy.gov/articles/how-maglev-works"
     date: "2016-06-14"
     publisher: "U.S. Department of Energy"
+  - title: "Semi-Annual Investors Meeting, FY2016.3"
+    url: "https://global.jr-central.co.jp/en/company/ir/investor-meeting/2016/_pdf/im_2016_02.pdf"
+    date: "2016"
+    publisher: "Central Japan Railway Company"
 ---
 
-**Maglev** is a transportation technology in which magnetic forces lift a vehicle above its guideway. The separation lets a train travel without rolling contact with the track while levitated.
+**Maglev** is a transport system in which magnetic forces support and guide a vehicle. Trains use a guideway built for the suspension and propulsion equipment. Different maglev designs have been demonstrated on test routes and used in passenger service.
 
-## Principle
+## Suspension and direction
 
-Magnetic forces support the vehicle and maintain a gap between it and the guideway. Some designs make use of superconducting magnets. Removing wheel-to-rail contact eliminates rolling resistance during levitation, while aerodynamic drag remains.[1]
+A suspension system has to hold the vehicle vertically and keep it centered along the guideway. Some designs use electromagnets to attract the vehicle to part of the guideway while controls maintain a gap. Others use repulsive forces. The Japanese SCMaglev uses superconducting magnets on board the vehicle and coils in the sidewalls of the guideway. Electrical and magnetic behavior replaces the mechanical guidance usually provided by wheel and rail.[1][3][4]
 
-## Application
+## Propulsion and speed
 
-Maglev is used in high-speed passenger transport. Train and guideway equipment must be designed to work together, since the track needs to provide or interact with the magnetic forces used for support and control.[1][2]
+A linear motor gives the vehicle a forward pull as the magnetic field changes along the route. It can also slow the train. Some designs use wheels at low speeds, when the suspension mechanism does not yet provide enough lift. At high speed the lack of rolling wheel contact reduces one source of friction, but air resistance still matters. The fastest point on a run and the scheduled average between two stations measure different parts of a system's performance.[2][3][4]
 
-## Support and motion
+## Routes and deployment
 
-A maglev system has to perform three tasks: support the vehicle, keep it aligned with the guideway and propel it along the route. Different magnetic components can contribute to each task. In some designs, a linear motor produces a changing magnetic field along the guideway. The resulting forces draw the vehicle forward and can be controlled to slow it down.[1][3]
+The Shanghai Maglev runs between Pudong International Airport and Longyang Road. Japan's Yamanashi test line has been used to develop SCMaglev on a longer route with tunnels and gradients. A maglev vehicle cannot transfer onto ordinary railway tracks when the specialized route ends. Decisions about how far to build a line depend in part on the value of the connections it can offer at its stations.[3][4]
 
-## Operating conditions
-
-Levitation removes rolling contact at speed but does not remove aerodynamic drag. Acceleration, braking, passenger comfort and the cost of installing a special guideway also affect how a route operates. Different designs can use different methods to manage the gap between the vehicle and track. Because vehicle and track are parts of the same system, the choice of guideway remains relevant when a service is extended.[1][2][3]
+The guideway does more work in a maglev system than merely holding a pair of rails in alignment. It contains equipment through which the vehicle is driven and guided. A choice about the type of suspension therefore affects both the vehicle and the route, including how a station or an approach below operating speed must be designed.[3][4]

@@ -4,7 +4,7 @@ slug: "nintendo-switch"
 summary: "The Nintendo Switch is a video game console made by Nintendo that can be used as a handheld system or with a television. Its detachable Joy-Con controllers attach to the console in handheld use and can also be used separately."
 category: "Technology & Computing"
 subcategory: "Hardware & Electronics"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Video Games"
@@ -13,9 +13,20 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Video game console"
-  Manufacturer: "Nintendo"
-  Controllers: "Joy-Con and Nintendo Switch Pro Controller"
+  image: "/images/articles/nintendo-switch-illustration.webp"
+  imageAlt: "Nintendo Switch with blue and red Joy-Con controllers attached to either side of its screen"
+  caption: "The original Nintendo Switch in handheld configuration with both Joy-Con controllers attached."
+  imageCredit: "Evan-Amos · Public domain"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg"
+  subtitle: "Hybrid video game console"
+  Developer: "Nintendo"
+  Original release: "March 2017"
+  Main play modes: "TV, handheld and tabletop"
+  Family models: "Original Switch, Switch Lite and OLED Model"
+  reviewScores:
+    - outlet: "CGMagazine (original Switch at launch)"
+      score: "8.5/10"
+      reference: 6
 references:
   - title: "Nintendo Switch userland platform reference"
     url: "https://github.com/switchbrew/libnx/blob/34f912a264724258699fe18b3751c26e62dec9bc/README.md"
@@ -33,22 +44,34 @@ references:
     url: "https://www.nintendo.com/en-gb/News/2019/July/Nintendo-introduces-Nintendo-Switch-Lite-a-device-dedicated-to-handheld-game-play-1596192.html"
     date: "2019-07"
     publisher: "Nintendo"
+  - title: "Nintendo Switch Technical Specifications"
+    url: "https://www.nintendo.com/us/gaming-systems/switch/tech-specs/"
+    date: "Accessed 2026-12-06"
+    publisher: "Nintendo"
+  - title: "Nintendo Switch Review"
+    url: "https://www.cgmagonline.com/review/nintendo-switch-console-review/"
+    date: "2017-03-01"
+    publisher: "CGMagazine"
+  - title: "Nintendo Switch review: a brave and fascinating new console"
+    url: "https://www.theguardian.com/technology/2017/mar/01/nintendo-switch-console-review"
+    date: "2017-03-01"
+    publisher: "The Guardian"
 ---
 
-The **Nintendo Switch** is a video game console made by Nintendo that can be used as a handheld system or with a television. Its detachable Joy-Con controllers attach to the console in handheld use and can also be used separately.
+The **Nintendo Switch** is a video game console launched by Nintendo in March 2017. The original model supports play with its own screen or with a television through a dock. It has detachable Joy-Con controllers and was followed by handheld and revised-screen models within the same family.
 
-## Hardware
+## Hardware and play modes
 
-The system supports different controller arrangements. Handheld mode uses the console screen and an attached pair of controllers. Other modes can use detached Joy-Con or a separate Pro Controller, with games able to distinguish different input configurations.[1][2][3]
+The main unit contains the system, a screen and a battery. Docking it connects the unit to a television. Joy-Con controllers can attach to either side, be removed for tabletop play, or be used separately in compatible games. That flexibility changes what a game can assume about how a player is holding the console. Some games support a single Joy-Con for a player, while others expect a pair or another controller.[1][2][4][5]
 
-## Software
+## Model differences
 
-Its game library includes Nintendo releases such as *Super Mario Maker 2* alongside games from other publishers. Team Cherry published a Switch version of [[Hollow Knight]], one of the independent games available on the console.[3]
+Nintendo introduced the Switch Lite in 2019 as a dedicated handheld. Its controls are integrated, and it lacks the original model's television mode. It shares most of the software library, though games built around detached Joy-Con or a particular mode can require additional equipment or be unsuitable. The OLED Model retains the television capability and offers a larger OLED screen with a different stand for tabletop use. Model differences concern the local experience of using the system even when the same software runs on it.[3][4][5]
 
-## Play modes
+## Software library
 
-The original Switch launched in March 2017. A dock connects it to a television, while handheld use keeps the display and controllers on the same unit. In tabletop mode, the console screen can be set down and the Joy-Con controllers detached. Games can support these modes differently. Some can assign one Joy-Con to each of two players, while others use the pair together for one player.[1][2][3][4]
+Nintendo sells Switch games on game cards and as downloads. The console launched with *The Legend of Zelda: Breath of the Wild* and games such as *Super Bomberman R*. The library grew to include releases adapted from earlier hardware, including *Mario Kart 8 Deluxe*, and independent games published for several platforms. Developers decide which play modes and controllers their games support.[1][2][3][7]
 
-## Hardware variants
+## Launch reception
 
-Nintendo introduced the Switch Lite as a handheld model. It has integrated controls and is designed for games that support handheld play. The distinction can matter when a game uses detached controllers or is designed for more than one person looking at the same display. A title’s platform listing and its support for particular play styles therefore convey different information.[3][4]
+CGMagazine scored the original model 8.5 out of 10. Its reviewer praised the flexibility of the portable and TV modes and identified limited internal storage and battery life as drawbacks. In The Guardian, Keith Stuart highlighted the appeal of the hybrid design and *Breath of the Wild*, while questioning whether later releases from major publishers would sustain the library.[6][7]

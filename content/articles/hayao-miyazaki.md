@@ -4,7 +4,7 @@ slug: "hayao-miyazaki"
 summary: "Hayao Miyazaki is a Japanese animation director and a co-founder of Studio Ghibli. His films include *My Neighbor Totoro*, *Princess Mononoke* and Spirited Away."
 category: "People & Biographies"
 subcategory: "Artists & Creators"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Animation"
@@ -13,9 +13,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Animation director"
-  Country: "Japan"
+  image: "/images/articles/hayao-miyazaki-illustration.webp"
+  imageAlt: "Portrait of Hayao Miyazaki wearing glasses, a jacket and a tie"
+  caption: "Hayao Miyazaki at the Venice Film Festival in 2008."
+  imageCredit: "Thomas Schulz · CC BY-SA 2.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Hayao_Miyazaki.jpg"
+  subtitle: "Japanese animation director"
+  Field: "Animated film"
+  Studio: "Co-founder of Studio Ghibli"
   Selected films: "My Neighbor Totoro, Princess Mononoke and Spirited Away"
+  Academy Award winners: "Spirited Away and The Boy and the Heron"
 references:
   - title: "Studio Ghibli film catalog and director credits"
     url: "https://github.com/janaipakos/ghibliapi/blob/476ded532955c0c41a00bb404ce1f7b96b54f842/data.json"
@@ -25,26 +32,28 @@ references:
     url: "https://gkids.com/creators/hayao-miyazaki/"
     date: "2024"
     publisher: "GKIDS Films"
+  - title: "The 75th Academy Awards"
+    url: "https://www.oscars.org/oscars/ceremonies/2003"
+    date: "2003-03-23"
+    publisher: "Academy of Motion Picture Arts and Sciences"
+  - title: "The 96th Academy Awards"
+    url: "https://www.oscars.org/oscars/ceremonies/2024"
+    date: "2024-03-10"
+    publisher: "Academy of Motion Picture Arts and Sciences"
 ---
 
-**Hayao Miyazaki** is a Japanese animation director and a co-founder of [[Studio Ghibli]]. His films include *My Neighbor Totoro*, *Princess Mononoke* and [[Spirited Away]].
-
-## Films
-
-Miyazaki directed the studio's *Castle in the Sky* and later films including *Kiki's Delivery Service* and *Porco Rosso*. His work has ranged from stories about children encountering fantastic worlds to films centered on aviation and its history, such as *The Wind Rises*.[1]
-
-## Studio work
-
-Miyazaki worked on films produced by several of the studio's collaborators. Toshio Suzuki, for example, is credited as producer on *Princess Mononoke*, *Spirited Away* and *Howl's Moving Castle*.[1]
+**Hayao Miyazaki** is a Japanese animation director, writer and co-founder of [[Studio Ghibli]]. His films include *My Neighbor Totoro*, *Princess Mononoke*, and *[[Spirited Away]]*. They span everyday childhood experiences, invented worlds and conflicts over the use of the natural environment.
 
 ## Early work
 
-Miyazaki entered Japan’s animation industry at Toei Animation in 1963. He worked in television and on feature productions before directing *The Castle of Cagliostro*. He developed *Nausicaä of the Valley of the Wind* as a manga and directed its film adaptation in 1984. In 1985, he helped found Studio Ghibli, which provided a production base for his subsequent features and films by other directors.[1][2]
+Miyazaki worked in commercial animation before directing his first feature, *The Castle of Cagliostro* (1979). He subsequently developed *Nausicaä of the Valley of the Wind* as a manga and directed its 1984 film adaptation. The film's success preceded the founding of Studio Ghibli with director Isao Takahata and producer Toshio Suzuki. Films made before that founding can be associated with the studio's later distribution and reputation without having been produced by the studio itself.[1][2]
 
-## Features
+## A range of settings
 
-The films he directed at the studio include *Castle in the Sky*, *My Neighbor Totoro*, *Kiki’s Delivery Service*, *Princess Mononoke*, and Spirited Away. The settings range from an apparently ordinary countryside to invented worlds shaped by industry, magic or conflict. Miyazaki repeatedly used flight and travel to shift between settings, and films such as *Princess Mononoke* place characters amid disputes where the demands of human communities and the natural world are difficult to reconcile.[1][2]
+In *My Neighbor Totoro* (1988), two sisters encounter fantastic creatures after moving to the countryside. *Princess Mononoke* (1997) uses a historical fantasy setting to place human settlement and industry in conflict with the inhabitants of a forest. The circumstances pose different problems for their characters. A rural landscape in one film becomes a place to explore, while an inhabited forest in another brings competing claims about work, survival and protection into the same story.[1][2]
 
-## Collaboration
+Flying machines and airborne movement recur in Miyazaki's films in very different contexts. *Castle in the Sky* imagines advanced machinery and a ruined city, while *The Wind Rises* is set around an aircraft designer in twentieth-century Japan. The objects in those stories place human invention in different relationships to the people using it and the worlds around them.[1][2]
 
-Composer [[Joe Hisaishi]] worked with Miyazaki across multiple films, beginning with *Nausicaä*. A feature credited to Miyazaki as director is also a collaboration among animators, designers, writers, performers and producers. Studio credits record those responsibilities, including cases where he wrote or planned a project directed by someone else.[1][2]
+## International recognition
+
+*Spirited Away* follows a girl working in a bathhouse for spirits, and received the Academy Award for Animated Feature in 2003. Miyazaki returned to directing feature animation after the release of *The Wind Rises*, and his *The Boy and the Heron* received the same Academy Award in 2024. Those releases and awards date from separate parts of a career that included work as an animator, writer, director and studio collaborator.[1][2][3][4]

@@ -4,7 +4,7 @@ slug: "blender-software"
 summary: "Blender is a free and open-source application for creating 3D graphics and animation. It provides tools for modeling, rigging, simulation, rendering, compositing and related production work."
 category: "Technology & Computing"
 subcategory: "Computing & Software"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Software"
@@ -14,9 +14,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "3D creation software"
-  License: "GNU General Public License"
-  Project: "Blender"
+  image: "/images/articles/blender-software-illustration.webp"
+  imageAlt: "Blender wordmark with its orange and blue emblem"
+  caption: "The Blender project uses this wordmark for its 3D creation suite."
+  imageCredit: "Blender Foundation · Wikimedia Commons"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Blender_Logo.svg"
+  subtitle: "Free and open-source 3D software"
+  Maintainer: "Blender project and Blender Foundation"
+  Open-source release: "2002"
+  Native project format: ".blend"
+  Uses: "Modeling, animation, rendering and compositing"
 references:
   - title: "Blender source repository and feature overview"
     url: "https://github.com/blender/blender/blob/2c94f41737bf3ff16f6394531acf0f08b454b936/README.md"
@@ -26,26 +33,24 @@ references:
     url: "https://github.com/blender/blender/blob/2c94f41737bf3ff16f6394531acf0f08b454b936/doc/blender_file_format/README"
     date: "2026-12-05"
     publisher: "Blender Foundation"
+  - title: "Made With Creative Commons — Blender"
+    url: "https://creativecommons.org/wp-content/uploads/2017/04/made-with-cc.pdf#page=71"
+    date: "2017"
+    publisher: "Ctrl+Alt+Delete Books"
 ---
 
-**Blender** is a free and open-source application for creating 3D graphics and animation. It provides tools for modeling, rigging, simulation, rendering, compositing and related production work.
+**Blender** is a free and open-source suite for creating three-dimensional graphics and animation. A project can bring together models, materials, lights, cameras, animation and compositing. It is used to make still images, animated films and assets for other applications.
 
-## Features
+## Open-source release
 
-Users can build meshes, assign materials and set up cameras and lighting in a scene. Animation and simulation tools can add motion, while renderers calculate images from the scene. Blender supports workflows that combine these tasks within one project.[1]
+Ton Roosendaal began developing Blender as a tool at a Dutch animation studio. It was later developed commercially. After the company behind it could no longer continue, a campaign raised money to release the source code under the GNU General Public License in 2002. The Blender Foundation helped give development a continuing institutional base. Open movie projects such as *Big Buck Bunny* brought developers and artists together so the tools could improve during production.[1][3]
+
+## Working with a scene
+
+Models can be edited as geometry, given materials, placed in a scene and animated. An animation can use keyframes for object properties, with interpolation controlling the movement between them. A rig can deform a character by means of bones and constraints. Cameras define the view and renderers compute an image from the scene. These features are connected in one working document, allowing changes to the model or lighting to be reflected in the next render.[1][2]
+
+A short film can divide the work into separately maintained models, scenes and rendered shots. Reusing a model can keep its proportions consistent while individual scenes have their own cameras and lighting. A finalized render can then be composited with other images. This workflow explains why scene editing, rendering and compositing can all be relevant to the same Blender project.[1][2][3]
 
 ## Project files
 
-Blender stores project information in files with the .blend extension. These files can contain scene data and individual objects. The project's documented file format includes information about the structures used to read the file.[2]
-
-## Scene model
-
-A Blender scene contains objects with positions, orientations and scales. An object can refer to geometry together with materials and other underlying data. Several objects can reuse the same data, an arrangement useful when a scene has recurring elements. Editing the shared data can then affect several visible objects while leaving their positions independent.[1][2]
-
-## Animation workflow
-
-An artist can set keyframes to record property values at particular times. Other values can be interpolated between them. Animating a character often involves a separate rig that deforms its surface while the actions are edited over time. A scene can combine animated objects, lights and a camera before its frames are rendered or passed to compositing for further work.[1]
-
-## Data blocks
-
-Blender’s file documentation describes how saved projects store interconnected data blocks. A project can hold assets and scene settings in one file and can also refer to data stored elsewhere. The distinction allows repeated assets to be managed together and helps keep editable source material separate from rendered output such as still frames or a video.[1][2]
+Blender's native .blend format can store scenes and collections of data blocks. More than one object can refer to the same mesh or material. A project can also link data from another file. This is useful when several scenes or artists need to share an asset, but linked material and externally referenced images also have to be accounted for when moving a project. Exporting generally preserves the elements understood by the target format, while the original project retains settings and editing relationships specific to Blender.[1][2]

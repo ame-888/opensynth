@@ -4,7 +4,7 @@ slug: "bundesliga"
 summary: "The Bundesliga is the highest division of men's professional association football in Germany. Its league structure places the 2. Bundesliga immediately below it."
 category: "Everyday Life & Games"
 subcategory: "Sports & Recreation"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Football"
@@ -13,9 +13,15 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Professional football league"
-  Country: "Germany"
-  Clubs: "18"
+  image: "/images/articles/bundesliga-illustration.webp"
+  imageAlt: "Exterior of the Allianz Arena lit in blue at night"
+  caption: "The Allianz Arena is the home ground of Bayern Munich, a club that joined the Bundesliga in 1965."
+  imageCredit: "werkunz · CC BY-SA 2.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Allianz_Arena.jpg"
+  subtitle: "German top-flight men’s football league"
+  First season: "1963–64"
+  First champion: "1. FC Köln"
+  Season format: "18 clubs, home and away"
   Second tier: "2. Bundesliga"
 references:
   - title: "German football competitions and divisions"
@@ -36,20 +42,20 @@ references:
     publisher: "Bundesliga"
 ---
 
-The **Bundesliga** is the highest division of men's professional [[Association football|association football]] in Germany. Its league structure places the 2. Bundesliga immediately below it.
+The **Bundesliga** is the highest division of men's league football in Germany. It began in 1963, replacing a system in which leading clubs qualified from regional leagues for a national championship. Its position at the top of the league pyramid links the German title to promotion and relegation throughout the professional divisions.
 
-## Competition
+## A national league
 
-Eighteen clubs contest the top division. Each plays a home and an away match against every other club, resulting in 34 matchdays across a season. Regular participants include [[FC Bayern Munich]] and Borussia Dortmund.[1][2]
+Before the Bundesliga, Germany's leading clubs competed in regional Oberligen and qualified for a national championship stage. The first nationwide league season began in August 1963 with 16 teams. 1. FC Köln won the title. The founding membership included clubs from several regions, and a national schedule meant these clubs would meet repeatedly during the season without first qualifying through a regional competition.[1][3]
 
-## League system
+The number of participants changed as the league developed. The integration of clubs from the former East German system after German reunification brought Hansa Rostock and Dynamo Dresden into an expanded top flight for 1991–92. The league subsequently returned to 18 clubs. That transition affected both the top division and the tiers below it.[1][3]
 
-The results determine the league standings, which affect both the championship and relegation. German clubs can also compete in the DFB-Pokal, a separate knockout competition that includes teams from other divisions.[1][2]
+## The season table
 
-## Formation
+In an 18-club season each team plays the other 17 at home and away. Wins earn three points and draws earn one. The champion is established by the final table. Over a season, results away from home count as much in the standings as home results, even though a club's records at its own ground and on the road may look very different. The 2024–25 results provide an example of how a full schedule is recorded alongside the final placement of clubs.[1][2][4]
 
-The German Football Association voted in 1962 to introduce a single professional top division. The first Bundesliga season began in August 1963 with sixteen teams, selected from a system that had included regional top leagues. Cologne won that first championship. The competition grew into the eighteen-team format used in the league schedule described above.[1][2][3]
+The 2024–25 championship went to Bayern Munich, with Bayer Leverkusen second. The table reflects the complete set of 34 league matches for each club. A defending champion starts the next season with the same points as the rest of the field, even when it retains much of the earlier team.[2][4]
 
-## Movement between divisions
+## The league pyramid
 
-Under the recent system, the bottom two Bundesliga clubs go down automatically and the top two in the second division go up. The sixteenth-placed club in the Bundesliga plays the third-placed second-division club over two matches for a place in the top flight. The playoff creates a further contest after the league schedules are completed, while the other places are determined by the season table.[2][4]
+The two clubs finishing last in the Bundesliga go down to the 2. Bundesliga, and the latter's top two go up. The top flight's 16th-placed team has a further opportunity to stay up in a two-legged playoff against the third-placed second-tier team. This gives the bottom of the Bundesliga table three different implications, from automatic relegation to a playoff or safety.[1][4]

@@ -4,7 +4,7 @@ slug: "cern"
 summary: "CERN is the European Organization for Nuclear Research, an international laboratory for particle physics. Its major facilities are on the border between France and Switzerland and include the Large Hadron Collider."
 category: "Science & Nature"
 subcategory: "Physics & Astronomy"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Particle Physics"
@@ -13,9 +13,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "International research organization"
-  Site: "France–Switzerland border"
-  Major facility: "Large Hadron Collider"
+  image: "/images/articles/cern-illustration.webp"
+  imageAlt: "Curving accelerator tunnel containing pipes and equipment"
+  caption: "The Large Hadron Collider tunnel under construction in 2004."
+  imageCredit: "Nikolai Schwerg · CC BY-SA 3.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:CERN_LHC_Tunnel.JPG"
+  subtitle: "Intergovernmental particle physics laboratory"
+  Founded: "1954"
+  Location: "French–Swiss border near Geneva"
+  Largest accelerator: "Large Hadron Collider"
+  Notable milestones: "World Wide Web and 2012 Higgs boson announcement"
 references:
   - title: "Introduction to Particle Physics"
     url: "https://github.com/openstax/osbooks-college-physics-bundle/blob/66fcef29596e3a32818162b837dd0c85b754cbad/modules/m42667/index.cnxml"
@@ -33,22 +40,28 @@ references:
     url: "https://home.cern/30-years-free-and-open-web"
     date: "2023"
     publisher: "CERN"
+  - title: "Our History"
+    url: "https://home.cern/about/who-we-are/our-history"
+    date: "Accessed 2026-12-06"
+    publisher: "CERN"
+  - title: "How Did We Discover the Higgs Boson?"
+    url: "https://home.cern/science/physics/higgs-boson/how/"
+    date: "Accessed 2026-12-06"
+    publisher: "CERN"
 ---
 
-**CERN** is the European Organization for Nuclear Research, an international laboratory for particle physics. Its major facilities are on the border between France and Switzerland and include the Large Hadron Collider.
+**CERN**, the European Organization for Nuclear Research, is an intergovernmental laboratory for particle physics near Geneva. It operates accelerators and provides facilities where international collaborations build and use detectors. Work at the laboratory has also produced computing tools, including the [[World Wide Web]].
 
-## Particle experiments
+## Establishment and purpose
 
-The Large Hadron Collider accelerates beams of particles and brings them into collision. Detectors around collision points record the particles and signals produced, giving experiment teams data with which to test models of fundamental matter.[1][2]
+CERN was established in 1954 to make facilities for fundamental physics available through cooperation among European countries. Accelerators let physicists study matter by controlling the energy of particles and recording what happens when they interact. As the experiments grew larger, the laboratory developed an arrangement in which it operated machines and infrastructure while international groups contributed equipment and carried out particular experiments.[1][2][5]
 
-## Scientific computing
+## The collider and detectors
 
-Particle experiments require software for storing and analyzing large volumes of data. The ROOT framework associated with CERN provides tools for handling data, conducting statistical analysis and visualizing results.[2][3]
+The Large Hadron Collider occupies a tunnel about 27 kilometres in circumference beneath the French–Swiss border. It directs particle beams around the ring so experiments can observe their collisions. The accelerator and the detectors serve different roles. The former brings beams together at controlled energies, while instruments such as ATLAS and CMS collect information about what appears afterward. In 2012 those collaborations separately announced evidence for a new particle consistent with the Higgs boson, a result built from statistical patterns across many events.[1][2][5][6]
 
-## Research facilities
+The 2012 announcement rested on two experiments with distinct designs and separate analyses. They detected particles produced by Higgs boson decays. Observations from both detectors showed a signal consistent with a particle of the same mass.[1][6]
 
-CERN brings together laboratories and research teams to use shared particle accelerators. Detectors record the results of experiments in which particles are directed or collided at high energies. These experiments generate large collections of data. Researchers then use statistical and computational tools to distinguish patterns relevant to particular hypotheses from other recorded events. CERN’s ROOT project is one example of software created for processing and analyzing this information.[1][2][3]
+## Computing and the Web
 
-## The Web
-
-The need to exchange information among researchers also shaped CERN’s work outside accelerator facilities. Tim Berners-Lee proposed the [[World Wide Web]] at CERN in 1989 and developed its first server and browser there. CERN made the Web software openly available in 1993. The project addressed a collaboration problem involving documents hosted on different machines, with links that a reader could follow across them.[4]
+Particle experiments generate measurements that have to be processed, compared and distributed among collaborators. ROOT, developed at CERN, supports common tasks in data analysis. An earlier problem of exchanging documents across different computers led [[Tim Berners-Lee]] to propose the Web at CERN. The software's public release in 1993 made it possible to run browsers and servers elsewhere without paying royalties to CERN. The computing and document systems became useful beyond the specific laboratory problems that prompted their development.[3][4][5]

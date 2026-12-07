@@ -4,7 +4,7 @@ slug: "colossal-cave-adventure"
 summary: "Colossal Cave Adventure, also called *Adventure*, is a text adventure created by Will Crowther and expanded by Don Woods. It was originally developed for the PDP-10 and spread through computing communities in the 1970s."
 category: "Culture & Media"
 subcategory: "Video Games"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Video Games"
@@ -13,10 +13,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Text adventure"
-  Original author: "Will Crowther"
-  Expanded by: "Don Woods"
-  Original hardware: "PDP-10"
+  image: "/images/articles/colossal-cave-adventure-illustration.webp"
+  imageAlt: "Colossal Cave Adventure packaging with an illustrated cover and storage medium"
+  caption: "An edition of Colossal Cave Adventure in the collection of The Strong National Museum of Play."
+  imageCredit: "The Strong National Museum of Play"
+  imageSource: "https://www.museumofplay.org/games/colossal-cave-adventure/"
+  subtitle: "Early text adventure"
+  Creators: "William Crowther and Don Woods"
+  Development period: "1970s"
+  Setting inspiration: "Mammoth Cave system, Kentucky"
+  Interface: "Typed text commands"
 references:
   - title: "History of Colossal Cave Adventure"
     url: "https://gitlab.com/esr/open-adventure/-/blob/master/history.adoc"
@@ -26,22 +32,24 @@ references:
     url: "https://gitlab.com/esr/open-adventure/-/blob/master/README.adoc"
     date: "2026-07-08"
     publisher: "Eric S. Raymond and Open Adventure contributors"
+  - title: "Colossal Cave Adventure"
+    url: "https://www.museumofplay.org/games/colossal-cave-adventure/"
+    date: "2021-08-20"
+    publisher: "The Strong National Museum of Play"
 ---
 
-**Colossal Cave Adventure**, also called *Adventure*, is a text adventure created by Will Crowther and expanded by Don Woods. It was originally developed for the PDP-10 and spread through computing communities in the 1970s.
+***Colossal Cave Adventure***, also called ***Adventure***, is a text-based computer game begun by William Crowther and expanded by Don Woods in the 1970s. The player explores a cave, retrieves treasures, and solves problems using short commands typed into a computer terminal.
 
-## Gameplay
+## The cave and the game
 
-Players explore a cave by typing commands. The game describes locations and responds to actions entered as words, creating a map that players infer from their movements and from textual descriptions. Collecting treasure and solving obstacles contribute to the game's score.[1][2]
+Crowther drew on his experience exploring the Mammoth Cave system in Kentucky. The game begins at a small building near an entrance, then leads to passages and rooms whose relationships the player has to learn. Some of the descriptions recall features of the real cave. Magical passages and other obstacles belong to the fictional game. The two elements together gave a computer program a setting that could be described in short passages while still suggesting a large place.[1][3]
 
-## Development
+## Exploring by text
 
-Crowther wrote the first released version in FORTRAN. Woods expanded it and released the commonly circulated 350-point version in 1977. The authors later continued development, and a modern port called *Open Adventure* preserves their later 2.5 version.[1][2]
+The program describes the player's surroundings and waits for a command. Recognized verbs and names can move the player, take an object, or apply it to a problem. A message about a room does not show where it sits on a visual map. Players can instead record connections as they move. The game also depends on how the program interprets a command. Recognizing a room's significance may involve finding a way to express the intended action in an available vocabulary.[1][2][3]
 
-## Exploration by text
+## Versions and influence
 
-Commands use directions and short phrases. The game maps those inputs to actions and describes the resulting state in prose. A change such as opening a passage or taking an object can alter which commands make progress later. The location descriptions must therefore serve as both atmosphere and evidence about the map. A player can make a written map of how locations connect and refer back to descriptions when looking for an overlooked feature.[1][2]
+Woods expanded Crowther's game with more locations, puzzles and a scoring system. Copies circulated among people with access to networked computers, and programmers adapted versions for different machines. The existence of several versions makes a description of the program's map, point total, or puzzles specific to an edition. Its use of text to create interactive space helped establish conventions taken up by later adventure games, alongside the practical work of adapting it to new computers.[1][2][3]
 
-## Cave and computer
-
-Crowther’s interest in caving informed the setting and some of its layout. Woods’s expansion added locations, obstacles and fantasy elements, extending the expedition beyond a reconstruction of a real cave. Later ports retained the general structure while adapting the program to different computing environments. This history accounts for variations in the scoring and contents of releases known under the same title.[1][2]
+The best-known Woods version offered up to 350 points. Its score combined treasure collection with other accomplishments, giving players a way to compare progress even when an encounter did not prevent further exploration. Ports identify which version or point system they reproduce, since subsequent adaptations altered both the available locations and what was counted as a successful game.[1][2][3]

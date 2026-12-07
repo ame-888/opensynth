@@ -4,7 +4,7 @@ slug: "la-liga"
 summary: "La Liga, officially the Primera División, is the highest division of men's professional association football in Spain. Its clubs include FC Barcelona, Real Madrid CF and Atlético Madrid."
 category: "Everyday Life & Games"
 subcategory: "Sports & Recreation"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Football"
@@ -13,10 +13,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Professional football league"
-  Country: "Spain"
-  Official division name: "Primera División"
-  Clubs: "20"
+  image: "/images/articles/la-liga-illustration.webp"
+  imageAlt: "View from the south end of Santiago Bernabéu Stadium"
+  caption: "Real Madrid's Santiago Bernabéu Stadium during the 2017–18 season."
+  imageCredit: "Lệ Xuân · CC BY-SA 4.0"
+  imageSource: "https://commons.wikimedia.org/wiki/File:170928_Estadio_Santiago_Bernab%C3%A9u.jpg"
+  subtitle: "Spanish top-flight men’s football league"
+  First season: "1929"
+  First champion: "FC Barcelona"
+  Season format: "Home and away"
+  Second tier: "Segunda División"
 references:
   - title: "Spanish football league structure"
     url: "https://github.com/openfootball/espana/blob/80035a93dd4920985af52aa097a54a6fb888563b/README.md"
@@ -30,22 +36,24 @@ references:
     url: "https://www.laliga.com/en-GB/news/a-final-matchday-with-the-title-on-the-line-and-the-precedents-of-years-gone-by"
     date: "2016-05"
     publisher: "La Liga"
+  - title: "Qué es LALIGA"
+    url: "https://www.laliga.com/sala-de-prensa/que-es-laliga"
+    date: "Accessed 2026-12-06"
+    publisher: "LALIGA"
 ---
 
-**La Liga**, officially the Primera División, is the highest division of men's professional [[Association football|association football]] in Spain. Its clubs include [[FC Barcelona]], [[Real Madrid CF]] and Atlético Madrid.
+**La Liga** is the highest division of men's league football in Spain, traditionally known as the **Primera División**. The national league began in 1929. It is one part of a league system in which clubs can move between levels according to their results.
 
-## Competition
+## The first championship
 
-The division has 20 clubs. In a full season, each club plays the others home and away. The resulting league table determines the champion and the standings at the end of the season.[1][2]
+The first league season in 1929 brought together ten clubs and was won by [[FC Barcelona]]. A national league gave the same group of teams a regular schedule. The Spanish cup competition already had its own history and remained a separate event. This distinction is important when comparing a club's league championships, won through a season table, with its cup titles, decided through a series of knockout rounds.[1][3][4]
 
-## League system
+## Season structure
 
-La Liga is the top level of a national system that also includes the Segunda División. Clubs near the bottom are subject to relegation, and clubs from the level below can be promoted. League matches are recorded separately from the national cup, the Copa del Rey.[1][2]
+In the 20-club format, a team plays every other club twice, once at home and once away, for a total of 38 matches. The table records points earned for wins and draws. European places are determined through league results and the applicable allocation rules. Clubs at the bottom of the league can be relegated to the Segunda División, and clubs from that division are promoted to the top tier. The league organizer also administers the professional second division.[1][2][4]
 
-## Early seasons
+## How titles are decided
 
-The first edition took place in 1929 with ten clubs. Barcelona won that championship after a contest that remained close on the final day. Expansion changed the number of teams and matches but retained the idea of deciding the champion across a full schedule. Results from different periods therefore belong to seasons that can vary in length as well as in the points system used.[1][2][3]
+The rivalry between [[Real Madrid CF|Real Madrid]] and Barcelona has decided several title races. In 2006–07 the two clubs finished level on points. Madrid took the title because it beat Barcelona at home and drew the away fixture, giving it the better head-to-head record. Barcelona finished the 2024–25 season as champion with an outright lead in the table.[2][3]
 
-## Season and cup
-
-Each league result contributes to the standings, so a club’s season depends on performance against the entire field, including teams far from it in the table. Cup ties are decided through a separate schedule. The same clubs can compete for both trophies in one year, while a loss has different consequences in the two competitions.[1][2]
+El Clásico between Barcelona and Real Madrid is a notable match in that rivalry, but meetings between those clubs are played inside the same schedule as other league fixtures. A club can also do well in the separate Copa del Rey or a continental competition without finishing first in the Primera División. Terms such as “league title” and “treble” depend on identifying which competitions the honors came from.[1][3][4]

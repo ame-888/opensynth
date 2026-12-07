@@ -4,7 +4,7 @@ slug: "dmitri-mendeleev"
 summary: "Dmitri Mendeleev was a Russian chemist who in 1869 published a system for organizing the known chemical elements by their recurring properties. His arrangement was a precursor of the modern periodic table."
 category: "People & Biographies"
 subcategory: "Scientists & Inventors"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Chemistry"
@@ -13,9 +13,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Chemist"
-  Known for: "Periodic classification of the elements"
-  First periodic table: "1869"
+  image: "/images/articles/dmitri-mendeleev-illustration.webp"
+  imageAlt: "Black-and-white portrait of Dmitri Mendeleev with long hair and a beard"
+  caption: "Dmitri Mendeleev, whose periodic table left spaces for elements yet to be discovered."
+  imageCredit: "Unknown photographer, via Wikimedia Commons · Public domain"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Dmitri_Mendeleev.jpg"
+  subtitle: "Russian chemist"
+  Lived: "1834–1907"
+  Principal work: "Periodic classification of elements"
+  First table: "1869"
+  Confirmed predictions: "Gallium, scandium and germanium"
 references:
   - title: "The Periodic Table"
     url: "https://github.com/openstax/osbooks-chemistry-bundle/blob/78b742a7fed1379705c5d882cee1ebfab7f58dc9/modules/m68695/index.cnxml"
@@ -31,24 +38,18 @@ references:
     publisher: "Science History Institute"
 ---
 
-**Dmitri Mendeleev** was a Russian chemist who in 1869 published a system for organizing the known chemical elements by their recurring properties. His arrangement was a precursor of the modern [[Periodic table|periodic table]].
-
-## Periodic classification
-
-Mendeleev compared atomic masses and chemical properties, placing elements with similar behavior in families. Where the available elements did not fit the pattern, he left spaces and used neighboring entries to predict the properties of missing elements.[1][2]
-
-## Predictions
-
-The subsequent identification of elements such as gallium and germanium provided tests of the system. Modern tables order elements by [[Atomic number|atomic number]], which explains several placements that would appear out of order if atomic mass alone determined the sequence.[1][2]
+**Dmitri Mendeleev** (1834–1907) was a Russian chemist who published an influential periodic arrangement of the elements in 1869. His table organized similarities in chemical behavior and left gaps for elements he believed remained undiscovered. It helped establish the [[Periodic table|periodic table]] as a way to make predictions as well as summarize observations.
 
 ## Organizing the elements
 
-Mendeleev was preparing a chemistry textbook when he began organizing the available knowledge about the elements. His 1869 table related their atomic weights to recurring chemical properties. He used those properties to decide where elements belonged when the simplest numerical order produced a less useful classification. This gave the table a role in comparing substances and evaluating existing measurements.[1][2][3]
+While preparing a chemistry textbook, Mendeleev worked with the known elements and their chemical and physical properties. Increasing atomic weight gave an overall ordering. Elements with chemical similarities appeared in corresponding groups. The system could therefore bring reactions and formulas into the same frame as numerical measurements. Where a strict weight order conflicted with strong chemical evidence, Mendeleev sometimes gave grouping priority.[1][2][3]
 
-## Predictions
+Mendeleev was one of several chemists who recognized recurring patterns. Julius Lothar Meyer produced a related arrangement and used a graph of atomic volume to show periodic behavior. Mendeleev's system stood out for using the arrangement to guide guesses about missing elements and to reconsider physical measurements of known elements. Periodicity was a shared scientific problem, while these choices mark a distinctive use of it.[1][2][3]
 
-The arrangement left gaps where the pattern suggested unknown elements. Mendeleev used neighboring elements to estimate properties of several expected discoveries. Later findings of gallium, scandium and germanium gave examples of elements matching important aspects of the predictions. The proposed gaps consequently became a test of the system, since a new substance could be compared with a set of properties published before it was isolated.[1][2][3]
+## Predicting elements
 
-## Later ordering
+A gap in a group implied that an element might have a particular sort of behavior even where no sample of the element was known. Mendeleev described expected properties of hypothetical elements, including those he called eka-aluminium and eka-silicon. Gallium and germanium, discovered later, matched important parts of those predictions. Scandium supplied another example. Finding a match was more informative than leaving an uncharacterized gap, because it allowed chemists to compare actual properties with specific estimates.[1][2][3]
 
-The modern periodic table orders elements by atomic number. This puts the organization on a different physical basis from the weights available to Mendeleev. His system’s emphasis on recurring chemical relationships survived that revision and remains a way of interpreting groups within the table.[1][2][3]
+## Place in the modern table
+
+Later classification used atomic number, the number of protons, for the order of the elements. This clarified irregularities in a table based on atomic weight. Work on atomic structure supplied reasons for properties repeating across groups that had been recognizable in chemical evidence before the reason was understood. Mendeleev's work belongs to the earlier stage, when the reliability of a proposed arrangement depended on how well it united known behavior and anticipated results yet to be observed.[1][2][3]
