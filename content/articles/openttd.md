@@ -4,7 +4,7 @@ slug: "openttd"
 summary: "An open-source transport simulation based on Chris Sawyer's Transport Tycoon Deluxe, with multiplayer and downloadable add-ons."
 category: "Culture & Media"
 subcategory: "Video Games"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Touchstone"
 tags:
   - "Business Simulation"
@@ -14,15 +14,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Transport simulation game"
-  # Image source: https://github.com/OpenTTD/website/blob/4302c3f472c5694f95fe9df308f57934d2f7ac1f/_screenshots/0.4.7-big_city.png
-  # Low-resolution editorial illustration of the subject. Credit in caption.
   image: "/images/articles/openttd-infobox.webp"
   imageAlt: "Isometric OpenTTD city with a dense grid of streets, buildings, and tracks"
   caption: "An urban transport network in OpenTTD 0.4.7 (OpenTTD project)."
-  Genre: "Transport simulation"
+  imageCredit: "OpenTTD project · gameplay screenshot"
+  imageSource: "https://www.openttd.org/"
+  subtitle: "Open-source transport simulation"
   Based on: "Transport Tycoon Deluxe"
-  Modes: "Single-player and multiplayer"
+  Early public releases: "2004"
+  Transport types: "Rail, road, water and air"
+  Extensions: "NewGRF and game scripts"
 references:
   - title: "OpenTTD project README"
     url: "https://github.com/OpenTTD/OpenTTD/blob/15.3/README.md"
@@ -36,24 +37,28 @@ references:
     url: "https://github.com/OpenTTD/website/blob/4302c3f472c5694f95fe9df308f57934d2f7ac1f/_posts/2004-09-15-openttd-0-3-4-released.html"
     date: "2004-09-15"
     publisher: "OpenTTD project"
+  - title: "OpenTTD History"
+    url: "https://wiki.openttd.org/en/Archive/OpenTTD/OpenTTD%20History"
+    date: "2010 history"
+    publisher: "OpenTTD project"
+  - title: "OpenTTD Manual"
+    url: "https://wiki.openttd.org/en/Manual/Main%20Page"
+    date: "accessed 2026-12-06"
+    publisher: "OpenTTD project"
 ---
 
-***OpenTTD*** is an open-source transport simulation based on Chris Sawyer's *Transport Tycoon Deluxe*. It extends that game with multiplayer and a system for downloading add-ons.
+***OpenTTD*** is an open-source transport simulation based on *Transport Tycoon Deluxe*. Players build companies that carry passengers, mail, or freight across a landscape that includes towns and industries. It extends the original with larger maps, multiplayer, and downloadable extensions.
 
-## Simulation
+## Building a network
 
-Players can run a transport network alone or with others. Vehicles follow orders that specify their work. These orders can include conditions, such as a test of the reliability of a vehicle. The simulation tracks details such as the cargo capacity of individual trains and the fuel of aircraft. These systems carry over into multiplayer, where clients must agree on the outcome of events such as train crashes.[1][2]
+A company invests in infrastructure and vehicles, then earns money when it delivers traffic. A rail route can link a mine and a power station, while other services feed passengers or goods into a shared interchange. Routes interact when they draw on the same platforms, junctions, or track. As traffic increases, timetables, signaling, and station layout affect whether a network continues to work as its owner intended.[1][5]
 
-## Game data and add-ons
+Vehicles have orders that determine where to go and what to do at stations. The same stop can be the final destination for one cargo and a transfer point for another. That distinction lets a road service collect material from several sites and deliver it to a rail service for a longer journey. A company can change one service without rebuilding every part of the network, provided that the connections still work.[1][5]
 
-The project aims to preserve the behavior of *Transport Tycoon Deluxe* while extending it. Its documentation distinguishes the game code from base sets of graphics, sound, and music. Players can use free base sets, and the game also supports using the corresponding original assets. The built-in content service provides a separate way to acquire extras such as scenarios and NewGRF add-ons, which can change the assortment or behavior of objects used in a game.[1]
+## An independent game
 
-Early release notices record the development of the project in public. In September 2004, a post by Vurlix announced version 0.3.4 after an interruption in development. Later releases continued to offer original data compatibility alongside independently produced graphics, sound effects, and music.[1][3]
+Early public releases appeared in 2004. The project reproduced the operation of the earlier game and then developed new features. Free replacement graphics, sound, and music later made it possible to run the game without obtaining the commercial release's assets. The development history therefore includes a change in what a player needs to install as well as expansion of what can be built during a game.[1][3][4]
 
-## Transport networks
+## Multiplayer and extensions
 
-Stations collect passengers and cargo, while vehicle orders tell each service where to go. A delivery can involve transferring goods through more than one station or mode. Shared infrastructure means that traffic from different services can affect one another. On a railway, the placement of signals and the layout of junctions can determine whether two trains can use a line at the same time.[1][2]
-
-## Extension compatibility
-
-Base sets supply the assets necessary to present the game, whereas NewGRF packages can add vehicle types or replace rules for objects such as industries. That distinction affects the contents of a game saved with particular add-ons. New releases can also fix issues in the underlying simulation, such as decisions by vehicles or events that must remain synchronized in multiplayer.[1][2]
+Multiplayer allows several companies to work or compete on one map. Rules and available assets can be changed through extensions such as NewGRF sets, which may provide new vehicles, graphics, or industries. Users joining the same game need compatible content and game settings. Release notes, including those for version 15.3, track maintenance and fixes on top of these longer-running systems. Compatibility can matter both when joining a server and when reopening a saved game.[1][2][5]

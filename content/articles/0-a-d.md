@@ -4,7 +4,7 @@ slug: "0-a-d"
 summary: "An open-source real-time strategy game about ancient warfare, with playable civilizations and a separate map editor."
 category: "Culture & Media"
 subcategory: "Video Games"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Cult Classic"
 tags:
   - "Real-Time Strategy"
@@ -14,16 +14,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Historical real-time strategy game"
-  # Image source: https://github.com/0ad/0ad/blob/A26/binaries/data/mods/public/art/textures/ui/pregame/shell/logo/0ad_logo.png
-  # Low-resolution editorial illustration of the subject. Credit in caption.
   image: "/images/articles/0-a-d-infobox.webp"
   imageAlt: "Gold 0 A.D. and Empires Ascendant wordmark"
   caption: "Title logo used in the game (Wildfire Games)."
+  imageCredit: "Wildfire Games · game logo"
+  imageSource: "https://play0ad.com/"
+  subtitle: "Open-source real-time strategy game"
   Developer: "Wildfire Games"
-  Genre: "Historical real-time strategy"
-  Map editor: "Atlas"
-  Modes: "Single-player and online multiplayer"
+  Setting: "Ancient civilizations"
+  Play modes: "Single-player and multiplayer"
+  Scenario tools: "Atlas editor"
 references:
   - title: "0 A.D. Introductory Information"
     url: "https://github.com/0ad/0ad/blob/A26/README.txt"
@@ -41,26 +41,24 @@ references:
     url: "https://github.com/0ad/0ad/blob/A26/binaries/data/mods/public/gui/manual/intro.txt"
     date: "2022-09-24"
     publisher: "Wildfire Games"
+  - title: "New Release: 0 A.D. Alpha 27: Agni"
+    url: "https://play0ad.com/new-release-0-a-d-alpha-27-agni/"
+    date: "2025-01-29"
+    publisher: "Wildfire Games"
 ---
 
-***0 A.D.*** is an open-source real-time strategy game about ancient warfare. Its playable civilizations include the [[Han dynasty|Han]], and its Atlas editor lets players create maps.
+***0 A.D.*** is a free and open-source real-time strategy game developed by Wildfire Games. Players build settlements, gather resources, and compete with other settlements controlled by people or by the computer. Its factions draw on ancient societies while sharing a common set of rules for matches.
 
-## Civilizations
+## Playing a match
 
-Wildfire Games describes the project as a cross-platform real-time strategy game set in the ancient world. Civilization definitions specify what each side brings onto the map at the beginning of a match. In the Han definition shipped with Alpha 26, for example, a civil center is accompanied by civilian units and infantry spearmen. The same file lists the faction's stone walls and music played in peacetime.[1][2]
+A typical skirmish begins around a civic center. Units gather food, wood, stone, and metal, which are spent on construction, recruits, or research. Many units can take part in the economy and also fight. Moving those units from gathering to combat changes both the size of a force and the resources available for the next stage of the match. Population and territory limits make expanding a settlement a decision about where to develop as well as what to build.[1][4]
 
-## Match setup
+## Civilizations and maps
 
-The in-game manual distinguishes single-player sandboxes and matches against computer-controlled opponents from online multiplayer. It also distinguishes three kinds of maps. Random maps are generated from scripts. Scenarios have preset civilizations, while skirmish maps have a fixed layout and let participants choose their civilizations. For a random map, the host can choose its size and the number of players.[4]
+Factions have distinct units, buildings, and technologies. Alpha 26 introduced the Han civilization, whose faction data and assets brought a different set of buildings and units to the same match system. Prepared maps can fix the landscape and the position of settlements, while random maps can generate a different layout within a geographic theme. Atlas, the included map editor, allows scenario authors to place terrain, buildings, and units themselves.[1][2][3][4]
+
+Game authors can also use a scenario to set starting resources, objectives, and the placement of units. A historical scenario and a multiplayer skirmish can thus draw on the same faction files while giving their settlements different purposes. The historical setting shapes the names and models in the game, while the requirements of a scenario define how those elements are used in a particular match.[1][2][4]
 
 ## Development
 
-The team published Alpha 26 under the name *Zhuangzi* in September 2022. The game's introductory documentation describes it as a work in progress and provides separate starting points for playing and building maps. The game runs through the Pyrogenesis executable, while Atlas can be opened separately to edit a scenario.[1][3]
-
-## Match progression
-
-Units can collect resources and bring them to a suitable building. Resources pay for units, buildings and research. Settlements can advance through phases that make new structures and choices available. The timing of that progression matters because investing in production and investing in an army draw on the same resource supply. Civilizations also have their own available units and buildings, giving choices about where to build and how to defend a new settlement different consequences.[1][2][4]
-
-## The editor
-
-Atlas lets a designer change the terrain, place objects and set up a scenario before testing it. That serves a different purpose from a random map script, which can produce a new layout from the same settings. A scenario can put players into an intentionally specified situation, while a skirmish layout can act as a common setting for matches with several civilization choices.[1][4]
+The project has distributed playable versions as alphas rather than waiting for a finished release. Versions can make changes beyond the addition of a new civilization. Alpha 27, called *Agni*, continued revision of the game's underlying systems and introduced graphics changes including the move toward Vulkan support. A version label therefore identifies both the assets available and the set of rules and technical features used in that release.[3][5]

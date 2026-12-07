@@ -4,7 +4,7 @@ slug: "barotrauma"
 summary: "A cooperative submarine game set beneath the ice of Europa, where crews operate and repair their vessel between missions."
 category: "Culture & Media"
 subcategory: "Video Games"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Touchstone"
 tags:
   - "Indie Games"
@@ -14,14 +14,20 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  # Image source: https://github.com/FakeFishGames/Barotrauma/blob/d0f6921309e3e172ca9e6113bea8335d5bd35324/Barotrauma/BarotraumaClient/Icon.bmp
-  # Low-resolution editorial illustration of the subject. Credit in caption.
   image: "/images/articles/barotrauma-infobox.webp"
   imageAlt: "Green submarine silhouette above tentacles within the game's icon"
   caption: "Barotrauma application icon (FakeFish)."
-  Genre: "Submarine survival game"
-  Setting: "Europa"
-  Mode: "Online multiplayer"
+  imageCredit: "FakeFish · application icon"
+  imageSource: "https://github.com/FakeFishGames/Barotrauma"
+  subtitle: "Submarine survival game"
+  Developers: "FakeFish and Undertow Games"
+  Setting: "Ocean beneath Europa’s ice"
+  Version 1.0: "March 13, 2023 (PC)"
+  Modes: "Single-player and online multiplayer"
+  reviewScores:
+    - outlet: "Metacritic (PC)"
+      score: "81/100"
+      reference: 4
 references:
   - title: "Barotrauma project repository"
     url: "https://github.com/FakeFishGames/Barotrauma"
@@ -31,22 +37,32 @@ references:
     url: "https://github.com/FakeFishGames/Barotrauma/blob/v1.8.6.2/Barotrauma/BarotraumaShared/changelog.txt"
     date: "2025-04-10"
     publisher: "FakeFish"
+  - title: "Barotrauma"
+    url: "https://store.steampowered.com/app/602960/Barotrauma/"
+    date: "2023-03-13"
+    publisher: "Daedalic Entertainment via Steam"
+  - title: "Barotrauma Critic Reviews (PC)"
+    url: "https://www.metacritic.com/game/barotrauma/critic-reviews/?platform=pc"
+    date: "2023-03-13 (PC release)"
+    publisher: "Metacritic"
+  - title: "Barotrauma press materials"
+    url: "https://barotraumagame.com/press/"
+    date: "accessed 2026-12-06"
+    publisher: "FakeFish and Undertow Games"
 ---
 
-***Barotrauma*** is a two-dimensional submarine survival game set beneath the ice of Europa, a moon of Jupiter. Players can crew the same vessel online and take it between outposts on a campaign map.
+***Barotrauma*** is a two-dimensional survival game set on submarines beneath the ice of Europa. It was developed by FakeFish and Undertow Games and reached its version 1.0 release for PC in March 2023. Players manage a vessel and its crew as they travel between outposts, alone or in multiplayer.
 
-## Gameplay
+## A shared vessel
 
-Much of a crew's work takes place inside the vessel. Its equipment includes status monitors that report the state of devices, while airlocks give crew members access to the water outside. The crew can be joined by computer-controlled characters. Hostile creatures can approach the submarine and try to board it. Between expeditions the campaign lets players visit outposts, recruit crew, and use shipyards to change equipment.[1][2]
+The side view shows rooms and passages inside the submarine. Crew roles give players responsibilities for such tasks as navigation, repairs, medicine, and security. A breach can admit water, threaten nearby equipment, and force crew members to leave their usual posts. The game joins control of the vessel with control of individual characters, so a problem visible to one person may require action somewhere else on the submarine.[1][3]
 
-## Submarine editor
+## Campaign and editor
 
-The submarine editor lets players arrange structures and equipment, connect devices with wiring, and try the resulting vessel in a test mode. The developer publishes the game's source under a separate end-user license and maintains instructions for people who want to make modifications.[1][2]
+The campaign map connects outposts through routes on which the crew accepts missions, earns money, and chooses whether to upgrade or replace its vessel. The submarine editor is a separate part of the game. Players can construct rooms and arrange machinery and wiring, so ship layout can change the experience of a campaign. A vessel with easy access to essential equipment presents a different problem during emergencies from one in which important equipment is separated by several compartments.[1][2][3]
 
-## Crew roles
+The developers identify traitor mode as a separate multiplayer option. It gives designated characters hidden objectives that can conflict with the shared goals of the crew. A session with this option enabled puts more emphasis on interpreting the behavior of other players. In an ordinary cooperative session the demands of navigation, mission completion, and damage control can already divide their attention.[3][5]
 
-A submarine’s systems make different tasks visible to different people. Crew members can navigate, repair damaged equipment, move supplies or monitor the vessel. An incident can require work in several compartments at once, since breaches and equipment failures affect other tasks. Computer-controlled crew can be ordered to take over some duties when there are too few human participants to operate the stations.[1][2]
+## Release and reception
 
-## Campaign and construction
-
-Campaign missions take place between settlements under Europa’s ice. The journey and its outcome influence what resources and crew will be available for the next trip. Vessel design changes the conditions during a mission. A builder can map out how crew reach compartments, which devices they can operate and how those devices are connected. The editor supports testing the design as a functional vessel instead of viewing it only as a drawing.[1][2]
+The game was available in Steam Early Access before the March 2023 release. Later changelogs document continued changes to equipment, interface, and vessel systems. On the PC critic listing, Metacritic reported a combined score of 81 out of 100 in December 2026. That aggregate refers to the PC release and can be read alongside individual reviews that discuss its demanding simulation or the effects of trying to coordinate an online crew.[2][3][4]

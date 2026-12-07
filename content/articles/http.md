@@ -4,7 +4,7 @@ slug: "http"
 summary: "HTTP is an application-layer protocol that defines requests and responses for resources on the World Wide Web."
 category: "Technology & Computing"
 subcategory: "Internet & Web"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Cornerstone"
 tags:
   - "World Wide Web"
@@ -12,6 +12,17 @@ tags:
   - "Internet Standards"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  image: "/images/articles/http-illustration.webp"
+  imageAlt: "Client and server with opposing arrows labeled Request and Response"
+  caption: "An HTTP client sends a request and the server returns a response."
+  imageCredit: "OpenSynth diagram · based on RFC 9110"
+  imageSource: "https://www.rfc-editor.org/rfc/rfc9110.html"
+  subtitle: "Application-layer protocol"
+  Full name: "Hypertext Transfer Protocol"
+  Main roles: "Requests and responses for resources"
+  Semantics standard: "RFC 9110"
+  Modern versions: "HTTP/1.1, HTTP/2 and HTTP/3"
 references:
   - title: "RFC 9110: HTTP Semantics"
     url: "https://www.rfc-editor.org/rfc/rfc9110.html"
@@ -21,26 +32,30 @@ references:
     url: "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
     date: "2026-10-08"
     publisher: "MDN Web Docs"
+  - title: "HTTP/2"
+    url: "https://www.rfc-editor.org/rfc/rfc9113.html"
+    date: "2022-06"
+    publisher: "RFC Editor"
+  - title: "HTTP/3"
+    url: "https://www.rfc-editor.org/rfc/rfc9114.html"
+    date: "2022-06"
+    publisher: "RFC Editor"
 ---
 
-**HTTP**, short for Hypertext Transfer Protocol, is an application-layer protocol used on the [[World Wide Web]]. It defines how clients request operations on resources and how servers describe the results.
+**HTTP**, the **Hypertext Transfer Protocol**, defines how software exchanges requests and responses about resources. It was developed for the [[World Wide Web]] and is also used by applications that exchange data without displaying pages. Across versions, much of the meaning of requests and replies is shared even when their transmission differs.
 
-## Messages
+## Requests and replies
 
-An HTTP request uses a method to specify its intended operation. For example, GET asks for a representation of a resource. In a response, a status code summarizes the outcome, and header fields can describe the returned content, provide caching instructions or convey other metadata. Whether a message carries content depends on its method and status.[1]
+A client identifies a resource and sends a method describing the requested action. GET requests a representation, while HEAD requests the corresponding response metadata without the content of that representation. The server communicates the result with a status code and, when appropriate, headers and a body. For example, a successful retrieval may return a representation with a media type, while a response in the 300 range may give information about another location or a previously stored copy.[1][2]
+
+## Caching and state
+
+A browser or shared intermediary can keep an earlier response if the caching rules allow it. An entity tag can identify the version of the stored representation. With a conditional request, a server can return status 304 when the relevant representation has not changed. The client can then reuse the saved body. The exchange is still understandable as a request and a response. Other mechanisms, including cookies, can carry information an application uses to recognize related requests.[1][2]
+
+## Protocol versions
+
+HTTP/1.1 uses textual message syntax on a reliable byte stream. HTTP/2 divides messages into frames and allows multiple streams on a single connection, so responses can make progress without waiting for each other to finish in sequence. HTTP/3 carries HTTP over QUIC, whose transport provides independently managed streams. Those distinctions affect how data reaches a client. Common HTTP concepts such as methods, status codes, and caching apply across the versions.[1][2][3][4]
 
 ## Intermediaries
 
-Requests and responses can pass through proxies, gateways or other intermediaries. A cache can reuse a stored response under conditions defined by the protocol, reducing the need to contact the original server. HTTP versions differ in how they convey messages across connections while preserving shared semantics for methods, status codes and fields.[1][2]
-
-## Requests and results
-
-The target of a request identifies the resource to which it applies. A response can represent the state of that resource or communicate an outcome that requires further action. Status codes are grouped into five classes, covering informational responses, successful requests, redirection, client errors and server errors. The common distinction between a failed request and a failed connection matters because an HTTP error status is itself a response from an HTTP participant.[1][2]
-
-## State and caching
-
-HTTP semantics treat each request as a message that can be understood on its own. A website can still connect separate requests by exchanging state information, for example through cookies. Caches reuse responses when allowed. A client can make a conditional request using a validator associated with a response it already holds, allowing the server to indicate that the earlier representation remains current.[1][2]
-
-## Versions
-
-HTTP/1.1 represents message framing with a textual header section. HTTP/2 introduces binary framing and can carry multiple streams over one connection. HTTP/3 moves the transport to QUIC. The version used changes how messages travel across the connection. A method such as GET or a status code such as 404 retains its general meaning across versions.[1][2]
+A request can pass through proxies or gateways before it reaches the application responsible for the resource. A gateway might receive HTTP on behalf of several servers, and a shared cache can answer a request from a stored representation under the conditions of the standard. Messages therefore carry information about the intended recipient and how the representation may be reused. The two programs from the user's point of view need not communicate in a single direct exchange.[1][2]

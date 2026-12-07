@@ -4,7 +4,7 @@ slug: "andromeda-galaxy"
 summary: "The Andromeda Galaxy is a large spiral galaxy, also known as Messier 31, in the Local Group with the Milky Way. It is visible to the unaided eye under sufficiently dark skies."
 category: "Science & Nature"
 subcategory: "Physics & Astronomy"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Astronomy"
@@ -13,9 +13,15 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
+  image: "/images/articles/andromeda-galaxy-illustration.webp"
+  imageAlt: "Hubble mosaic showing a bright bulge at left, mottled dust lanes, and a field of blue stars"
+  caption: "Part of the Andromeda Galaxy resolved by the Panchromatic Hubble Andromeda Treasury."
+  imageCredit: "NASA, ESA, and the PHAT team"
+  imageSource: "https://science.nasa.gov/asset/hubble/hubble-m31-phat-mosaic/"
   subtitle: "Spiral galaxy"
-  Designation: "Messier 31"
+  Designation: "Messier 31 (M31)"
   Galaxy group: "Local Group"
+  Distance: "About 2.5 million light-years"
 references:
   - title: "Types of Galaxies"
     url: "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59958/index.cnxml"
@@ -29,22 +35,24 @@ references:
     url: "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59964/index.cnxml"
     date: "2026-07-21"
     publisher: "OpenStax"
+  - title: "Hubble M31 PHAT Mosaic"
+    url: "https://science.nasa.gov/asset/hubble/hubble-m31-phat-mosaic/"
+    date: "2015-01-05"
+    publisher: "NASA / ESA / STScI"
 ---
 
-The **Andromeda Galaxy** is a large spiral galaxy, also known as Messier 31, in the Local Group with the [[Milky Way]]. It is visible to the unaided eye under sufficiently dark skies.
+The **Andromeda Galaxy**, also known as **Messier 31**, is a large spiral galaxy about 2.5 million light-years from Earth. It belongs to the Local Group alongside the [[Milky Way]]. Under dark skies its central region is visible to the unaided eye as a faint patch.
 
-## Structure
+## Location and structure
 
-Andromeda displays the disk, central concentration of stars and spiral structure characteristic of a large spiral galaxy. It is seen from Earth at an angle, making its disk look elongated. Nearby satellite galaxies are visible in wide-field photographs.[1][2]
+At roughly 2.5 million light-years from Earth, Andromeda has a bright central bulge and a broad disk containing bands of dust and younger stars. Its disk is inclined to the line of sight, so its outline looks elongated from Earth. A photograph of the galaxy can also show its companions. Messier 32 and Messier 110 sit close to the projected disk, although each is a separate, much smaller galaxy. Together these systems offer a nearby example of a large spiral with a retinue of satellites.[1][2][4]
 
-## Distance
+Only the brighter core region is readily visible to the eye against a dark sky. The disk extends much farther in sensitive images, so the object apparent to an observer with no instrument occupies only part of the galaxy's photographed extent. Messier numbered it among nebulae when its nature was still unknown. Its familiar name as a galaxy reflects a later change in the scale attributed to it.[1][2][3][4]
 
-In the 1920s, Edwin Hubble identified Cepheid variables in Andromeda. The relationship between their pulsation period and luminosity let him estimate the distance from their apparent brightness. The measurements placed the object outside the Milky Way and helped establish its status as a separate galaxy.[3]
+## Measuring the distance
 
-## Distance
+In the 1920s Edwin Hubble identified Cepheid variables in Andromeda on photographic plates. More luminous Cepheids have longer pulsation periods. Once observers know the relationship between period and luminosity, they can compare the expected light output with a star's apparent brightness to estimate the distance. Hubble's first estimates were smaller than subsequent estimates, but his measurements still placed the stars beyond the dimensions then inferred for the Milky Way. The result provided evidence that at least some of the objects classed as spiral nebulae were galaxies in their own right.[2][3]
 
-Edwin Hubble identified Cepheid variable stars in Andromeda during the 1920s. The relationship between a Cepheid’s period and luminosity gives a way to estimate its distance from its brightness as seen from Earth. The distance Hubble obtained placed Andromeda far outside the Milky Way, helping establish that some objects then called spiral nebulae were independent galaxies. Later calibrations revised the estimate, while retaining the conclusion about its great distance.[2][3]
+## A resolved galaxy
 
-## Structure
-
-Andromeda is a spiral galaxy with a central bulge and an inclined disk. The tilt changes how its structures appear from Earth because large parts of the disk are seen in projection. The galaxy contains older stars in its bulge and younger populations in parts of its disk. As a large spiral near the Milky Way, it gives astronomers a view of a system resembling the broad shape of our galaxy from the outside.[1][2]
+Andromeda is close enough for space telescopes to measure large numbers of individual stars across its disk. The Hubble mosaic from the Panchromatic Hubble Andromeda Treasury survey resolved more than 100 million stars in part of the galaxy. It extends from the bright central region along a sector of the disk. Dark lanes of dust, tightly clustered young stars, and broad fields of older stars appear in the same survey. Such measurements connect the apparent shape of the galaxy to the locations and ages of the populations that produce its light.[2][4]

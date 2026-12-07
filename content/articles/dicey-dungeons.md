@@ -4,7 +4,7 @@ slug: "dicey-dungeons"
 summary: "A dice-based roguelike by Terry Cavanagh that began as an entry in the 2018 Seven Day Roguelike challenge."
 category: "Culture & Media"
 subcategory: "Video Games"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Touchstone"
 tags:
   - "Indie Games"
@@ -14,14 +14,22 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  # Image source: https://github.com/TerryCavanagh/diceydungeons/blob/969c1e7d2488a8d2a435c007487e996f5b326b71/docs/assets/images/outnow/21_header.png
-  # Low-resolution editorial illustration of the subject. Credit in caption.
   image: "/images/articles/dicey-dungeons-infobox.webp"
   imageAlt: "Cartoon dice characters arranged in a line on a ledge"
   caption: "Dicey Dungeons promotional artwork (Terry Cavanagh and the Dicey Dungeons team)."
+  imageCredit: "Terry Cavanagh and the Dicey Dungeons team · promotional art"
+  imageSource: "https://diceydungeons.com/"
+  subtitle: "Dice-based roguelike"
   Designer: "Terry Cavanagh"
-  Genre: "Dice-based roguelike"
-  Prototype: "Seven Day Roguelike challenge, 2018"
+  Core system: "Allocate dice to equipment"
+  Characters: "Warrior, Thief, Robot, Inventor, Witch and Jester"
+  reviewScores:
+    - outlet: "PC Gamer (PC)"
+      score: "81/100"
+      reference: 4
+    - outlet: "Nintendo Life (Switch)"
+      score: "9/10"
+      reference: 5
 references:
   - title: "Dicey Dungeons 0.1 (7drl)"
     url: "https://github.com/TerryCavanagh/diceydungeons/blob/969c1e7d2488a8d2a435c007487e996f5b326b71/docs/blog/2018/03/12/version-1.html"
@@ -35,22 +43,28 @@ references:
     url: "https://github.com/TerryCavanagh/diceydungeons/blob/969c1e7d2488a8d2a435c007487e996f5b326b71/docs/index.html"
     date: "2024-05-16"
     publisher: "Terry Cavanagh"
+  - title: "Dicey Dungeons review"
+    url: "https://www.pcgamer.com/dicey-dungeons-review/"
+    date: "2019-08-20"
+    publisher: "PC Gamer"
+  - title: "Dicey Dungeons Review (Switch eShop)"
+    url: "https://www.nintendolife.com/reviews/switch-eshop/dicey_dungeons"
+    date: "2020-12-22"
+    publisher: "Nintendo Life"
 ---
 
-***Dicey Dungeons*** is a roguelike designed by Terry Cavanagh. It began as a project for the 2018 Seven Day Roguelike challenge and uses dice to determine which actions a player can take in combat.
+***Dicey Dungeons*** is a dice-based roguelike designed by Terry Cavanagh. Its characters compete in a game show run by Lady Luck. They explore floors, acquire equipment, and allocate rolled dice to attacks and other abilities under rules that vary by episode and character.
 
-## Gameplay
+## Making a turn
 
-Instead of treating a roll as a direct measure of damage, the game gives the player dice to assign to equipment. The values of the dice determine which items can be used or how much they do. Equipment that changes the result of a roll can make an otherwise unsuitable die useful, so choosing an order for the player's actions is part of a turn.[1][2]
+Equipment slots accept dice under different conditions. Some accept a face only up to a given value, while others ask for an even number or use the face to set the strength of an effect. The game supplies the dice and leaves allocation to the player. A low roll may fit an item that a high roll cannot activate, so a useful set of equipment can turn several kinds of result into progress rather than favoring the largest values alone.[3][4][5]
 
-## Development
+## Characters and episodes
 
-Cavanagh published the first prototype in March 2018 after making it for the Seven Day Roguelike challenge. He continued to work on the game in public, posting successive builds with notes on mechanical changes. The released game was distributed on computers, consoles, and mobile devices.[1][2][3]
+The Warrior starts with a straightforward set of equipment and a reroll. Other characters rethink the turn itself. The Robot can generate dice at the risk of exceeding a limit, while the Inventor repeatedly turns an item into a temporary gadget. The Thief, Witch, and Jester use further variations on equipment and resource use. Episodes introduce changes to an individual character's normal rules, requiring the player to reconsider a familiar approach.[3][4][5]
 
-## Character rules
+Rules also determine which decisions the player can make between fights. An episode can add special equipment or reverse parts of an earlier rule set. That progression differs from a single campaign with progressively stronger enemies. Familiar-looking dice and items can take on different values because of the constraints of a particular character or episode.[3][4][5]
 
-The released game has six playable characters, each with a different approach to dice or equipment. The Warrior can reroll, while the Thief can use equipment taken from an opponent during a fight. The Robot can produce dice through a risk-taking system that limits how many values it can generate safely in a turn. The same rolled value can therefore be welcome for one character and of limited use to another.[2][3]
+## Prototypes and reviews
 
-## Episodes
-
-Characters face a series of episodes with rules that alter how a run is played. Equipment collected during a run can fit the current rules better or worse depending on which dice can be placed into it. Choosing to change an item can open combinations of effects or reduce the risk of rolling numbers for which there is no useful action. The episode structure gives the player different problems with the same combat interface.[2][3]
+Early playable prototypes were published in March 2018, including a version for the Seven Day Roguelike game jam. The later commercial game developed the prototypes into separate character campaigns and episodes. PC Gamer rated the PC version 81 out of 100, and Nintendo Life rated the Switch release 9 out of 10. Both emphasized the variation produced by distinctive character rules, which is a large part of how repeated runs remain different.[1][2][3][4][5]

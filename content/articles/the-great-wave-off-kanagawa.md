@@ -4,7 +4,7 @@ slug: "the-great-wave-off-kanagawa"
 summary: "The Great Wave off Kanagawa is a woodblock print by Katsushika Hokusai from his series Thirty-six Views of Mount Fuji."
 category: "Culture & Media"
 subcategory: "Visual Arts & Design"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Japanese Printmaking"
@@ -12,6 +12,17 @@ tags:
   - "Mount Fuji"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  image: "/images/articles/the-great-wave-off-kanagawa-illustration.webp"
+  imageAlt: "Woodblock print of three boats beneath a blue breaking wave with Mount Fuji on the horizon"
+  caption: "An impression of Hokusai’s Under the Wave off Kanagawa."
+  imageCredit: "Katsushika Hokusai · public domain"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_The_Great_Wave_off_the_Coast_of_Kanagawa.jpg"
+  subtitle: "Japanese woodblock print"
+  Artist: "Katsushika Hokusai"
+  Date: "About 1830–1832"
+  Series: "Thirty-six Views of Mount Fuji"
+  Medium: "Polychrome woodblock print on paper"
 references:
   - title: "The Making and Evolution of Hokusai’s Great Wave"
     url: "https://www.britishmuseum.org/sites/default/files/2022-03/korenberg_article-for_hokusai%20_edited_volume_final-2020_accessible.pdf"
@@ -21,26 +32,24 @@ references:
     url: "https://www.metmuseum.org/essays/hokusai-great-wave"
     date: "2020-04-10"
     publisher: "The Metropolitan Museum of Art"
+  - title: "Under the Wave off Kanagawa (Kanagawa oki nami ura)"
+    url: "https://www.metmuseum.org/art/collection/search/45434"
+    date: "ca. 1830–1832 object"
+    publisher: "The Metropolitan Museum of Art"
 ---
 
-**The Great Wave off Kanagawa** is a Japanese color woodblock print by Katsushika Hokusai. Part of the series *Thirty-six Views of Mount Fuji*, it depicts a towering wave above three boats and a small silhouette of Mount Fuji in the distance.
+***The Great Wave off Kanagawa***, also known as ***Under the Wave off Kanagawa***, is a woodblock print by Katsushika Hokusai from about 1830–1832. It belongs to the series *Thirty-six Views of Mount Fuji*. A breaking wave dominates the foreground above three boats, while Mount Fuji stands low on the horizon.
 
-## Composition
+## Foreground and distance
 
-The print places the sweeping curve of the wave in the foreground, with foam breaking above the boats. The distant mountain sits low on the horizon, framed by the trough of the water. Scientific analysis has identified Prussian blue and indigo in the print, including in dark outlines.[1][2]
+The design sets the large curve and foam of the wave against the small triangle of Mount Fuji. The boats sit at a scale that makes the sea's movement visible through the posture and placement of their occupants. Another wave rises into a form that echoes Fuji in the distance. A subject promised by the series title can thus occupy a small part of the image while still organizing the composition.[1][2][3]
 
-## Impressions
+## Making the print
 
-Printmakers produced impressions from carved blocks, applying separate colors in successive stages. Surviving impressions differ in details such as the color of the sky and the appearance of fine outlines. In a study of the print, British Museum conservator Capucine Korenberg used features such as breaks in printed lines to compare impressions and infer changes to the blocks over time.[1]
+A publisher coordinated the work of designer, block carvers, and printers. Hokusai's design was transferred to woodblocks, which supplied the outlines and areas of color. Printing required successive impressions on the same sheet, aligned so that colors met the outlines as intended. The imported pigment Prussian blue made it possible to print the strong tones associated with the series. Varying the application of pigment could produce shading or gradients that differed from one impression to another.[1][2][3]
 
-## Publication
+## Surviving impressions
 
-The print was issued in the early 1830s as part of Hokusai’s series of views of Mount Fuji. The publisher promoted the use of Prussian blue, a synthetic color that had become available to Japanese printmakers. Hokusai placed the mountain in a different setting in each design, so the series could repeat its subject while changing season, viewpoint and activity in the foreground.[1][2]
+The design was sold as a print in an edition rather than as a single painting. Blocks wore with use and publishers could change the colors or printing choices over time. Researchers compare line breaks, surviving detail, and changes in color across impressions to investigate their sequence. A version in one collection can therefore differ in legible detail and color from another, even though both preserve the same basic design.[1][2]
 
-## Printing process
-
-A woodblock printer transferred colors to the same sheet in successive passes. Variation in the pressure, inking and placement of the blocks could change aspects of the finished image. Close examination of impressions in the Metropolitan Museum of Art’s collection found that the printers used overlapping applications of blue to make parts of the wave appear darker. This suggests a distinction between the pigments present and the effects obtained by successive printing.[2]
-
-## Comparing impressions
-
-Damage to a block can leave the same gap in a printed line on later sheets. Conservators can compare such recurring marks even when individual impressions have no date. Korenberg also examined variation in the printing of the foreground and sky, where effects produced by inking choices could differ independently of the wear visible in outlines. The differences in the surviving prints document changes during production.[1]
+Researchers can compare the blue used for outlines with the colors applied in later passes. Where a fine line has broken in one impression but remains clear in another, block wear can help tell which came first. Color by itself is less straightforward because a printer could change the ink or vary its strength. Physical clues have to be considered together when establishing an order.[1][2]

@@ -4,7 +4,7 @@ slug: "heian-period"
 summary: "The Heian period was an era of Japanese history from 794 to 1185. It began with the transfer of the imperial capital to Heian-kyō, now Kyoto, and ended as military families gained control of national government."
 category: "History & Society"
 subcategory: "World History"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Japanese History"
@@ -13,9 +13,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Japanese historical period"
-  Period: "794–1185"
-  Capital: "Heian-kyō"
+  image: "/images/articles/heian-period-illustration.webp"
+  imageAlt: "Written lines on gold-toned paper from a Tale of Genji scroll"
+  caption: "Calligraphy from an illustrated Tale of Genji handscroll, late Heian period."
+  imageCredit: "Gotoh Museum · public domain"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Genji_emaki_01003_001.jpg"
+  subtitle: "Period of Japanese history"
+  Dates: "794–1185 (conventional)"
+  Imperial capital: "Heian-kyō, present-day Kyoto"
+  Influential court family: "Fujiwara"
+  Literary example: "The Tale of Genji"
 references:
   - title: "Border States: Sogdiana, Korea, and Japan"
     url: "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00155/index.cnxml"
@@ -25,26 +32,24 @@ references:
     url: "https://github.com/openstax/osbooks-world-history/blob/c0dd82697bc2c7cd355c942e778f215762768c43/modules/m00129/index.cnxml"
     date: "2026-05-05"
     publisher: "OpenStax"
+  - title: "Heian Period (794–1185)"
+    url: "https://www.metmuseum.org/essays/heian-period-794-1185"
+    date: "2002-10"
+    publisher: "The Metropolitan Museum of Art"
 ---
 
-The **Heian period** was an era of Japanese history from 794 to 1185. It began with the transfer of the imperial capital to Heian-kyō, now [[Kyoto]], and ended as military families gained control of national government.
+The **Heian period** was an era of Japanese history conventionally dated from 794 to 1185. It takes its name from the imperial capital of Heian-kyō, now [[Kyoto]]. The period is associated with a flourishing court culture and with a long shift in power toward warrior families outside and within the court.
 
-## Court culture
+## The imperial court
 
-The Fujiwara family gained influence through marriage ties with the imperial family and through the office of regent. The aristocratic court supported literature and religious institutions. Murasaki Shikibu's *The Tale of Genji* depicts courtly life near the height of Fujiwara power.[1]
+Emperor Kanmu moved the capital to Heian-kyō in 794. Court political life was organized around ranks, offices, and powerful families. The Fujiwara secured influence by arranging marriages into the imperial family and supplying regents. Imperial authority remained important, although the way power was exercised varied over the period. Later instances of retired emperors directing affairs show another way in which the formal rank and practical authority of an individual could differ.[1][2][3]
 
-## Rise of warrior families
+## Writing and art
 
-Provincial warriors acquired power through local landholding, government service and military alliances. The struggle between the Taira and Minamoto families culminated in the Minamoto victory in 1185, after which warrior government developed at Kamakura.[1][2]
+The use of kana made it possible to write Japanese in ways that were especially suited to literary diaries, poetry, and prose. Some of the most influential works came from women associated with the court. Murasaki Shikibu's *[[The Tale of Genji]]* follows courtly lives and relationships, while Sei Shōnagon's *The Pillow Book* records impressions and observations from a different court setting. Later illustrated handscrolls placed episodes from such narratives in visual settings that include clothing, architecture, and the arrangement of private rooms.[1][3]
 
-## The imperial capital
+## Religion and power
 
-Heian-kyō supplied a planned setting for the court and its institutions. Officials and aristocratic families developed extensive ties around appointments, marriage and land. The Fujiwara became especially influential by marrying into the imperial house and acting as regents. That influence shows how a family could shape government while emperors continued to hold the throne.[1][2]
+Buddhist institutions remained important to religious and political life. Devotion to Amida and the hope of rebirth in the Pure Land helped shape Heian religious art and architecture. In the provinces, estate administration and local military resources increased the importance of warrior families. The conflict between the Taira and Minamoto culminated in Minamoto victory in 1185. The establishment of a warrior government at Kamakura took shape over the following years, while the imperial court continued to exist.[2][3]
 
-## Literary practices
-
-Writing at court included formal records, poetry and prose. Writers such as Murasaki Shikibu used the spoken and written conventions of aristocratic relationships as part of their descriptions of court life. Literature surviving from this setting offers evidence of readers’ interests and of the material culture of the society that sustained their work.[1]
-
-## Provincial power
-
-Warrior families developed bases in the provinces through service and control of land. Their rivalries increasingly influenced politics at the capital. The conflict that ended with Minamoto victory in 1185 changed where military and political decisions were made. Institutions associated with the court continued even as military government developed outside it.[1][2]
+One surviving example of Pure Land devotion is the Phoenix Hall at Byōdō-in. Its arrangement centers on an image of Amida and gives architectural form to ideas about the western paradise. Paintings and monuments can therefore show elements of Heian religious practice that court writing and political histories record in other ways.[3]

@@ -4,7 +4,7 @@ slug: "pluto"
 summary: "Pluto is a dwarf planet beyond Neptune. Clyde Tombaugh discovered it in 1930, and it was classified as the ninth planet until the International Astronomical Union adopted a new definition of a planet in 2006."
 category: "Science & Nature"
 subcategory: "Physics & Astronomy"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Astronomy"
@@ -14,14 +14,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Dwarf planet"
   image: "/images/articles/pluto.webp"
   imageAlt: "A globe of Pluto showing a light, heart-shaped plain against darker terrain"
   caption: "Enhanced-color image from New Horizons. NASA, Johns Hopkins University Applied Physics Laboratory and Southwest Research Institute, via OpenStax."
-  Discovery: "1930"
-  Discoverer: "Clyde Tombaugh"
+  imageCredit: "NASA, JHUAPL and Southwest Research Institute"
+  imageSource: "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+  subtitle: "Dwarf planet"
+  Discovered: "1930, Clyde Tombaugh"
+  Orbital region: "Kuiper belt beyond Neptune"
   Largest moon: "Charon"
-  Spacecraft flyby: "New Horizons, 2015"
+  Spacecraft encounter: "New Horizons, July 2015"
 references:
   - title: "Pluto and Charon"
     url: "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59864/index.cnxml"
@@ -31,26 +33,26 @@ references:
     url: "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59816/index.cnxml"
     date: "2026-07-21"
     publisher: "OpenStax"
+  - title: "Pluto Facts"
+    url: "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+    date: "accessed 2026-12-06"
+    publisher: "NASA Science"
 ---
 
-**Pluto** is a [[Dwarf planet|dwarf planet]] beyond Neptune. Clyde Tombaugh discovered it in 1930, and it was classified as the ninth planet until the [[International Astronomical Union]] adopted a new definition of a planet in 2006.
+**Pluto** is a [[Dwarf planet|dwarf planet]] that orbits the Sun in the Kuiper belt. Clyde Tombaugh discovered it in 1930. NASA's New Horizons spacecraft flew past Pluto and its largest moon, Charon, in 2015, revealing glaciers, mountains, and sharply different surface terrains.
 
-## Discovery and classification
+## Discovery and orbit
 
-Tombaugh identified Pluto by comparing photographs taken several nights apart at Lowell Observatory. Later discoveries of other distant bodies brought renewed attention to its place in the Solar System. The IAU definition classifies it as a dwarf planet because it shares its orbital neighborhood with other bodies.[1][2]
+Tombaugh compared photographic plates taken at different times and identified an object that had moved against the stars. Pluto was counted as the ninth planet for much of the twentieth century. The discovery of many other icy bodies beyond Neptune gave astronomers a wider population with which to compare it. In 2006 the International Astronomical Union classified Pluto as a dwarf planet because it is roughly round and orbits the Sun but does not dominate the region around its orbit.[1][2][3]
 
-## Surface and moons
+Pluto circles the Sun roughly every 248 Earth years. Its orbit is eccentric and inclined relative to those of the major planets. It sometimes lies closer to the Sun than Neptune does, but their orbital timing keeps the two bodies well apart. Pluto completes two circuits of the Sun for every three Neptune completes.[1][3]
 
-New Horizons flew past Pluto in July 2015 and photographed nitrogen-ice plains, impact craters and mountains of water ice. Pluto's largest moon, Charon, is about half its diameter. The two objects keep the same sides facing each other as they orbit.[1]
+## The Pluto system
 
-## Orbit and classification
+Charon is unusually large relative to Pluto. The two bodies keep the same faces turned toward one another as they orbit their shared center of mass. Four much smaller moons orbit farther out. From Pluto's surface, Charon would stay over roughly the same place in the sky on the hemisphere from which it is visible.[1][3]
 
-Pluto follows an eccentric orbit inclined relative to the plane of the major planets. For part of its orbit, its distance from the Sun is smaller than Neptune’s. Their orbital resonance keeps the two bodies from approaching closely. The large population of objects discovered in the same wider region helped prompt reconsideration of Pluto’s classification. It was designated a dwarf planet in 2006.[1][2]
+## The 2015 flyby
 
-## Pluto and Charon
+New Horizons reached the system in July 2015. Images showed that the large basin Sputnik Planitia contains nitrogen ice and forms the western part of the bright feature popularly described as Pluto's heart. Nitrogen ice can move across the surface and renew it, while mountains are made largely of mechanically stronger water ice. Other regions are more heavily cratered. The differences across those surfaces show that Pluto's landscape preserves more than one stage of its geological history.[1][3]
 
-Charon is large in relation to Pluto. The two bodies are tidally locked, so they keep the same sides facing each other as they orbit. The common center of mass lies outside Pluto’s surface. Four smaller moons also orbit the pair. The configuration provides an example of moons with very different sizes within one system.[1]
-
-## New Horizons
-
-NASA’s New Horizons spacecraft flew past Pluto in July 2015. Its images showed bright plains, darker regions and mountains of water ice. Its observations of the bright plain now called Sputnik Planitia indicated that volatile ices can move at temperatures where water ice behaves much like rock. The flyby gave astronomers surface detail unavailable from the earlier distant observations.[1]
+Pluto also has a thin atmosphere dominated by nitrogen. Backlit views from the spacecraft revealed layers of haze above the limb. As Pluto moves along its eccentric orbit, the sunlight available to heat its surface changes. Pressure and the exchange of volatile material between the atmosphere and the surface are therefore closely related to the behavior of the ices.[1][3]

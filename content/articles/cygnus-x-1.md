@@ -4,7 +4,7 @@ slug: "cygnus-x-1"
 summary: "Cygnus X-1 is an X-ray binary in Cygnus consisting of a massive visible star and a stellar-mass black hole. It was the first binary system to be identified as containing a black hole."
 category: "Science & Nature"
 subcategory: "Physics & Astronomy"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Touchstone"
 tags:
   - "Astronomy"
@@ -13,30 +13,38 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "X-ray binary"
-  Constellation: "[[Cygnus (constellation)|Cygnus]]"
-  Components: "O-type star and stellar-mass black hole"
+  image: "/images/articles/cygnus-x-1-illustration.webp"
+  imageAlt: "Illustration of a glowing orange disk and a blue companion star, linked by a stream of gas"
+  caption: "Artist’s conception of the black hole and companion star in Cygnus X-1."
+  imageCredit: "NASA / CXC / Melissa Weiss"
+  imageSource: "https://science.nasa.gov/asset/webb/black-hole-cygnus-x-1-illustration/"
+  subtitle: "High-mass X-ray binary"
+  Constellation: "Cygnus"
+  Components: "Massive O-type companion and stellar-mass black hole"
+  Black hole mass: "About 21 solar masses (2021 estimate)"
 references:
   - title: "Evidence for Black Holes"
     url: "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59944/index.cnxml"
     date: "2026-07-21"
     publisher: "OpenStax"
+  - title: "Cygnus X-1 contains a 21-solar mass black hole: Implications for massive star winds"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33602863/"
+    date: "2021-03-05"
+    publisher: "Science"
 ---
 
-**Cygnus X-1** is an X-ray binary in [[Cygnus (constellation)|Cygnus]] consisting of a massive visible star and a stellar-mass black hole. It was the first binary system to be identified as containing a black hole.
+**Cygnus X-1** is an X-ray binary in [[Cygnus (constellation)|Cygnus]] containing a stellar-mass black hole and a massive O-type star. The visible star's orbit and the behavior of the compact X-ray source made the system one of the earliest strong cases for a black hole formed from a star.
 
-## Observations
+## Finding the companion
 
-The visible companion is an O-type star. Periodic Doppler shifts in its spectrum reveal orbital motion around an unseen object. Measurements of the orbit imply that the unseen object is too massive to be an ordinary neutron star.[1]
+Cygnus X-1 was initially detected as an X-ray source, before observers could see what produced it. Radio and optical identifications connected it with the bright star HDE 226868. The star's spectral lines shift back and forth through a cycle of about 5.6 days, revealing an orbit around an unseen companion. The measured velocity, combined with estimates of the inclination and the visible star's properties, imposes a lower bound on what the compact object must weigh.[1][2]
 
-## X-rays
+## A revised mass
 
-The system's X-rays vary rapidly, indicating emission from a compact region. Gas from the visible star can move toward the black hole, where it heats up and radiates before crossing the event horizon.[1]
+An estimate of the distance is important when converting the observed properties of the visible star into a physical model of the orbit. In 2021 a team used radio interferometry to refine the distance through parallax and obtained a black hole mass of about 21 times the Sun's mass. This was higher than earlier estimates. The result constrained how much mass a massive star could have retained through winds before leaving behind the observed black hole.[2]
 
-## Binary measurements
+In a parallax measurement, the apparent position of a source shifts against more distant objects as Earth moves around the Sun. The smaller the displacement, the farther away the source. Updating the distance changes the inferred size and light output of the O-type star and thus the range of orbital models that can match it. The compact object's mass comes from combining those observations, not from measuring the intensity of its X-rays alone.[1][2]
 
-The optically visible star in the system orbits a companion whose presence can be inferred from the motion of the visible component. Changes in spectral lines give its speed toward and away from Earth. Combined with the orbital period and estimates of the properties of the visible star and the orbit, those observations constrain the mass of the unseen companion. Evidence for a black hole comes from finding that the compact companion is too massive to be a neutron star.[1]
+## The X-ray source
 
-## Accretion
-
-Matter from the companion supplies gas near the black hole. Gas that approaches a compact object can become hot enough to emit X-rays because orbital and gravitational energy are converted to heat during accretion. Astronomers observe radiation from material around the object. The short timescale of some changes in the X-ray emission helps place a limit on the size of the region producing it.[1]
+The companion star loses gas in a stellar wind. Some of the gas is captured by the black hole and can orbit it. As gas moves inward it releases gravitational energy, heating matter outside the event horizon and producing radiation. Variations over very short intervals indicate that at least part of the radiation comes from a very small region. The X-rays therefore tell observers about the gas near the unseen object, while the orbit provides an independent way to constrain the mass at its center.[1][2]

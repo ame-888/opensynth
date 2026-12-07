@@ -4,7 +4,7 @@ slug: "subduction"
 summary: "Subduction is the process in which one tectonic plate moves beneath another and descends into Earth's mantle. It occurs at some convergent boundaries and accounts for the recycling of much of the world's oceanic lithosphere."
 category: "Science & Nature"
 subcategory: "Earth & Environment"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Geology"
@@ -13,12 +13,15 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Geological process"
   image: "/images/articles/subduction.webp"
   imageAlt: "Cross sections of seafloor spreading and an oceanic plate descending beneath a continent"
   caption: "Rift and subduction zones in cross section. OpenStax Astronomy 2e, CC BY 4.0."
-  Setting: "Convergent plate boundaries"
-  Surface feature: "Ocean trench"
+  imageCredit: "OpenStax Astronomy 2e · CC BY 4.0"
+  imageSource: "https://openstax.org/books/astronomy-2e/pages/8-2-earths-crust"
+  subtitle: "Convergent plate process"
+  Material descending: "Oceanic lithosphere"
+  Associated features: "Trench, earthquake zone, volcanic arc"
+  Documented example: "Cascadia subduction zone"
 references:
   - title: "Earth’s Crust"
     url: "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59826/index.cnxml"
@@ -32,22 +35,24 @@ references:
     url: "https://www.nps.gov/subjects/geology/plate-tectonics-types-of-plate-boundaries.htm"
     date: "2020"
     publisher: "U.S. National Park Service"
+  - title: "The Orphan Tsunami of 1700: Japanese Clues to a Parent Earthquake in North America"
+    url: "https://www.usgs.gov/publications/orphan-tsunami-1700-japanese-clues-a-parent-earthquake-north-america"
+    date: "2005"
+    publisher: "U.S. Geological Survey"
 ---
 
-**Subduction** is the process in which one tectonic plate moves beneath another and descends into Earth's mantle. It occurs at some convergent boundaries and accounts for the recycling of much of the world's oceanic lithosphere.
+**Subduction** is the descent of one tectonic plate beneath another into Earth's mantle. It takes place where plates converge and oceanic lithosphere is carried downward. Subduction zones are associated with deep ocean trenches, chains of volcanoes, and some of the largest known earthquakes.
 
-## Plate boundaries
+## Plate geometry
 
-The plate that descends is usually oceanic. Bending of the descending plate can form a deep trench, while compression, earthquakes and volcanism can occur along the boundary and on the overriding plate.[1][2]
+At a convergent boundary, the descending plate is called the slab. The plate above it is the overriding plate. A trench often marks the place where the slab bends before descending. Oceanic lithosphere can subduct under oceanic lithosphere, producing an island arc, or beneath a continental margin. Plate reconstruction tools distinguish the overriding side from the side entering the mantle because the same line on a map represents two different motions.[1][2][3]
 
-## Geological effects
+Subduction at the western margin of South America takes oceanic lithosphere beneath a continent. The [[Andes]] form part of the overriding margin, and the offshore trench marks where the oceanic plate begins to bend down. Other zones place a volcanic island chain over an oceanic plate. The different landscapes can therefore arise from the same broad type of boundary.[1][3]
 
-The movement of plates can produce powerful earthquakes near subduction zones. Volcanic arcs may form inland or on an island chain above the descending plate. These features are among the observable signs used to describe the boundaries involved in [[Plate tectonics|plate tectonics]].[1][2]
+## Earthquakes and melting
 
-## Convergent boundaries
+The interface can remain locked while plate convergence continues. Deformation accumulates until part of the interface slips, sometimes displacing the seafloor and generating a tsunami. Earthquakes also occur within the descending plate. Their distribution at increasing depths helps trace the slab even where it is inaccessible. Water released as minerals in the slab change under heat and pressure can promote melting in the overlying mantle. The magma that reaches the surface often produces an arc inland from the trench.[1][3][4]
 
-Subduction takes place where plates converge and one descends beneath the other. An oceanic plate can cool and become dense enough to sink into the mantle. A trench can mark the boundary near the point where the plate bends downward. What occurs on the overriding plate depends in part on whether it is continental or oceanic, accounting for examples that form continental mountain belts and others that produce island arcs.[1][2][3]
+## Evidence from Cascadia
 
-## Earthquakes and volcanism
-
-Earthquakes can occur on the interface between the plates or within the downward-moving slab. Their distribution can outline the geometry of a slab at depth. Water released from descending material can promote melting in the mantle above it. Some of the resulting magma rises toward the surface, giving many subduction zones their association with chains of volcanoes.[1][3]
+A large earthquake occurred offshore in the Cascadia subduction zone in January 1700. Researchers have connected evidence of sudden coastal subsidence and inundation in North America with Japanese records of a tsunami that arrived without an accompanying local earthquake. No instrumental measurements exist for the event. The geology records effects near the source, and the Japanese accounts provide an independent record across the ocean. Together they constrain when a major rupture occurred and the scale it may have reached.[4]

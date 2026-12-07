@@ -4,7 +4,7 @@ slug: "ada-lovelace"
 summary: "Ada Lovelace was an English mathematician whose 1843 notes on the Analytical Engine included a procedure for computing Bernoulli numbers."
 category: "People & Biographies"
 subcategory: "Scientists & Inventors"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "History of Computing"
@@ -12,6 +12,17 @@ tags:
   - "Analytical Engine"
 lastUpdated: "2026-12-06"
 featured: false
+infobox:
+  image: "/images/articles/ada-lovelace-illustration.webp"
+  imageAlt: "Watercolor portrait of Ada Lovelace in a blue dress with patterned trim"
+  caption: "Portrait of Ada Lovelace, about 1840."
+  imageCredit: "Possibly Alfred Edward Chalon · public domain"
+  imageSource: "https://commons.wikimedia.org/wiki/File:Ada_Lovelace_portrait.jpg"
+  subtitle: "English mathematician and writer"
+  Lived: "1815–1852"
+  Principal publication: "Annotated translation of Luigi Menabrea’s account, 1843"
+  Machine discussed: "Charles Babbage’s Analytical Engine"
+  Notable example: "Calculation of Bernoulli numbers in Note G"
 references:
   - title: "Ada Lovelace"
     url: "https://www.britannica.com/biography/Ada-Lovelace"
@@ -21,26 +32,24 @@ references:
     url: "https://www.nist.gov/blogs/taking-measure/ada-lovelace-worlds-first-computer-programmer-who-predicted-artificial"
     date: "2023-03-22"
     publisher: "National Institute of Standards and Technology"
+  - title: "Ada Lovelace"
+    url: "https://www.computerhistory.org/babbage/adalovelace/"
+    date: "2011 exhibition"
+    publisher: "Computer History Museum"
 ---
 
-**Ada Lovelace** was an English mathematician who wrote about Charles Babbage’s proposed Analytical Engine. Her published notes included a procedure for calculating Bernoulli numbers and explored how the machine might manipulate symbols.
+**Ada Lovelace** (1815–1852) was an English mathematician and writer known for her work on Charles Babbage's proposed Analytical Engine. In 1843 she published a translation of a description of the machine, with notes that examined both how it could carry out a calculation and what other uses a machine of that kind might have.
 
-## Analytical Engine
+## Education and collaboration
 
-In 1843, Lovelace translated Luigi Federico Menabrea’s account of Babbage’s Analytical Engine from French into English. She published it with a set of notes longer than the original text. One note set out a sequence of operations by which the proposed machine could calculate Bernoulli numbers.[1][2]
+Born Augusta Ada Byron in 1815, Lovelace received mathematical instruction and studied with the mathematician Augustus De Morgan. She met Babbage in 1833 and saw a demonstration of part of his earlier Difference Engine. Their later correspondence and her work on the Analytical Engine concerned a more general programmable machine. Unlike the Difference Engine's specialized task of producing tables by fixed mathematical procedures, the proposed Analytical Engine could be directed through different sequences of operations.[1][2][3]
 
-## Symbolic operations
+## The 1843 notes
 
-Lovelace considered how the engine might work with things other than numerical quantities when their relationships could be represented through formal rules. She used music as an example, suggesting that a machine could act on musical relationships if those relationships could be expressed in a suitable form. The Analytical Engine was never completed in her lifetime.[1][2]
+Lovelace translated an account of the Analytical Engine by Luigi Federico Menabrea. She added a series of annotations labeled A through G, which together exceeded the translated article in length. Note G presents a table of operations for calculating Bernoulli numbers. The table shows how intermediate results could be reused through a sequence. Lovelace and Babbage corresponded on the notes, and accounts of the work recognize the collaborative relationship alongside her distinctive publication.[1][2][3]
 
-## Mathematical education
+## Beyond arithmetic
 
-Lovelace received private instruction in mathematics in an era when women had limited access to formal scientific education. Her mathematical acquaintances included Mary Somerville and Augustus De Morgan. She met Babbage in the 1830s and became familiar with his work on the Difference Engine before writing about the more ambitious Analytical Engine. The earlier machine was designed for producing mathematical tables, while the later design could follow different sets of operations.[1][2]
+Lovelace argued that a machine capable of manipulating symbols according to rules might operate on more than quantities, provided the relationships in the subject could be represented in the system. She used music as an example of what could become possible under that condition. The Analytical Engine was never completed in her lifetime, which makes the significance of her work a matter of interpreting an intended machine and a published procedure. Historians use the notes as early evidence of what programmability meant before an electronic computer existed.[1][2][3]
 
-## Notes and machinery
-
-Lovelace’s notes describe a design in which a store would hold numbers and a separate part, the mill, would operate on them. Punched cards were intended to direct operations, borrowing a control method already used in the Jacquard loom. The Bernoulli-number procedure showed how a task could be organized into operations for the proposed machine, even though the complete machine did not exist to carry it out.[1][2]
-
-## Publication and reception
-
-The translation and notes appeared in *Scientific Memoirs*. Lovelace’s initials, A. A. L., identified her contribution. Her notes attracted renewed attention in the twentieth century as electronic computers made the distinction between the design of a general-purpose machine and the instructions it executes an everyday concern of computer design.[1][2]
+The title of first programmer is often applied to Lovelace on the basis of the published table in Note G. The language can obscure what was actually new, because Babbage had devised procedures for his engine as well. Her notes provided a detailed published example and an argument about the machine's scope. Both are visible in the 1843 text even though the machine it describes was never put into regular operation.[1][2][3]

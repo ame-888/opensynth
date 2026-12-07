@@ -4,7 +4,7 @@ slug: "analog-computer"
 summary: "An analog computer uses continuously varying physical quantities to represent and calculate values. Motion, position or another measurable quantity can stand for a variable in the problem."
 category: "Technology & Computing"
 subcategory: "Engineering"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Computer History"
@@ -13,9 +13,15 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
+  image: "/images/articles/analog-computer-illustration.webp"
+  imageAlt: "An operator at a desk in front of the panels of an analog computer"
+  caption: "A differential analyzer at the NACA Lewis Flight Propulsion Laboratory in 1951."
+  imageCredit: "NASA / NACA · public domain"
+  imageSource: "https://commons.wikimedia.org/wiki/File:NASA_Differential_Analyzer.jpg"
   subtitle: "Computing device"
-  Representation: "Continuously varying quantities"
-  Example: "[[Antikythera mechanism]]"
+  Representation: "Continuously varying physical quantities"
+  Mechanical example: "Antikythera mechanism"
+  Electronic representation: "Voltage or current"
 references:
   - title: "Antikythera mechanism simulation and astronomical gearing"
     url: "https://github.com/theosotr/Antikythera-Mechanism/blob/b60e17603c033a67fe3a327779c29c94d2669975/README.md"
@@ -25,22 +31,24 @@ references:
     url: "https://github.com/openstax/osbooks-astronomy/blob/dff6acf8df597ceda73985308f838ed38417a606/modules/m59787/index.cnxml"
     date: "2026-07-21"
     publisher: "OpenStax"
+  - title: "Analog Computers"
+    url: "https://www.computerhistory.org/revolution/analog-computers/3/147"
+    date: "2011 exhibition"
+    publisher: "Computer History Museum"
 ---
 
-An **analog computer** uses continuously varying physical quantities to represent and calculate values. Motion, position or another measurable quantity can stand for a variable in the problem.
+An **analog computer** represents variables with continuously varying physical quantities such as angle, displacement, or voltage. Its parts are arranged so that relationships between those quantities perform a calculation. Analog computers have included astronomical gear mechanisms, mechanical differential analyzers, and electronic systems for modeling motion or control.
 
-## Representation
+## Physical representation
 
-A mechanical device can represent a value by the angle of a shaft or pointer. Gears relate the motion of one component to another, allowing a device to combine periodic motions. The physical configuration of the device determines the relationship it computes.[1]
+The quantity used in the machine stands for a variable in the problem. A rotation can represent elapsed time, and a gear ratio can turn it into a corresponding rate on a second shaft. Electrical analog computers can use voltages instead of rotations. A machine's precision depends on its components and the scale chosen for the representation. Wear, noise, and drift can affect the reading in ways characteristic of the underlying medium.[1][3]
 
-## Astronomical example
+## Astronomical cycles
 
-The [[Antikythera mechanism]] used gears and dials to represent several astronomical and calendrical cycles. With a change of the input, different outputs advance according to their gearing, showing relationships among cycles such as months and years.[1][2]
+The [[Antikythera mechanism]] used linked gears to represent relationships among astronomical and calendar cycles. A movement at the input could drive more than one output because each train of gears applied different ratios to the same underlying rotation. The machine could therefore display different cycles together. Its purpose is easier to understand through the relationship between the modeled periods than through any isolated gear or dial.[1][2]
 
-## Physical relationships
+## Continuous models
 
-An analog calculation uses a correspondence between a measurable quantity and a value of interest. A larger angle or displacement can represent a larger physical amount in the problem. Components connected to that input cause another quantity to change in a known way. If one shaft turns at a fixed ratio to another one, for example, the output can represent scaling of the variable assigned to the first.[1]
+Differential analyzers addressed problems in which one quantity changes in response to another. Mechanical versions combined mechanisms that carried out operations such as integration. Electronic analog computers later represented those operations electrically. A connected set of components could represent a set of equations, with changing readings showing how a modeled system evolved. Such systems were useful for studying physical processes whose important quantities varied continuously, even though the underlying representation had finite accuracy.[3]
 
-## Several outputs
-
-A single adjustment can change several linked quantities at once. In the Antikythera mechanism, separate gear trains and dials represented different cycles. The user could compare their positions as the model advanced. The example illustrates a benefit of a continuous physical model: relationships can be visible together during a change. Its interpretation still depends on how the scales have been chosen and how closely the mechanism represents the astronomical periods of interest.[1][2]
+A continuous output was especially valuable when a designer wanted to see how a model responded as parameters changed. A machine set up to represent two interacting quantities could show the behavior of the whole model while the input varied. This same reliance on a chosen physical representation made changing the problem laborious in systems where preparing new connections and calibrating components were part of setup.[3]

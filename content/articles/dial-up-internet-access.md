@@ -4,7 +4,7 @@ slug: "dial-up-internet-access"
 summary: "Dial-up Internet access is a way of connecting to the Internet by making a telephone call with a modem. The modem at the user's end calls equipment run by a service provider and exchanges digital information over the telephone circuit."
 category: "Technology & Computing"
 subcategory: "Internet & Web"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Landmark"
 tags:
   - "Internet History"
@@ -13,10 +13,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Internet access method"
-  Network: "Telephone lines"
-  Equipment: "Modem"
-  Common data protocol: "PPP"
+  image: "/images/articles/dial-up-internet-access-illustration.webp"
+  imageAlt: "Three external communications devices with indicator lights, including a 56k analog modem and ISDN terminal adapters"
+  caption: "An analog 56k modem shown alongside two period ISDN devices."
+  imageCredit: "Johann H. Addicks, adapted by Pittigrilli · GFDL 1.2"
+  imageSource: "https://commons.wikimedia.org/wiki/File:One_analog_56k_modem_and_an_ISDN_modem_from_ELSA,_one_ISDN_modem_TKR_FastLink.jpg"
+  subtitle: "Historical Internet access method"
+  Link: "Telephone voice circuit"
+  Subscriber device: "Modem"
+  Common protocol: "Point-to-Point Protocol (PPP)"
+  Typical late standard: "ITU-T V.90, up to 56 kbit/s downstream"
 references:
   - title: "Point-to-Point Protocol implementation overview"
     url: "https://github.com/ppp-project/ppp/blob/4dc474cacfa045d1ee1b10c388d8c864e3ed3b30/README"
@@ -30,26 +36,24 @@ references:
     url: "https://www.rfc-editor.org/rfc/rfc1661.html"
     date: "1994-07"
     publisher: "RFC Editor"
+  - title: "V.90: A digital modem and analogue modem pair"
+    url: "https://www.itu.int/rec/T-REC-V.90-199809-I/en"
+    date: "1998-09"
+    publisher: "International Telecommunication Union"
 ---
 
-**Dial-up Internet access** is a way of connecting to the Internet by making a telephone call with a modem. The modem at the user's end calls equipment run by a service provider and exchanges digital information over the telephone circuit.
+**Dial-up Internet access** connects a computer to an Internet service provider through a telephone call. A modem converts information into signals the telephone circuit can carry. In a common arrangement, software then uses the Point-to-Point Protocol to carry Internet traffic across that temporary link.
 
-## Connection
+## Making the connection
 
-After the modems establish a connection, software can use the Point-to-Point Protocol to negotiate the link and configure network communication. The connection lasts while the telephone circuit remains open. Interrupting the call also interrupts the data link.[1][2]
+The subscriber's modem dialed a number operated by the service provider. The modems negotiated how to communicate over the available line, producing the tones that became associated with signing on. Once the link was established, Point-to-Point Protocol software could negotiate connection parameters and carry network packets. The protocol dealt with the point-to-point link. The physical conversion between data and a telephone signal was the modem's job.[1][2][3]
 
-## Use
+## Speed and shared lines
 
-Dial-up allowed a computer to connect over an ordinary telephone line. A single line used for an Internet session was generally unavailable for another telephone call during that session. Services such as [[America Online]] provided access through networks of dial-in numbers.[1][2]
+The link depended on the condition and design of the telephone circuit. The V.90 standard specified up to 56 kilobits per second from a digitally connected provider toward the subscriber, with a lower maximum in the reverse direction. The quoted maximum described a signaling rate under suitable conditions. Line impairments, protocol overhead, retransmission, and the size of transfers affected how quickly applications worked in practice.[2][3][4]
 
-## Establishing a link
+## The service experience
 
-A telephone modem places a call over the voice network. The two modems negotiate a signaling mode suitable for the conditions of the line. Software then exchanges link-control messages with the other endpoint. With PPP, the Link Control Protocol establishes how the connection will operate before network-layer protocols are configured. The connection can also require authentication, and the remote endpoint can supply addressing information for the duration of the call.[1][2][3]
+A dial-up call typically occupied the same household line used for ordinary voice calls. Users could connect for mail, discussion groups, or Web browsing, then disconnect to free the line. [[Delphi (online service)|Delphi]] and similar services had also used calls to a centralized system for their own content. Dial-up Internet subscriptions used the temporary telephone connection to reach many independently operated hosts. The distinction lay in the network reached after the call, even when the first steps and the household equipment looked much the same.[1][2][3]
 
-## Service constraints
-
-A dial-up session uses the telephone connection while it is active. On a household line shared with voice service, this can preclude ordinary calls for the length of the session. Transmission depends on the modems and line quality, and a broken connection can require dialing and negotiating again. These constraints made the distinction between being connected and disconnected especially noticeable in everyday use.[2][3]
-
-## Link scope
-
-PPP defines a way to carry packets across a point-to-point link. The modem supplies one type of link over which it can operate. Separating these roles lets the network software bring up an IP connection over a call even though the telephone network treats the underlying path as a voice circuit.[1][3]
+The link disappeared at the end of the call. A later session could establish a new network connection, and an interrupted call could interrupt a long transfer. Those costs mattered more for tasks that kept sending data than for tasks such as reading a page already retrieved. A dial-up connection therefore influenced the habits of the people using it as well as the speed their modem could negotiate.[2][3][4]

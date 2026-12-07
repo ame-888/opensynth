@@ -4,7 +4,7 @@ slug: "dungeon-crawl-stone-soup"
 summary: "A roguelike about dungeon exploration, combat, magic, and allegiance to gods, available in graphical and terminal forms."
 category: "Culture & Media"
 subcategory: "Video Games"
-quality: "Primer"
+quality: "Chronicle"
 notability: "Touchstone"
 tags:
   - "Roguelikes"
@@ -14,16 +14,16 @@ tags:
 lastUpdated: "2026-12-06"
 featured: false
 infobox:
-  subtitle: "Roguelike dungeon crawler"
-  # Image source: https://github.com/crawl/crawl/blob/0.35.0/crawl-ref/source/dat/tiles/logo_cropped.png
-  # Low-resolution editorial illustration of the subject. Credit in caption.
   image: "/images/articles/dungeon-crawl-stone-soup-infobox.webp"
   imageAlt: "Gold Dungeon Crawl lettering above the smaller Stone Soup subtitle"
   caption: "Game logo from the graphical edition (Dungeon Crawl Stone Soup Development Team)."
-  Genre: "Roguelike"
-  Interfaces: "Graphical tiles and text console"
-  Objective: "Retrieve the Orb of Zot"
-  Availability: "Local and online"
+  imageCredit: "Dungeon Crawl Stone Soup Development Team · game logo"
+  imageSource: "https://crawl.develz.org/"
+  subtitle: "Open-source fantasy roguelike"
+  Predecessor: "Linley’s Dungeon Crawl"
+  Goal: "Retrieve the Orb of Zot and escape"
+  Progression: "Species, backgrounds, skills and gods"
+  Displays: "Graphical tiles or terminal characters"
 references:
   - title: "Dungeon Crawl Stone Soup project README"
     url: "https://github.com/crawl/crawl/blob/0.35.0/README.md"
@@ -39,24 +39,18 @@ references:
     publisher: "Linley Henzell and the Dungeon Crawl Stone Soup Development Team"
 ---
 
-***Dungeon Crawl Stone Soup*** is a roguelike about dungeon exploration, combat, and magic. Characters develop different skills and can worship gods, and the game is playable in graphical and terminal forms.
+***Dungeon Crawl Stone Soup*** is an open-source fantasy roguelike developed from *Linley's Dungeon Crawl*. It is a turn-based game in which a character explores a branching dungeon, gathers runes, and tries to recover the Orb of Zot and escape. It has graphical and terminal forms.
 
-## Character choices
+## Choosing a character
 
-Characters are differentiated by their skills, species, and backgrounds. Deities form another part of the character system, making allegiance one of the choices available during a game. The project distributes a graphical interface with tiles and a console interface, and community servers also support browser and terminal play.[1][2]
+A species affects innate properties and the rate at which different skills develop. A background determines the starting set of equipment or abilities, but does not lock a character into one later role. Experience can be directed toward different skills and many characters choose a god. Gods have different requirements and benefits, which can make a decision about religion as consequential as a decision about equipment.[1][3]
 
-## Dungeon exploration
+## Branches and encounters
 
-The main quest sends the player into the Dungeon to retrieve the Orb of Zot. The layout changes between games, and the map distinguishes currently visible terrain from places the character has already explored. The graphical display uses a character sprite, while the console version represents the player with an at sign.[3]
+Branches connect to the main dungeon and bring distinct terrain, monsters, and challenges. Some contain runes required for entrance to the Realm of Zot. Retreat, positioning, and the use of limited supplies matter because a promising character can meet a threat before they are ready for it. Retrieving the Orb does not itself finish a run. The player must also return to the surface, turning earlier routes into part of the final stage of play.[1][3]
 
-## The Winds of Chaos
+Only a subset of the available runes is required for access to Zot. Completing harder optional branches can therefore serve as an additional challenge for players with a character capable of attempting them. This structure gives a three-rune route and a more extensive run different demands, even though both have the same final objective.[1][3]
 
-Version 0.35.0, subtitled *Winds of Chaos*, introduced Gale Centaurs and two shapeshifting backgrounds, Mystics and Stalkers. It also revised Xom, one of the game's gods, and added a portal to an area called the Gulch. Its published list of changes groups updates across character options, places, and items, all of which can alter the choices available during a run.[2]
+## The evolving game
 
-## Branches and experience
-
-The dungeon has branches with different populations and terrain. Exploring them provides experience and opportunities to obtain equipment while exposing the character to different hazards. The skills the player chooses to train affect combat, spells and other actions. The value of a discovered weapon or spell book therefore depends in part on how the character has already developed.[1][3]
-
-## Terrain and retreat
-
-Tiles within sight show immediate threats, while explored tiles outside sight retain the player’s knowledge of the layout. Corridors can limit how many opponents reach the character at once. Moving toward stairs or toward a known path can be part of managing a difficult encounter. The maps and player interface give decisions about retreat a role alongside decisions about which attack or spell to use.[3]
+Development has changed both the inventory of possibilities and the situations in which players make choices. Version 0.35, *Winds of Chaos*, introduced Gale Centaurs and new shapeshifting backgrounds, revised the god Xom, and added a portal called the Gulch. Those changes affect the available starting characters and patterns in later parts of a run. A version number is therefore useful when comparing accounts produced by players of different releases.[1][2]
